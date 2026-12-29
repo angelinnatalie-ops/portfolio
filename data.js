@@ -253,7 +253,7 @@ window.SITE_DATA = {
       // HOME — Hero
       hero_status: "Open to Full-Time · IT PM & Software QA",
       hero_role: "IT Project Management · Software QA · Project Operations",
-      hero_desc: "Driving Jira governance, Agile sprint capacity, and web &amp; mobile release quality on the enterprise <strong>DiGASSS</strong> platform for <strong>PT Telkom Infrastruktur Indonesia (TIF / InfraNexia) Regional I</strong> — progressing from Software QA into IT Project Management.",
+      hero_desc: "Driving Jira governance, Agile sprint capacity, and web &amp; mobile release quality on the enterprise <strong>DiGASSS</strong> platform for <strong>PT Telkom Infrastruktur Indonesia (TIF / InfraNexia) Regional I</strong> — progressing from Software QA to IT Project Manager.",
       hero_cta_proj: "View Case Studies →",
       hero_cta_exp: "Work Experience",
       hero_cta_contact: "Contact Me",
@@ -263,12 +263,12 @@ window.SITE_DATA = {
 
       m1_lbl: "Delivery Tracked",
       m1_sub: "40 Rekon · 4 Live · 10 Modules",
-      m2_lbl: "Revision Tickets Cut",
+      m2_lbl: "Revision Bounces Cut",
       m2_sub: "Sep–Nov · 357/434 Jira Tickets",
       m3_lbl: "Functional Test Cases",
       m3_sub: "of 1,480 Team · 616 Passed",
-      m4_lbl: "Est. Prod Defect Leakage",
-      m4_sub: "23/37 Team Bugs · 20 High Pre-Release",
+      m4_lbl: "Est. Defect Leakage",
+      m4_sub: "23/37 Team Bugs · 20 High",
 
       // HOME — Dual-Track Pillars
       focus_eyebrow: "Role Focus",
@@ -294,8 +294,8 @@ window.SITE_DATA = {
       other_all: "View All Projects (5) →",
 
       // Mini-Visual Labels (100% i18n)
-      v_pm_top: "Revision Ticket Trend",
-      v_pm_top_long: "Revision Ticket Reduction (Jira)",
+      v_pm_top: "Revision Bounces",
+      v_pm_top_long: "Revision Bounces by Created Month (Jira)",
       v_sep: "Sep",
       v_oct: "Oct",
       v_nov: "Nov",
@@ -312,7 +312,7 @@ window.SITE_DATA = {
       p1_tag: "01 · IT PM",
       p1_role: "IT PM Intern · TIF Reg I",
       p1_title: "DiGASSS: Jira Standardization & Sprint Control",
-      p1_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Problem</span><span class='proj-pr-val'>Tickets lacked DoD &amp; QA guides; early Oct sprint overloaded at 101 SP.</span></div><div class='proj-pr-row'><span class='proj-pr-lbl sig'>Result</span><span class='proj-pr-val res'><strong>357/434 tickets</strong> standardized · <strong>277+ QA records</strong> · revisions <strong>71 → 19</strong> · <strong>171/160 SP</strong> Oct.</span></div>",
+      p1_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Problem</span><span class='proj-pr-val'>Tickets lacked DoD &amp; QA guides; early Oct sprint overloaded at 101 SP.</span></div><div class='proj-pr-row'><span class='proj-pr-lbl sig'>Result</span><span class='proj-pr-val res'><strong>357/434 tickets</strong> standardized · <strong>277+ QA records</strong> · bounces <strong>71 → 19</strong> · <strong>171/160 SP</strong> Oct.</span></div>",
       p1_tools: "<span class='proj-chip'>Jira</span><span class='proj-chip'>SDLC / PRD</span><span class='proj-chip'>Agile Sprint</span><span class='proj-chip'>Client Reporting (PDF)</span>",
       p1_period: "August 2026 – December 2026",
 
@@ -510,18 +510,18 @@ window.SITE_DATA = {
             <div class="imp-grid" style="margin-bottom:12px;">
               <div class="imp-card">
                 <div class="imp-lbl">Kelengkapan Deskripsi Tiket</div>
-                <div class="imp-val">75,1% → 96,9%</div>
-                <div class="imp-sub">Dilengkapi Acceptance Criteria, DoD &amp; panduan uji QA terstruktur.</div>
+                <div class="imp-val">82,0% → 99,0%</div>
+                <div class="imp-sub">Tiket dibuat dengan deskripsi aktif (Agu 41/50 → Nov 202/204; Okt 100%).</div>
               </div>
               <div class="imp-card">
-                <div class="imp-lbl">Rata-rata Revisi Deskripsi</div>
+                <div class="imp-lbl">Rata-rata Edit Deskripsi</div>
                 <div class="imp-val">4,26× → 1,66×</div>
-                <div class="imp-sub">Penurunan edit berulang per tiket (Sep → Nov) berkat format ringkas berbasis AC.</div>
+                <div class="imp-sub">Revisi teks per tiket turun tajam (Sep 4,26× · Okt 4,25× → Nov 1,66×).</div>
               </div>
               <div class="imp-card">
-                <div class="imp-lbl">Tiket Mental ke Status Revisi</div>
+                <div class="imp-lbl">Transisi ke Status Revisi</div>
                 <div class="imp-val">71 → 34 → 19</div>
-                <div class="imp-sub">Penurunan rework konsisten seiring 277+ bukti uji &amp; triage awal di Jira.</div>
+                <div class="imp-sub">Total transisi Revisi berdasarkan bulan tiket dibuat (52 → 26 → 18 tiket unik).</div>
               </div>
             </div>
             <div class="flow-grid">
@@ -531,6 +531,38 @@ window.SITE_DATA = {
               <div class="flow-step"><div class="step-num">04 · QA</div>277+ bukti uji &amp; triage awal di Jira</div>
               <div class="flow-step final"><div class="step-num">05 · Rekon</div>40 Rekon · 4 Live · 171/160 SP</div>
             </div>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box-title">Rincian Data Audit Live Jira (Agu – Nov 2026)</div>
+            <div class="audit-grid" style="margin-bottom:12px;">
+              <div class="audit-card">
+                <div class="audit-card-title"><span>Volume Subtask Dibuat / Bulan</span><span class="sub">n = 463</span></div>
+                <div class="hbar-list">
+                  <div class="hbar-row"><span class="hbar-lbl">Agu 2026</span><div class="hbar-track"><div class="hbar-fill muted" style="width:24%;"></div></div><span class="hbar-val">41</span></div>
+                  <div class="hbar-row"><span class="hbar-lbl">Sep 2026</span><div class="hbar-track"><div class="hbar-fill" style="width:78%;"></div></div><span class="hbar-val">134</span></div>
+                  <div class="hbar-row"><span class="hbar-lbl">Okt 2026</span><div class="hbar-track"><div class="hbar-fill" style="width:68%;"></div></div><span class="hbar-val">117</span></div>
+                  <div class="hbar-row"><span class="hbar-lbl">Nov 2026</span><div class="hbar-track"><div class="hbar-fill sig" style="width:100%;"></div></div><span class="hbar-val sig">171</span></div>
+                </div>
+              </div>
+              <div class="audit-card">
+                <div class="audit-card-title"><span>Rata-rata Edit Deskripsi / Tiket</span><span class="sub">Changelog</span></div>
+                <div class="hbar-list">
+                  <div class="hbar-row"><span class="hbar-lbl">Sep (n=154)</span><div class="hbar-track"><div class="hbar-fill warn" style="width:100%;"></div></div><span class="hbar-val">4,26×</span></div>
+                  <div class="hbar-row"><span class="hbar-lbl">Okt (n=134)</span><div class="hbar-track"><div class="hbar-fill warn" style="width:99%;"></div></div><span class="hbar-val">4,25×</span></div>
+                  <div class="hbar-row"><span class="hbar-lbl">Nov (n=204)</span><div class="hbar-track"><div class="hbar-fill sig" style="width:39%;"></div></div><span class="hbar-val sig">1,66×</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="table-wrap"><table class="data-table compact">
+              <thead><tr><th>Gaya Penulisan Tiket (Studi Kasus)</th><th>Periode</th><th>Karakteristik</th><th>Edit Deskripsi</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Gaya A · Naratif Awal</strong></td><td>Agu 2026</td><td>Mudah dibaca QA namun belum terstandar AC/DoD.</td><td><strong>9× edit</strong></td></tr>
+                <tr><td><strong>Gaya B · PRD + AI Panjang</strong></td><td>Okt 2026</td><td>Terlalu padat istilah teknis; memicu klarifikasi ulang.</td><td><strong>18× edit</strong></td></tr>
+                <tr><td><strong>Gaya C · Ringkas Berbasis AC</strong></td><td>Nov 2026</td><td>AC bernomor, singkat &amp; tegas (sampel 40 tiket).</td><td class="status-fixed">1,20× avg (1–3×)</td></tr>
+              </tbody>
+            </table></div>
+            <div class="audit-note"><strong>Catatan Integritas Data:</strong> Audit langsung board Jira (<code>543</code> tiket dibuat sejak Agu 2026: <code>3</code> Epic, <code>59</code> Story, <code>463</code> Subtask, <code>18</code> Bug; kode tiket asli disamarkan NDA). Grafik bulanan memakai <strong>jumlah subtask</strong> (bukan SP) agar tidak tercampur dengan metrik <code>765 SP</code> level Story pada CV.</div>
           </div>
 
           <div class="modal-box">
@@ -614,6 +646,47 @@ window.SITE_DATA = {
                 Dokumentasi <strong>23 dari 37 bug formal tim</strong> dengan bukti visual &amp; retesting (<strong>14 Fixed</strong> pre-release), skenario UAT bersama 2 Dev &amp; tim QA, plus weekly QA progress report tiap Jumat.
               </div>
             </div>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box-title">Komposisi Data Pengujian &amp; Defect Log (Audit 12 Workbook)</div>
+            <div class="audit-grid" style="margin-bottom:12px;">
+              <div class="audit-card">
+                <div class="audit-card-title"><span>Status 669 Test Case (Porsi Saya)</span><span class="sub">11 Workbook</span></div>
+                <div class="seg-meter" aria-label="616 Pass, 12 Fail, 41 Tanpa Status">
+                  <span class="seg-pass" style="width:92.1%;"></span>
+                  <span class="seg-fail" style="width:1.8%;"></span>
+                  <span class="seg-blank" style="width:6.1%;"></span>
+                </div>
+                <div class="seg-legend">
+                  <span class="seg-legend-item"><span class="seg-dot seg-pass"></span><strong>616</strong> Pass (92,1%)</span>
+                  <span class="seg-legend-item"><span class="seg-dot seg-fail"></span><strong>12</strong> Fail (1,8%)</span>
+                  <span class="seg-legend-item"><span class="seg-dot seg-blank"></span><strong>41</strong> Belum Diisi (6,1%)</span>
+                </div>
+                <div class="audit-card-title" style="margin-top:14px;"><span>Status 23 Bug Formal (dari 37 Tim)</span><span class="sub">Fail Report</span></div>
+                <div class="seg-meter" aria-label="20 High, 3 Low">
+                  <span class="seg-high" style="width:87%;"></span>
+                  <span class="seg-blank" style="width:13%;"></span>
+                </div>
+                <div class="seg-legend">
+                  <span class="seg-legend-item"><span class="seg-dot seg-high"></span><strong>20</strong> High (87%)</span>
+                  <span class="seg-legend-item"><span class="seg-dot seg-blank"></span><strong>3</strong> Low</span>
+                  <span class="seg-legend-item"><span class="seg-dot seg-pass"></span><strong>14</strong> Fixed · 9 Retest Belum Dicatat</span>
+                </div>
+              </div>
+              <div class="audit-card">
+                <div class="audit-card-title"><span>Distribusi 669 Test Case / Modul</span><span class="sub">6 Modul</span></div>
+                <div class="hbar-list">
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">QE (Capex/Opex)</span><div class="hbar-track"><div class="hbar-fill" style="width:100%;"></div></div><span class="hbar-val">317</span></div>
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">Recovery</span><div class="hbar-track"><div class="hbar-fill" style="width:33.4%;"></div></div><span class="hbar-val">106</span></div>
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">Rekon &amp; QE</span><div class="hbar-track"><div class="hbar-fill" style="width:29.3%;"></div></div><span class="hbar-val">93</span></div>
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">Helpdesk</span><div class="hbar-track"><div class="hbar-fill" style="width:25.2%;"></div></div><span class="hbar-val">80</span></div>
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">Tiket Gamas</span><div class="hbar-track"><div class="hbar-fill" style="width:19.9%;"></div></div><span class="hbar-val">63</span></div>
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">DAMAN</span><div class="hbar-track"><div class="hbar-fill muted" style="width:6%;"></div></div><span class="hbar-val">10</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="audit-note"><strong>Catatan Kejujuran Data:</strong> Angka penurunan <em>defect leakage</em> (<code>~30% → ~10%</code>) merupakan <strong>estimasi bersama Tech Lead</strong> berdasarkan penurunan temuan pasca-rilis pada alur inti, bukan hasil pengukuran telemetry otomatis. Baris <code>Belum Diisi (41)</code> &amp; <code>9 Retest Belum Dicatat</code> dibiarkan apa adanya sesuai isi dokumen kerja asli (tidak diklaim sebagai Pass/Open).</div>
           </div>
 
           <div class="modal-box">
@@ -864,19 +937,19 @@ use: { storageState: 'session.json' };</pre>
             <div class="modal-box-title">Process Standardization Impact (Sep – Nov 2026)</div>
             <div class="imp-grid" style="margin-bottom:12px;">
               <div class="imp-card">
-                <div class="imp-lbl">Ticket Description Completeness</div>
-                <div class="imp-val">75.1% → 96.9%</div>
-                <div class="imp-sub">Structured with Acceptance Criteria, DoD &amp; actionable QA guides.</div>
+                <div class="imp-lbl">Tickets With Description</div>
+                <div class="imp-val">82.0% → 99.0%</div>
+                <div class="imp-sub">Issues created with active specs (Aug 41/50 → Nov 202/204; Oct 100%).</div>
               </div>
               <div class="imp-card">
-                <div class="imp-lbl">Avg. Ticket Description Edits</div>
+                <div class="imp-lbl">Avg. Description Edits</div>
                 <div class="imp-val">4.26× → 1.66×</div>
-                <div class="imp-sub">Fewer rewrites per ticket (Sep → Nov) via concise AC-driven formatting.</div>
+                <div class="imp-sub">Sharp drop in text rewrites (Sep 4.26× · Oct 4.25× → Nov 1.66×).</div>
               </div>
               <div class="imp-card">
-                <div class="imp-lbl">Tickets Returning to Revision</div>
+                <div class="imp-lbl">Revision Status Bounces</div>
                 <div class="imp-val">71 → 34 → 19</div>
-                <div class="imp-sub">Consistent drop in rework supported by 277+ QA records &amp; scope triage.</div>
+                <div class="imp-sub">Transitions into Revision by ticket created month (52 → 26 → 18 unique tickets).</div>
               </div>
             </div>
             <div class="flow-grid">
@@ -886,6 +959,38 @@ use: { storageState: 'session.json' };</pre>
               <div class="flow-step"><div class="step-num">04 · QA</div>277+ QA records &amp; scope triage</div>
               <div class="flow-step final"><div class="step-num">05 · Rekon</div>40 Rekon · 4 Live · 171/160 SP</div>
             </div>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box-title">Live Jira Audit Breakdown (Aug – Nov 2026)</div>
+            <div class="audit-grid" style="margin-bottom:12px;">
+              <div class="audit-card">
+                <div class="audit-card-title"><span>Subtasks Created / Month</span><span class="sub">n = 463</span></div>
+                <div class="hbar-list">
+                  <div class="hbar-row"><span class="hbar-lbl">Aug 2026</span><div class="hbar-track"><div class="hbar-fill muted" style="width:24%;"></div></div><span class="hbar-val">41</span></div>
+                  <div class="hbar-row"><span class="hbar-lbl">Sep 2026</span><div class="hbar-track"><div class="hbar-fill" style="width:78%;"></div></div><span class="hbar-val">134</span></div>
+                  <div class="hbar-row"><span class="hbar-lbl">Oct 2026</span><div class="hbar-track"><div class="hbar-fill" style="width:68%;"></div></div><span class="hbar-val">117</span></div>
+                  <div class="hbar-row"><span class="hbar-lbl">Nov 2026</span><div class="hbar-track"><div class="hbar-fill sig" style="width:100%;"></div></div><span class="hbar-val sig">171</span></div>
+                </div>
+              </div>
+              <div class="audit-card">
+                <div class="audit-card-title"><span>Avg. Description Edits / Ticket</span><span class="sub">Changelog</span></div>
+                <div class="hbar-list">
+                  <div class="hbar-row"><span class="hbar-lbl">Sep (n=154)</span><div class="hbar-track"><div class="hbar-fill warn" style="width:100%;"></div></div><span class="hbar-val">4.26×</span></div>
+                  <div class="hbar-row"><span class="hbar-lbl">Oct (n=134)</span><div class="hbar-track"><div class="hbar-fill warn" style="width:99%;"></div></div><span class="hbar-val">4.25×</span></div>
+                  <div class="hbar-row"><span class="hbar-lbl">Nov (n=204)</span><div class="hbar-track"><div class="hbar-fill sig" style="width:39%;"></div></div><span class="hbar-val sig">1.66×</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="table-wrap"><table class="data-table compact">
+              <thead><tr><th>Ticket Writing Style (Sampled)</th><th>Period</th><th>Characteristics</th><th>Desc. Edits</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Style A · Free-Form Narrative</strong></td><td>Aug 2026</td><td>Readable for QA, but lacked formal AC/DoD structure.</td><td><strong>9× edits</strong></td></tr>
+                <tr><td><strong>Style B · Verbose PRD + AI</strong></td><td>Oct 2026</td><td>Too dense with technical jargon; drove re-clarifications.</td><td><strong>18× edits</strong></td></tr>
+                <tr><td><strong>Style C · Concise AC-Driven</strong></td><td>Nov 2026</td><td>Numbered ACs, crisp &amp; actionable (40-ticket sample).</td><td class="status-fixed">1.20× avg (1–3×)</td></tr>
+              </tbody>
+            </table></div>
+            <div class="audit-note"><strong>Data Integrity Note:</strong> Audited directly from the Jira board (<code>543</code> issues created since Aug 2026: <code>3</code> Epics, <code>59</code> Stories, <code>463</code> Subtasks, <code>18</code> Bugs; real ticket IDs redacted per NDA). Monthly charts count <strong>subtasks</strong> (not Story Points) to avoid conflating subtask totals with the CV's Story-level <code>765 SP</code> metric.</div>
           </div>
 
           <div class="modal-box">
@@ -969,6 +1074,47 @@ use: { storageState: 'session.json' };</pre>
                 Tracked <strong>23 of 37 formal team defects</strong> with visual proof &amp; retesting (<strong>14 Fixed</strong> pre-release), UAT scenarios with 2 Devs &amp; QA peers, plus weekly Friday QA progress reports.
               </div>
             </div>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box-title">Test Execution &amp; Defect Log Breakdown (12 Workbooks Audited)</div>
+            <div class="audit-grid" style="margin-bottom:12px;">
+              <div class="audit-card">
+                <div class="audit-card-title"><span>669 Test Cases (My Contribution)</span><span class="sub">11 Workbooks</span></div>
+                <div class="seg-meter" aria-label="616 Passed, 12 Failed, 41 Unlogged">
+                  <span class="seg-pass" style="width:92.1%;"></span>
+                  <span class="seg-fail" style="width:1.8%;"></span>
+                  <span class="seg-blank" style="width:6.1%;"></span>
+                </div>
+                <div class="seg-legend">
+                  <span class="seg-legend-item"><span class="seg-dot seg-pass"></span><strong>616</strong> Passed (92.1%)</span>
+                  <span class="seg-legend-item"><span class="seg-dot seg-fail"></span><strong>12</strong> Failed (1.8%)</span>
+                  <span class="seg-legend-item"><span class="seg-dot seg-blank"></span><strong>41</strong> Unlogged (6.1%)</span>
+                </div>
+                <div class="audit-card-title" style="margin-top:14px;"><span>23 Formal Bugs (of 37 Team Bugs)</span><span class="sub">Fail Report</span></div>
+                <div class="seg-meter" aria-label="20 High, 3 Low">
+                  <span class="seg-high" style="width:87%;"></span>
+                  <span class="seg-blank" style="width:13%;"></span>
+                </div>
+                <div class="seg-legend">
+                  <span class="seg-legend-item"><span class="seg-dot seg-high"></span><strong>20</strong> High (87%)</span>
+                  <span class="seg-legend-item"><span class="seg-dot seg-blank"></span><strong>3</strong> Low</span>
+                  <span class="seg-legend-item"><span class="seg-dot seg-pass"></span><strong>14</strong> Fixed · 9 Retest Blank</span>
+                </div>
+              </div>
+              <div class="audit-card">
+                <div class="audit-card-title"><span>669 Test Cases by Module</span><span class="sub">6 Modules</span></div>
+                <div class="hbar-list">
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">QE (Capex/Opex)</span><div class="hbar-track"><div class="hbar-fill" style="width:100%;"></div></div><span class="hbar-val">317</span></div>
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">Recovery</span><div class="hbar-track"><div class="hbar-fill" style="width:33.4%;"></div></div><span class="hbar-val">106</span></div>
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">Rekon &amp; QE</span><div class="hbar-track"><div class="hbar-fill" style="width:29.3%;"></div></div><span class="hbar-val">93</span></div>
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">Helpdesk</span><div class="hbar-track"><div class="hbar-fill" style="width:25.2%;"></div></div><span class="hbar-val">80</span></div>
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">Gamas Tickets</span><div class="hbar-track"><div class="hbar-fill" style="width:19.9%;"></div></div><span class="hbar-val">63</span></div>
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">DAMAN</span><div class="hbar-track"><div class="hbar-fill muted" style="width:6%;"></div></div><span class="hbar-val">10</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="audit-note"><strong>Data Integrity Note:</strong> The estimated <em>defect leakage</em> drop (<code>~30% → ~10%</code>) is an <strong>internal estimate reviewed with the Tech Lead</strong> based on fewer post-release issues on core flows—not automated production telemetry. <code>41 Unlogged</code> test rows and <code>9 Retest Blank</code> entries reflect the original workbook cells as-is rather than being claimed as Passed or Open.</div>
           </div>
 
           <div class="modal-box">

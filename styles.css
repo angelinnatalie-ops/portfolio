@@ -1306,6 +1306,104 @@ a.pill-neutral:hover { border-color: var(--accent); color: var(--accent-text); b
   border: 1px solid var(--signal-border);
 }
 
+/* ---- Data-Backed Audit Blocks (PM Jira Audit & QA Excel Composition) ---- */
+.audit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.audit-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 13px 15px;
+}
+.audit-card-title {
+  font-size: 11.4px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--text);
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.audit-card-title span.sub {
+  font-weight: 500;
+  font-size: 10.8px;
+  color: var(--text-soft);
+  font-family: "JetBrains Mono", monospace;
+}
+.hbar-list {
+  display: grid;
+  gap: 8px;
+  font-variant-numeric: tabular-nums;
+}
+.hbar-row {
+  display: grid;
+  grid-template-columns: 82px 1fr auto;
+  align-items: center;
+  gap: 9px;
+  font-size: 11.8px;
+}
+.hbar-row.wide-lbl { grid-template-columns: 112px 1fr auto; }
+.hbar-lbl { color: var(--muted); font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hbar-track {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--bg-soft);
+  overflow: hidden;
+}
+.hbar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--accent);
+}
+.hbar-fill.muted { background: var(--text-soft); opacity: 0.55; }
+.hbar-fill.sig { background: var(--signal); }
+.hbar-fill.warn { background: #B45309; }
+[data-theme="dark"] .hbar-fill.warn { background: #E3A857; }
+.hbar-val { font-weight: 700; color: var(--text); font-size: 11.6px; white-space: nowrap; }
+.hbar-val.sig { color: var(--signal); }
+
+.seg-meter {
+  display: flex;
+  height: 12px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--bg-soft);
+  gap: 2px;
+  margin-bottom: 10px;
+}
+.seg-meter > span { display: block; height: 100%; }
+.seg-pass { background: var(--signal); }
+.seg-fail { background: #C2410C; }
+.seg-blank { background: var(--border-strong); }
+.seg-high { background: #1C3D6E; }
+[data-theme="dark"] .seg-fail { background: #E0825A; }
+[data-theme="dark"] .seg-high { background: #8FB6EE; }
+
+.seg-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  font-size: 11.6px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.seg-legend-item { display: inline-flex; align-items: center; gap: 6px; }
+.seg-dot { width: 8px; height: 8px; border-radius: 999px; flex-shrink: 0; }
+.audit-note {
+  margin-top: 10px;
+  font-size: 11.5px;
+  line-height: 1.52;
+  color: var(--text-soft);
+}
+.audit-note strong { color: var(--muted); font-weight: 600; }
+.data-table.compact th, .data-table.compact td { padding: 8px 11px; font-size: 12.2px; font-variant-numeric: tabular-nums; }
+.data-table td strong { color: var(--text); font-weight: 600; }
+
 .lightbox {
   display: none;
   position: fixed;
@@ -1388,10 +1486,11 @@ a.pill-neutral:hover { border-color: var(--accent); color: var(--accent-text); b
 }
 
 @media (max-width: 640px) {
-  .grid-3, .grid-2, .pillar-grid, .proj-grid-v2, .star-grid, .imp-grid, .ba-grid, .exec-grid,
+  .grid-3, .grid-2, .pillar-grid, .proj-grid-v2, .star-grid, .imp-grid, .ba-grid, .exec-grid, .audit-grid,
   .gallery-grid, .gallery-grid.three, .flow-grid, .modal-kpis, .modal-kpis.cols-4 {
     grid-template-columns: 1fr;
   }
+  .hbar-row.wide-lbl { grid-template-columns: 96px 1fr auto; }
   .grid-3 > :nth-child(3):last-child, .proj-card.featured { grid-column: auto; }
   .timeline { padding-left: 18px; }
   .company-banner::before { left: -25px; }
