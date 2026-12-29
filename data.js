@@ -123,13 +123,13 @@ window.SITE_DATA = {
       p5_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Masalah</span><span class='proj-pr-val'>Catatan pengujian meter dan arsip surat harian rawan selisih serta lambat ditelusuri.</span></div><div class='proj-pr-row'><span class='proj-pr-lbl sig'>Hasil</span><span class='proj-pr-val res'>Rekap Excel tervalidasi &amp; <strong>systematic filing</strong> surat masuk/keluar divisi tertata.</span></div>",
       p5_tools: "<span class='proj-chip'>Microsoft Excel</span><span class='proj-chip'>Data Validation</span><span class='proj-chip'>Systematic Filing</span>",
       p5_period: "Juni 2022 – Juli 2022",
-      open_detail: "Bedah STAR →",
+      open_detail: "Lihat Detail →",
 
       // CTA Bands
       cta_title: "Siap berdiskusi untuk peran IT Project Manager atau Software QA?",
       cta_sub: "Tersedia untuk posisi full-time (onsite, hybrid, maupun remote) dengan rekam jejak terukur di proyek enterprise.",
-      exp_cta_title: "Ingin melihat bedah STAR & contoh format dokumentasinya?",
-      exp_cta_sub: "Setiap peran di atas dilengkapi bedah studi kasus STAR, dampak standardisasi proses, dan contoh artefak kerja aman NDA.",
+      exp_cta_title: "Ingin melihat detail studi kasus & contoh format dokumentasinya?",
+      exp_cta_sub: "Setiap peran di atas dilengkapi rincian studi kasus, dampak standardisasi proses, dan contoh artefak kerja aman NDA.",
 
       // EXPERIENCE PAGE
       exp_eyebrow: "Riwayat Karier",
@@ -180,7 +180,7 @@ window.SITE_DATA = {
       // PROJECTS PAGE
       proj_eyebrow: "Bukti Kerja & Studi Kasus",
       proj_title: "Proyek & Dokumentasi",
-      proj_lead: "Lima studi kasus terstruktur dengan kerangka STAR, tools yang dipakai langsung di lapangan, dan contoh artefak kerja yang aman secara NDA.",
+      proj_lead: "Lima studi kasus terstruktur lengkap dengan alur kerja, tools yang dipakai langsung di lapangan, dan contoh artefak kerja yang aman secara NDA.",
       f_all: "Semua (5)",
       f_pm: "IT PM (1)",
       f_qa: "QA & Automation (2)",
@@ -338,7 +338,7 @@ window.SITE_DATA = {
       p5_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Problem</span><span class='proj-pr-val'>Daily meter test logs and correspondence risked inaccuracies and slow retrieval.</span></div><div class='proj-pr-row'><span class='proj-pr-lbl sig'>Result</span><span class='proj-pr-val res'>Validated Excel recaps &amp; <strong>systematic filing</strong> established across unit archives.</span></div>",
       p5_tools: "<span class='proj-chip'>Microsoft Excel</span><span class='proj-chip'>Data Validation</span><span class='proj-chip'>Systematic Filing</span>",
       p5_period: "June 2022 – July 2022",
-      open_detail: "View STAR →",
+      open_detail: "View Details →",
 
       // CTA Bands
       cta_title: "Looking for an IT Project Manager or Software QA?",
@@ -445,7 +445,7 @@ window.SITE_DATA = {
   modals: {
     id: {
       pm: {
-        eyebrow: "STUDI KASUS 01 · IT PROJECT MANAGEMENT (STAR)",
+        eyebrow: "STUDI KASUS 01 · IT PROJECT MANAGEMENT",
         title: "DiGASSS: End-to-End Delivery, Sprint Capacity & Tata Kelola SPK",
         meta: "IT Project Manager Intern · PT Qansa Solusi Indonesia (Klien: PT Telkom Infrastruktur Indonesia / TIF Regional I) · Agustus 2026 – Desember 2026",
         html: `
@@ -457,7 +457,7 @@ window.SITE_DATA = {
           </div>
 
           <div class="modal-box">
-            <div class="modal-box-title">Bedah Studi Kasus — Kerangka STAR</div>
+            <div class="modal-box-title">Ringkasan Konteks &amp; Hasil Proyek</div>
             <div class="star-grid">
               <div class="star-card">
                 <div class="star-head"><span class="star-badge">S</span><span class="star-title">Situation (Konteks &amp; Risiko Proyek)</span></div>
@@ -557,7 +557,7 @@ window.SITE_DATA = {
       },
 
       qa: {
-        eyebrow: "STUDI KASUS 02 · MANUAL SOFTWARE QA & UAT (STAR)",
+        eyebrow: "STUDI KASUS 02 · MANUAL SOFTWARE QA & UAT",
         title: "DiGASSS: Validasi Web & Mobile Lintas 6 Modul & 24 Peran RBAC",
         meta: "Software QA Intern · PT Qansa Solusi Indonesia · April 2026 – Juli 2026",
         html: `
@@ -569,7 +569,7 @@ window.SITE_DATA = {
           </div>
 
           <div class="modal-box">
-            <div class="modal-box-title">Bedah Studi Kasus — Kerangka STAR</div>
+            <div class="modal-box-title">Ringkasan Konteks &amp; Hasil Proyek</div>
             <div class="star-grid">
               <div class="star-card">
                 <div class="star-head"><span class="star-badge">S</span><span class="star-title">Situation (Konteks &amp; Masalah)</span></div>
@@ -683,7 +683,7 @@ window.SITE_DATA = {
       },
 
       auto: {
-        eyebrow: "STUDI KASUS 03 · PLAYWRIGHT E2E AUTOMATION (STAR)",
+        eyebrow: "STUDI KASUS 03 · PLAYWRIGHT E2E AUTOMATION",
         title: "DiGASSS: Optimasi Autentikasi OTP & Skrip E2E Playwright",
         meta: "Software QA Intern · PT Qansa Solusi Indonesia · Juli 2026 (Inisiatif 1 Bulan)",
         html: `
@@ -694,7 +694,7 @@ window.SITE_DATA = {
           </div>
 
           <div class="modal-box">
-            <div class="modal-box-title">Bedah Studi Kasus — Kerangka STAR</div>
+            <div class="modal-box-title">Ringkasan Konteks &amp; Hasil Proyek</div>
             <div class="star-grid">
               <div class="star-card">
                 <div class="star-head"><span class="star-badge">S</span><span class="star-title">Situation (Konteks &amp; Hambatan)</span></div>
@@ -736,7 +736,7 @@ use: { storageState: 'session.json' };</pre>
       },
 
       lkpbest: {
-        eyebrow: "STUDI KASUS 04 · TUGAS AKHIR USU (STAR)",
+        eyebrow: "STUDI KASUS 04 · TUGAS AKHIR USU",
         title: "Sistem Informasi Kursus Berbasis Web — LKP BEST Binjai",
         meta: "D3 Teknik Informatika USU (IPK 3.7/4.0) · Pengembang & Manual Tester · 2022 – 2023",
         html: `
@@ -747,7 +747,7 @@ use: { storageState: 'session.json' };</pre>
           </div>
 
           <div class="modal-box">
-            <div class="modal-box-title">Bedah Studi Kasus — Kerangka STAR</div>
+            <div class="modal-box-title">Ringkasan Konteks &amp; Hasil Proyek</div>
             <div class="star-grid">
               <div class="star-card">
                 <div class="star-head"><span class="star-badge">S</span><span class="star-title">Situation</span></div>
@@ -790,7 +790,7 @@ use: { storageState: 'session.json' };</pre>
       },
 
       pdam: {
-        eyebrow: "STUDI KASUS 05 · ADMINISTRASI OPERASIONAL (STAR)",
+        eyebrow: "STUDI KASUS 05 · ADMINISTRASI OPERASIONAL",
         title: "Validasi Data Uji Meter & Arsip — PDAM Tirtanadi Medan Kota",
         meta: "Admin Intern (PKL) · Unit Bengkel Meter · Juni 2022 – Juli 2022",
         html: `
@@ -801,7 +801,7 @@ use: { storageState: 'session.json' };</pre>
           </div>
 
           <div class="modal-box">
-            <div class="modal-box-title">Bedah Studi Kasus — Kerangka STAR</div>
+            <div class="modal-box-title">Ringkasan Konteks &amp; Hasil Proyek</div>
             <div class="star-grid">
               <div class="star-card">
                 <div class="star-head"><span class="star-badge">S</span><span class="star-title">Situation</span></div>
@@ -842,7 +842,7 @@ use: { storageState: 'session.json' };</pre>
 
     en: {
       pm: {
-        eyebrow: "CASE STUDY 01 · IT PROJECT MANAGEMENT (STAR)",
+        eyebrow: "CASE STUDY 01 · IT PROJECT MANAGEMENT",
         title: "DiGASSS: End-to-End Delivery, Sprint Capacity & SPK Governance",
         meta: "IT Project Manager Intern · PT Qansa Solusi Indonesia (Client: PT Telkom Infrastruktur Indonesia / TIF Regional I) · August 2026 – December 2026",
         html: `
@@ -854,7 +854,7 @@ use: { storageState: 'session.json' };</pre>
           </div>
 
           <div class="modal-box">
-            <div class="modal-box-title">Case Study Breakdown — STAR Framework</div>
+            <div class="modal-box-title">Project Summary &amp; Outcomes</div>
             <div class="star-grid">
               <div class="star-card">
                 <div class="star-head"><span class="star-badge">S</span><span class="star-title">Situation</span></div>
@@ -954,7 +954,7 @@ use: { storageState: 'session.json' };</pre>
       },
 
       qa: {
-        eyebrow: "CASE STUDY 02 · MANUAL SOFTWARE QA & UAT (STAR)",
+        eyebrow: "CASE STUDY 02 · MANUAL SOFTWARE QA & UAT",
         title: "DiGASSS: Web & Mobile Validation Across 6 Modules & 24 RBAC Roles",
         meta: "Software QA Intern · PT Qansa Solusi Indonesia · April 2026 – July 2026",
         html: `
@@ -966,7 +966,7 @@ use: { storageState: 'session.json' };</pre>
           </div>
 
           <div class="modal-box">
-            <div class="modal-box-title">Case Study Breakdown — STAR Framework</div>
+            <div class="modal-box-title">Project Summary &amp; Outcomes</div>
             <div class="star-grid">
               <div class="star-card">
                 <div class="star-head"><span class="star-badge">S</span><span class="star-title">Situation</span></div>
@@ -1080,7 +1080,7 @@ use: { storageState: 'session.json' };</pre>
       },
 
       auto: {
-        eyebrow: "CASE STUDY 03 · PLAYWRIGHT E2E AUTOMATION (STAR)",
+        eyebrow: "CASE STUDY 03 · PLAYWRIGHT E2E AUTOMATION",
         title: "DiGASSS: Reusable OTP Login & Playwright E2E Setup",
         meta: "Software QA Intern · PT Qansa Solusi Indonesia · July 2026 (1-Month Initiative)",
         html: `
@@ -1091,7 +1091,7 @@ use: { storageState: 'session.json' };</pre>
           </div>
 
           <div class="modal-box">
-            <div class="modal-box-title">Case Study Breakdown — STAR Framework</div>
+            <div class="modal-box-title">Project Summary &amp; Outcomes</div>
             <div class="star-grid">
               <div class="star-card">
                 <div class="star-head"><span class="star-badge">S</span><span class="star-title">Situation</span></div>
@@ -1133,7 +1133,7 @@ use: { storageState: 'session.json' };</pre>
       },
 
       lkpbest: {
-        eyebrow: "CASE STUDY 04 · USU FINAL PROJECT (STAR)",
+        eyebrow: "CASE STUDY 04 · USU FINAL PROJECT",
         title: "Web-Based Course Information System — LKP BEST Binjai",
         meta: "D3 Informatics Engineering USU (GPA 3.7/4.0) · Developer & Manual Tester · 2022 – 2023",
         html: `
@@ -1144,7 +1144,7 @@ use: { storageState: 'session.json' };</pre>
           </div>
 
           <div class="modal-box">
-            <div class="modal-box-title">Case Study Breakdown — STAR Framework</div>
+            <div class="modal-box-title">Project Summary &amp; Outcomes</div>
             <div class="star-grid">
               <div class="star-card">
                 <div class="star-head"><span class="star-badge">S</span><span class="star-title">Situation</span></div>
@@ -1187,7 +1187,7 @@ use: { storageState: 'session.json' };</pre>
       },
 
       pdam: {
-        eyebrow: "CASE STUDY 05 · OPERATIONS ADMINISTRATION (STAR)",
+        eyebrow: "CASE STUDY 05 · OPERATIONS ADMINISTRATION",
         title: "Meter Test Data Validation & Filing — PDAM Tirtanadi Medan Kota",
         meta: "Admin Intern · Meter Workshop Unit · June 2022 – July 2022",
         html: `
@@ -1198,7 +1198,7 @@ use: { storageState: 'session.json' };</pre>
           </div>
 
           <div class="modal-box">
-            <div class="modal-box-title">Case Study Breakdown — STAR Framework</div>
+            <div class="modal-box-title">Project Summary &amp; Outcomes</div>
             <div class="star-grid">
               <div class="star-card">
                 <div class="star-head"><span class="star-badge">S</span><span class="star-title">Situation</span></div>
