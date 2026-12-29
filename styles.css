@@ -1464,6 +1464,105 @@ a.pill-neutral:hover { border-color: var(--accent); color: var(--accent-text); b
 /* ---- Keyframes ---- */
 @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
 @keyframes modalPop { from { opacity: 0; transform: translateY(14px) scale(0.97); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@keyframes heroRise {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes statusPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(23, 110, 91, 0.42); }
+  55% { box-shadow: 0 0 0 6px rgba(23, 110, 91, 0); }
+}
+@keyframes statusPulseDark {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(114, 206, 181, 0.45); }
+  55% { box-shadow: 0 0 0 6px rgba(114, 206, 181, 0); }
+}
+@keyframes barGrowY {
+  from { transform: scaleY(0); opacity: 0.4; }
+  to { transform: scaleY(1); opacity: 1; }
+}
+@keyframes barGrowX {
+  from { transform: scaleX(0); opacity: 0.5; }
+  to { transform: scaleX(1); opacity: 1; }
+}
+
+/* ---- Subtle Scroll Progress Line (Top of Header) ---- */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2.5px;
+  z-index: 100;
+  background: linear-gradient(90deg, var(--accent), var(--signal));
+  transform-origin: left center;
+  transform: scaleX(0);
+  pointer-events: none;
+}
+
+/* ---- Hero Entrance Choreography & Live Status Pulse ---- */
+.hero-status::before {
+  animation: statusPulse 2.4s ease-out infinite;
+}
+[data-theme="dark"] .hero-status::before {
+  animation: statusPulseDark 2.4s ease-out infinite;
+}
+.hero .hero-status { animation: heroRise 0.48s var(--ease) both; }
+.hero .hero-role { animation: heroRise 0.52s var(--ease) 0.06s both; }
+.hero .hero-name { animation: heroRise 0.56s var(--ease) 0.12s both; }
+.hero .hero-desc { animation: heroRise 0.58s var(--ease) 0.18s both; }
+.hero .hero-actions { animation: heroRise 0.6s var(--ease) 0.24s both; }
+.hero .hero-panel { animation: heroRise 0.65s var(--ease) 0.14s both; }
+.page-head .eyebrow { animation: heroRise 0.42s var(--ease) both; }
+.page-head .page-title { animation: heroRise 0.48s var(--ease) 0.05s both; }
+.page-head .lead { animation: heroRise 0.54s var(--ease) 0.11s both; }
+
+/* ---- Data Bar Animations ---- */
+.trend-bar {
+  transform-origin: bottom center;
+  animation: barGrowY 0.72s var(--ease) both;
+}
+.trend-col.mid .trend-bar { animation-delay: 0.12s; }
+.trend-col.good .trend-bar { animation-delay: 0.24s; }
+
+.modal-body.anim-in .kpi-card { animation: heroRise 0.36s var(--ease) both; }
+.modal-body.anim-in .kpi-card:nth-child(2) { animation-delay: 0.05s; }
+.modal-body.anim-in .kpi-card:nth-child(3) { animation-delay: 0.1s; }
+.modal-body.anim-in .kpi-card:nth-child(4) { animation-delay: 0.15s; }
+.modal-body.anim-in .modal-box { animation: heroRise 0.42s var(--ease) 0.08s both; }
+.modal-body.anim-in .hbar-fill {
+  transform-origin: left center;
+  animation: barGrowX 0.72s var(--ease) 0.12s both;
+}
+.modal-body.anim-in .seg-meter > span {
+  transform-origin: left center;
+  animation: barGrowX 0.68s var(--ease) 0.14s both;
+}
+
+/* ---- Refined Interactive Micro-Lifts ---- */
+.kpi-card, .star-card, .audit-card, .exec-item {
+  transition: transform 0.2s var(--ease), border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.kpi-card:hover, .star-card:hover, .audit-card:hover, .exec-item:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-2-border);
+  box-shadow: var(--shadow-sm);
+}
+.btn-primary {
+  position: relative;
+  overflow: hidden;
+}
+.btn-primary::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, 0.2) 50%, transparent 70%);
+  transform: translateX(-110%);
+  transition: transform 0.55s var(--ease);
+  pointer-events: none;
+}
+.btn-primary:hover::after {
+  transform: translateX(110%);
+}
 
 /* ==========================================================================
    Responsive Breakpoints — Desktop (>=1025), Tablet (641-1024), Mobile (<=640),

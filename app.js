@@ -48,6 +48,9 @@
     const bodyEl = document.getElementById("m-body");
     bodyEl.innerHTML = data.html;
     bodyEl.scrollTop = 0;
+    bodyEl.classList.remove("anim-in");
+    void bodyEl.offsetWidth;
+    bodyEl.classList.add("anim-in");
     return true;
   }
 
@@ -210,13 +213,23 @@
       });
     });
 
-    // Sticky header elevation on scroll
+    // Sticky header elevation + subtle top scroll progress bar
     const header = document.querySelector(".site-header");
-    if (header) {
-      const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 8);
-      window.addEventListener("scroll", onScroll, { passive: true });
-      onScroll();
+    let prog = document.querySelector(".scroll-progress");
+    if (!prog) {
+      prog = document.createElement("div");
+      prog.className = "scroll-progress";
+      prog.setAttribute("aria-hidden", "true");
+      document.body.appendChild(prog);
     }
+    const onScroll = () => {
+      if (header) header.classList.toggle("scrolled", window.scrollY > 8);
+      const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      const pct = Math.min(1, Math.max(0, window.scrollY / maxScroll));
+      prog.style.transform = `scaleX(${pct})`;
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
 
     // Smooth staggered scroll reveal (elements near viewport appear immediately)
     const targets = document.querySelectorAll(
