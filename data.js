@@ -59,8 +59,8 @@ window.SITE_DATA = {
       focus_sub: "Pilih jalur peran yang paling relevan dengan kebutuhan tim Anda untuk langsung melihat studi kasus terkait.",
       pil1_tag: "Jalur 01 · IT Project Management",
       pil1_kpi: "171 / 160 SP Okt",
-      pil1_title: "Tata Kelola Backlog Jira, Agile Sprint & Pelaporan Klien",
-      pil1_desc: "Memecah PRD ke backlog Jira dengan Definition of Done (DoD), menjaga kapasitas 40–45 SP/minggu, menyelaraskan 277+ bukti uji QA di Jira, menekan tiket revisi 71 → 19, serta rutin merilis laporan harian Telegram & 7+ weekly report klien (PDF).",
+      pil1_title: "Delivery 10 Modul, Kontrol Kapasitas Sprint & Tata Kelola SPK",
+      pil1_desc: "Memecah PRD menjadi WBS (59 Story · 463 Subtask), menjaga kapasitas 40–45 SP/minggu pasca overload 101 SP, mengelola risiko & cut-off SPK tgl 25, serta rutin mengirim laporan harian Telegram & 7+ weekly report klien (PDF).",
       pil1_cta: "Lihat studi kasus IT PM →",
 
       pil2_tag: "Jalur 02 · Software QA & Automation",
@@ -82,8 +82,8 @@ window.SITE_DATA = {
       v_sep: "Sep",
       v_oct: "Okt",
       v_nov: "Nov",
-      v_pm_foot: "357/434 Tiket · 277+ Bukti QA · 10 Modul · 765 SP",
-      v_pm_foot_long: "357 / 434 Tiket Terstandar · 277+ Bukti QA · 10 Modul Bisnis · 765 SP",
+      v_pm_foot: "59 Story · 463 Subtask · 12+ Sprint · 765 SP",
+      v_pm_foot_long: "59 Story · 463 Subtask · 12 Sprint Reguler + 1 Agentic · 765 SP",
       v_auto_foot: "3 skrip E2E · 76 assertion · 1× OTP per sesi",
       v_pdam_unit: "Unit Bengkel Meter",
       v_pdam_c1_t: "Validasi",
@@ -94,9 +94,9 @@ window.SITE_DATA = {
       // PROJECT CARDS
       p1_tag: "01 · IT PM",
       p1_role: "IT PM Intern · TIF Reg I",
-      p1_title: "DiGASSS: Standardisasi Jira & Kontrol Sprint",
-      p1_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Masalah</span><span class='proj-pr-val'>Tiket belum punya DoD &amp; panduan uji QA; sprint awal Okt sempat overload (101 SP).</span></div><div class='proj-pr-row'><span class='proj-pr-lbl sig'>Hasil</span><span class='proj-pr-val res'><strong>357/434 tiket</strong> terstandar · <strong>277+ bukti QA</strong> · revisi <strong>71 → 19</strong> · <strong>171/160 SP</strong> Okt.</span></div>",
-      p1_tools: "<span class='proj-chip'>Jira</span><span class='proj-chip'>SDLC / PRD</span><span class='proj-chip'>Agile Sprint</span><span class='proj-chip'>Client Reporting (PDF)</span>",
+      p1_title: "DiGASSS: Delivery End-to-End, Sprint & Governance",
+      p1_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Masalah</span><span class='proj-pr-val'>Overload sprint awal Okt (101 SP), backlog tanpa DoD &amp; risiko meleset cut-off SPK tgl 25.</span></div><div class='proj-pr-row'><span class='proj-pr-lbl sig'>Hasil</span><span class='proj-pr-val res'><strong>40 Rekon · 4 Live (765 SP)</strong> · <strong>171/160 SP</strong> Okt · revisi turun <strong>71 → 19</strong>.</span></div>",
+      p1_tools: "<span class='proj-chip'>WBS &amp; PRD</span><span class='proj-chip'>Sprint Capacity</span><span class='proj-chip'>Risk &amp; SPK</span><span class='proj-chip'>Client Report (PDF)</span>",
       p1_period: "Agustus 2026 – Desember 2026",
 
       p2_tag: "02 · Manual QA",
@@ -276,8 +276,8 @@ window.SITE_DATA = {
       focus_sub: "Jump straight into the project track most relevant to your hiring needs.",
       pil1_tag: "Track 01 · IT Project Management",
       pil1_kpi: "171 / 160 SP Oct",
-      pil1_title: "Jira Backlog Governance, Agile Sprints & Client Reporting",
-      pil1_desc: "Translating PRDs into Definition-of-Done backlogs, enforcing 40–45 SP/week capacity guardrails, aligning 277+ QA records in Jira, cutting Revision tickets 71 → 19, and delivering daily Telegram updates & 7+ Friday client reports (PDF).",
+      pil1_title: "10-Module Delivery, Sprint Capacity & SPK Governance",
+      pil1_desc: "Translating PRDs into structured WBS (59 Stories · 463 Subtasks), guarding 40–45 SP/week capacity after a 101 SP overload, managing risks & day-25 SPK cut-offs, and delivering daily Telegram updates & 7+ Friday client PDFs.",
       pil1_cta: "Explore IT PM case study →",
 
       pil2_tag: "Track 02 · Software QA & Automation",
@@ -299,8 +299,8 @@ window.SITE_DATA = {
       v_sep: "Sep",
       v_oct: "Oct",
       v_nov: "Nov",
-      v_pm_foot: "357/434 Tickets · 277+ QA Proof · 10 Modules · 765 SP",
-      v_pm_foot_long: "357 / 434 Standardized Tickets · 277+ QA Records · 10 Business Modules · 765 SP",
+      v_pm_foot: "59 Stories · 463 Subtasks · 12+ Sprints · 765 SP",
+      v_pm_foot_long: "59 Stories · 463 Subtasks · 12 Weekly Sprints + 1 Agentic · 765 SP",
       v_auto_foot: "3 E2E scripts · 76 assertions · 1× OTP per session",
       v_pdam_unit: "Meter Workshop Unit",
       v_pdam_c1_t: "Validation",
@@ -311,9 +311,9 @@ window.SITE_DATA = {
       // PROJECT CARDS
       p1_tag: "01 · IT PM",
       p1_role: "IT PM Intern · TIF Reg I",
-      p1_title: "DiGASSS: Jira Standardization & Sprint Control",
-      p1_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Problem</span><span class='proj-pr-val'>Tickets lacked DoD &amp; QA guides; early Oct sprint overloaded at 101 SP.</span></div><div class='proj-pr-row'><span class='proj-pr-lbl sig'>Result</span><span class='proj-pr-val res'><strong>357/434 tickets</strong> standardized · <strong>277+ QA records</strong> · bounces <strong>71 → 19</strong> · <strong>171/160 SP</strong> Oct.</span></div>",
-      p1_tools: "<span class='proj-chip'>Jira</span><span class='proj-chip'>SDLC / PRD</span><span class='proj-chip'>Agile Sprint</span><span class='proj-chip'>Client Reporting (PDF)</span>",
+      p1_title: "DiGASSS: End-to-End Delivery, Sprint & Governance",
+      p1_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Problem</span><span class='proj-pr-val'>Early Oct sprint overloaded at 101 SP, unstructured backlog &amp; day-25 SPK cut-off risk.</span></div><div class='proj-pr-row'><span class='proj-pr-lbl sig'>Result</span><span class='proj-pr-val res'><strong>40 Rekon · 4 Live (765 SP)</strong> · <strong>171/160 SP</strong> Oct · bounces <strong>71 → 19</strong>.</span></div>",
+      p1_tools: "<span class='proj-chip'>WBS &amp; PRD</span><span class='proj-chip'>Sprint Capacity</span><span class='proj-chip'>Risk &amp; SPK</span><span class='proj-chip'>Client Report (PDF)</span>",
       p1_period: "August 2026 – December 2026",
 
       p2_tag: "02 · Manual QA",
@@ -451,91 +451,53 @@ window.SITE_DATA = {
     id: {
       pm: {
         eyebrow: "STUDI KASUS 01 · IT PROJECT MANAGEMENT (STAR)",
-        title: "DiGASSS: Standardisasi Workflow Jira & Kontrol Kapasitas Sprint",
+        title: "DiGASSS: End-to-End Delivery, Sprint Capacity & Tata Kelola SPK",
         meta: "IT Project Manager Intern · PT Qansa Solusi Indonesia (Klien: PT Telkom Infrastruktur Indonesia / TIF Regional I) · Agustus 2026 – Desember 2026",
         html: `
           <div class="modal-kpis cols-4">
             <div class="kpi-card"><div class="kpi-val">765 SP</div><div class="kpi-lbl">40 Rekon · 4 Live · 10 Modul</div></div>
-            <div class="kpi-card sig"><div class="kpi-val">71 → 19</div><div class="kpi-lbl">Penurunan Tiket Revisi (Sep–Nov)</div></div>
-            <div class="kpi-card sig"><div class="kpi-val">171 / 160 SP</div><div class="kpi-lbl">Target Kontrak SPK Okt 2026</div></div>
-            <div class="kpi-card"><div class="kpi-val">357 / 434</div><div class="kpi-lbl">Tiket Terstandar · 277+ Bukti QA</div></div>
+            <div class="kpi-card sig"><div class="kpi-val">171 / 160 SP</div><div class="kpi-lbl">106,9% Target Kontrak Okt (SPK)</div></div>
+            <div class="kpi-card"><div class="kpi-val">40–45 SP</div><div class="kpi-lbl">Batas Kapasitas Aman / Minggu</div></div>
+            <div class="kpi-card sig"><div class="kpi-val">71 → 19</div><div class="kpi-lbl">Penurunan Revisi (Sep–Nov)</div></div>
           </div>
 
           <div class="modal-box">
             <div class="modal-box-title">Bedah Studi Kasus — Kerangka STAR</div>
             <div class="star-grid">
               <div class="star-card">
-                <div class="star-head"><span class="star-badge">S</span><span class="star-title">Situation (Konteks &amp; Masalah)</span></div>
-                Proyek enterprise <strong>DiGASSS</strong> melayani operasional lapangan TIF Regional I dengan target kontrak bulanan <strong>160 SP</strong>. Pada kondisi awal, banyak tiket Jira hanya berisi catatan teknis singkat tanpa Definition of Done maupun panduan uji QA, laporan bug rawan tidak valid akibat beda ruang lingkup, dan sprint awal Oktober sempat mengalami overload hingga <strong>101 SP</strong> tanpa satu pun Story lolos Rekon.
+                <div class="star-head"><span class="star-badge">S</span><span class="star-title">Situation (Konteks &amp; Risiko Proyek)</span></div>
+                Platform enterprise <strong>DiGASSS</strong> menopang operasional lapangan TIF Regional I dengan target komersial <strong>160 SP/bulan</strong> (cut-off tutup buku SPK tgl 25). Pada awal Oktober terjadi lonjakan beban sprint <strong>101 SP</strong> tanpa satu pun Story selesai Rekon, diperparah backlog ad-hoc dan risiko keterlambatan pelaporan klien.
               </div>
               <div class="star-card">
-                <div class="star-head"><span class="star-badge">T</span><span class="star-title">Task (Mandat &amp; Ruang Lingkup)</span></div>
-                Mengawal delivery <strong>10 modul bisnis</strong> (<em>Recovery, QE Capex/Opex, Rekon LOP/GOP, Monitoring Teknisi &amp; Live Tracking, Tiket Gamas, Helpdesk, dan DAMAN</em>) lintas <strong>2 Developer &amp; 2 QA</strong> bersama Tech Lead: menerjemahkan PRD ke backlog Jira, mengontrol kapasitas sprint, menertibkan jejak uji QA, serta menjaga pelaporan klien &amp; release readiness.
+                <div class="star-head"><span class="star-badge">T</span><span class="star-title">Task (Mandat IT Project Manager)</span></div>
+                Mengawal <em>scope, schedule, capacity, risk,</em> dan <em>stakeholder communication</em> untuk <strong>2 Developer &amp; 2 QA</strong> bersama Tech Lead di <strong>10 modul bisnis + modernisasi platform</strong> (<em>Recovery, QE Capex/Opex, Rekon LOP/GOP, Monitoring Teknisi &amp; Live Tracking, Tiket Gamas, Helpdesk, DAMAN</em>) — 12 sprint mingguan reguler (Sep–Nov) + 1 sprint khusus modernisasi (Des).
               </div>
               <div class="star-card">
-                <div class="star-head"><span class="star-badge">A</span><span class="star-title">Action (Eksekusi &amp; Tata Kelola)</span></div>
-                Menstandardisasi <strong>357 dari 434 tiket Jira</strong> (DoD, alokasi SP/PIC, panduan uji QA); menerapkan batas aman <strong>40–45 SP/minggu</strong>; menyelaraskan <strong>277+ bukti uji QA terstruktur pada komentar Jira</strong> beserta triage awal ruang lingkup &amp; dependensi fitur; menerapkan sampling QA; serta mengirim laporan harian internal (Telegram), <strong>7+ weekly report klien (PDF)</strong> tiap Jumat, dan rekap SP Rekon di Microsoft Excel &amp; Google Sheets.
+                <div class="star-head"><span class="star-badge">A</span><span class="star-title">Action (Eksekusi PM &amp; Tata Kelola)</span></div>
+                Memecah PRD disetujui ke WBS terstruktur (<strong>59 Story · 463 Subtask</strong>) dengan DoD/SP/PIC jelas (<strong>357/434 tiket</strong>); mengawal batas aman <strong>40–45 SP/minggu</strong> &amp; pembagian paralel <em>zero-overlap</em> 2 Dev; memprioritaskan ulang antrean menuju cut-off SPK tgl 25; memitigasi blocker &amp; risiko scope creep; serta menjaga ritme laporan harian (Telegram), <strong>7+ weekly report klien (PDF)</strong> tiap Jumat, dan audit SP Rekon untuk payroll.
               </div>
               <div class="star-card result">
                 <div class="star-head"><span class="star-badge">R</span><span class="star-title">Result &amp; Business Impact</span></div>
-                Mengawal <strong>40 Story lulus validasi klien (Rekon)</strong> dan <strong>4 Story ke Live Production (765 SP)</strong>; mencegah laporan bug tidak valid &amp; mempercepat persetujuan Rekon; menurunkan tiket Revisi dari <strong>71 (Sep) → 19 (Nov)</strong>; mencapai target kontrak Oktober <strong>171 dari 160 SP</strong>; dan menjaga akurasi <strong>payroll 2 Developer</strong>.
+                Menjaga delivery tetap stabil: <strong>40 Story lulus Rekon &amp; 4 Live Production (765 SP)</strong>; memenuhi target kontrak SPK Oktober <strong>171 dari 160 SP (106,9%)</strong>; transisi Revisi turun dari <strong>71× (Sep) → 19× (Nov)</strong>; serta akurasi rekonsiliasi <strong>payroll 2 Developer</strong> dan visibilitas klien terjaga tanpa blind spot.
               </div>
             </div>
           </div>
 
           <div class="modal-box">
-            <div class="modal-box-title">Mekanisme Eksekusi Lapangan (Detail Cara Kerja PM)</div>
-            <div class="exec-grid">
-              <div class="exec-item">
-                <div class="exec-title">01 · Breakdown PRD &amp; Ketajaman Tiket</div>
-                Menguraikan PRD disetujui klien menjadi struktur <em>Epic → Story → Subtask</em> dengan AC bernomor &amp; DoD ringkas (belajar dari kurva revisi deskripsi <strong>4,26× → 1,66×</strong>), serta mengonfirmasi ruang lingkup ambigu ke Tech Lead/klien sebelum coding.
-              </div>
-              <div class="exec-item">
-                <div class="exec-title">02 · Kontrol Kapasitas &amp; Cut-Off SPK Tgl 25</div>
-                Pasca overload awal Oktober (<strong>101 SP</strong>), mengawal batas aman <strong>40–45 SP/minggu</strong> untuk 2 Developer dan menyelaraskan urutan prioritas sprint agar target tutup buku kontrak (<strong>171/160 SP</strong>) tercapai tanpa bottleneck.
-              </div>
-              <div class="exec-item">
-                <div class="exec-title">03 · Triage Awal &amp; 277+ Bukti Uji di Jira</div>
-                Memverifikasi halaman, URL uji, dan dependensi backend sebelum laporan masuk status Revisi Dev, sambil menyatukan <strong>277+ catatan uji QA</strong> berformat <code>Comment by / Replied by</code> di kolom komentar Jira.
-              </div>
-              <div class="exec-item">
-                <div class="exec-title">04 · Pelaporan Multi-Kanal &amp; Audit Payroll</div>
-                Menjaga transparansi lewat daily update internal (Telegram), <strong>7+ weekly report klien (PDF)</strong> setiap Jumat, serta rekonsiliasi SP Rekon per Developer di Microsoft Excel &amp; Google Sheets sebagai dasar payroll akurat.
-              </div>
-            </div>
-          </div>
-
-          <div class="modal-box">
-            <div class="modal-box-title">Dampak Standardisasi Proses (Sep – Nov 2026)</div>
-            <div class="imp-grid" style="margin-bottom:12px;">
-              <div class="imp-card">
-                <div class="imp-lbl">Kelengkapan Deskripsi Tiket</div>
-                <div class="imp-val">82,0% → 99,0%</div>
-                <div class="imp-sub">Tiket dibuat dengan deskripsi aktif (Agu 41/50 → Nov 202/204; Okt 100%).</div>
-              </div>
-              <div class="imp-card">
-                <div class="imp-lbl">Rata-rata Edit Deskripsi</div>
-                <div class="imp-val">4,26× → 1,66×</div>
-                <div class="imp-sub">Revisi teks per tiket turun tajam (Sep 4,26× · Okt 4,25× → Nov 1,66×).</div>
-              </div>
-              <div class="imp-card">
-                <div class="imp-lbl">Transisi ke Status Revisi</div>
-                <div class="imp-val">71 → 34 → 19</div>
-                <div class="imp-sub">Total transisi Revisi berdasarkan bulan tiket dibuat (52 → 26 → 18 tiket unik).</div>
-              </div>
-            </div>
-            <div class="flow-grid">
-              <div class="flow-step"><div class="step-num">01 · PRD</div>Bedah spesifikasi resmi klien TIF</div>
-              <div class="flow-step"><div class="step-num">02 · Jira</div>DoD, SP, PIC &amp; panduan uji (357/434)</div>
-              <div class="flow-step"><div class="step-num">03 · Sprint</div>Kontrol beban 40–45 SP/minggu</div>
-              <div class="flow-step"><div class="step-num">04 · QA</div>277+ bukti uji &amp; triage awal di Jira</div>
-              <div class="flow-step final"><div class="step-num">05 · Rekon</div>40 Rekon · 4 Live · 171/160 SP</div>
-            </div>
-          </div>
-
-          <div class="modal-box">
-            <div class="modal-box-title">Rincian Data Audit Live Jira (Agu – Nov 2026)</div>
+            <div class="modal-box-title">Peta WBS &amp; Volume Delivery Proyek (Audit Live Jira · Agu–Nov 2026)</div>
             <div class="audit-grid" style="margin-bottom:12px;">
+              <div class="audit-card">
+                <div class="audit-card-title"><span>WBS Subtask per Stream / Modul</span><span class="sub">59 Story · 463 Sub</span></div>
+                <div class="hbar-list">
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">Rekon (LOP/GOP)</span><div class="hbar-track"><div class="hbar-fill" style="width:100%;"></div></div><span class="hbar-val">149</span></div>
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">Platform &amp; Core</span><div class="hbar-track"><div class="hbar-fill" style="width:65.1%;"></div></div><span class="hbar-val">97</span></div>
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">Recovery &amp; BOQ</span><div class="hbar-track"><div class="hbar-fill" style="width:55.7%;"></div></div><span class="hbar-val">83</span></div>
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">Monitoring &amp; LT</span><div class="hbar-track"><div class="hbar-fill" style="width:41.6%;"></div></div><span class="hbar-val">62</span></div>
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">QE (Capex/Opex)</span><div class="hbar-track"><div class="hbar-fill" style="width:28.9%;"></div></div><span class="hbar-val">43</span></div>
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">DAMAN &amp; Aset</span><div class="hbar-track"><div class="hbar-fill muted" style="width:12.1%;"></div></div><span class="hbar-val">18</span></div>
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">Helpdesk &amp; Gamas</span><div class="hbar-track"><div class="hbar-fill muted" style="width:7.4%;"></div></div><span class="hbar-val">11</span></div>
+                </div>
+              </div>
               <div class="audit-card">
                 <div class="audit-card-title"><span>Volume Subtask Dibuat / Bulan</span><span class="sub">n = 463</span></div>
                 <div class="hbar-list">
@@ -544,9 +506,7 @@ window.SITE_DATA = {
                   <div class="hbar-row"><span class="hbar-lbl">Okt 2026</span><div class="hbar-track"><div class="hbar-fill" style="width:68%;"></div></div><span class="hbar-val">117</span></div>
                   <div class="hbar-row"><span class="hbar-lbl">Nov 2026</span><div class="hbar-track"><div class="hbar-fill sig" style="width:100%;"></div></div><span class="hbar-val sig">171</span></div>
                 </div>
-              </div>
-              <div class="audit-card">
-                <div class="audit-card-title"><span>Rata-rata Edit Deskripsi / Tiket</span><span class="sub">Changelog</span></div>
+                <div class="audit-card-title" style="margin-top:14px;"><span>Kurva Edit Deskripsi (Changelog)</span><span class="sub">Avg / Tiket</span></div>
                 <div class="hbar-list">
                   <div class="hbar-row"><span class="hbar-lbl">Sep (n=154)</span><div class="hbar-track"><div class="hbar-fill warn" style="width:100%;"></div></div><span class="hbar-val">4,26×</span></div>
                   <div class="hbar-row"><span class="hbar-lbl">Okt (n=134)</span><div class="hbar-track"><div class="hbar-fill warn" style="width:99%;"></div></div><span class="hbar-val">4,25×</span></div>
@@ -554,42 +514,51 @@ window.SITE_DATA = {
                 </div>
               </div>
             </div>
+            <div class="audit-note"><strong>Catatan Integritas Data:</strong> Audit langsung board Jira (<code>543</code> tiket sejak Agu 2026: <code>3</code> Epic, <code>59</code> Story, <code>463</code> Subtask, <code>18</code> Bug; kode tiket disamarkan NDA). Grafik bulanan memakai <strong>jumlah subtask</strong> agar tidak tercampur dengan metrik <code>765 SP</code> level Story pada CV.</div>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box-title">Risk Register &amp; Mitigasi Proyek (Peran Nyata PM)</div>
             <div class="table-wrap"><table class="data-table compact">
-              <thead><tr><th>Gaya Penulisan Tiket (Studi Kasus)</th><th>Periode</th><th>Karakteristik</th><th>Edit Deskripsi</th></tr></thead>
+              <thead><tr><th>Risiko Utama</th><th>Dampak Bisnis</th><th>Aksi Mitigasi PM</th></tr></thead>
               <tbody>
-                <tr><td><strong>Gaya A · Naratif Awal</strong></td><td>Agu 2026</td><td>Mudah dibaca QA namun belum terstandar AC/DoD.</td><td><strong>9× edit</strong></td></tr>
-                <tr><td><strong>Gaya B · PRD + AI Panjang</strong></td><td>Okt 2026</td><td>Terlalu padat istilah teknis; memicu klarifikasi ulang.</td><td><strong>18× edit</strong></td></tr>
-                <tr><td><strong>Gaya C · Ringkas Berbasis AC</strong></td><td>Nov 2026</td><td>AC bernomor, singkat &amp; tegas (sampel 40 tiket).</td><td class="status-fixed">1,20× avg (1–3×)</td></tr>
+                <tr><td><strong>Overload Sprint (101 SP awal Okt)</strong></td><td>Carry-over menumpuk, QA bottleneck &amp; 0 Story Rekon.</td><td>Tarik batas aman <strong>40–45 SP/minggu</strong>, pecah Story lintas sprint &amp; <em>scope swap</em>.</td></tr>
+                <tr><td><strong>Cut-Off Kontrak SPK Tgl 25</strong></td><td>Pekerjaan lewat tgl 25 tertunda ke tagihan bulan depan.</td><td>Prioritaskan urutan Rekon harian &amp; audit SP menuju target <strong>160 SP/bln</strong> (tercapai <strong>171 SP</strong>).</td></tr>
+                <tr><td><strong>Scope Creep &amp; Deskripsi Ambigu</strong></td><td>Rework Dev–QA &amp; edit berulang (sampel PRD+AI: <strong>18× edit</strong>).</td><td>Terapkan AC bernomor ringkas (sampel baru: <strong>1,20× edit</strong>) &amp; konfirmasi ke Lead/klien sebelum coding.</td></tr>
+                <tr><td><strong>Konflik File &amp; Blocker Dependensi</strong></td><td>Merge conflict 2 Dev &amp; fitur konsumen ikut tertahan.</td><td>Pembagian domain <em>zero-overlap</em> (BE vs FE), catat alur <em>untracked</em> ke subtask resmi &amp; target SLA eskalasi <strong>&lt; 4 jam</strong>.</td></tr>
               </tbody>
             </table></div>
-            <div class="audit-note"><strong>Catatan Integritas Data:</strong> Audit langsung board Jira (<code>543</code> tiket dibuat sejak Agu 2026: <code>3</code> Epic, <code>59</code> Story, <code>463</code> Subtask, <code>18</code> Bug; kode tiket asli disamarkan NDA). Grafik bulanan memakai <strong>jumlah subtask</strong> (bukan SP) agar tidak tercampur dengan metrik <code>765 SP</code> level Story pada CV.</div>
           </div>
 
           <div class="modal-box">
-            <div class="modal-box-title">Ilustrasi Alur Komentar Bukti Uji &amp; Triage Jira (Aman NDA)</div>
-            <div class="jira-thread">
-              <div class="jira-msg">
-                <div class="jira-msg-head"><span>Comment by QA · Verifikasi Staging (PRJ-104)</span><span class="jira-msg-badge">Scope &amp; Evidence Check</span></div>
-                Uji filter tanggal &amp; export Excel pada modul sampel. Menemukan 1 kolom kosong saat filter tanggal tidak diisi; bukti langkah uji &amp; tangkapan layar dilampirkan di thread tiket.
+            <div class="modal-box-title">Ritme Tata Kelola Proyek (PM Governance Cadence)</div>
+            <div class="exec-grid">
+              <div class="exec-item">
+                <div class="exec-title">Harian · Daily Pulse &amp; Blocker Tracking</div>
+                Laporan pagi &amp; sore internal (Telegram), memantau pergerakan status sprint, tindak lanjut revisi QA, serta eskalasi hambatan teknis (target SLA kontrak <strong>&lt; 4 jam</strong>).
               </div>
-              <div class="jira-msg">
-                <div class="jira-msg-head"><span>Replied by PM · Triage Ruang Lingkup &amp; Dependensi</span><span class="jira-msg-badge">Prevent Invalid Bug</span></div>
-                Terverifikasi masuk ruang lingkup PRD halaman ini (bukan dependensi modul lain). Tiket dipindah ke <strong>Revisi</strong> dengan target deploy staging sore ini agar antrean QA tetap lancar.
+              <div class="exec-item">
+                <div class="exec-title">Mingguan · Sprint Planning &amp; Client PDF</div>
+                Mengawal ritme <strong>12 sprint mingguan reguler + 1 Agentic</strong>, menjaga beban <strong>40–45 SP/mgg</strong>, serta merilis <strong>7+ Weekly Progress Report (PDF)</strong> rutin setiap Jumat ke klien TIF.
               </div>
-              <div class="jira-msg sig">
-                <div class="jira-msg-head"><span>Replied by QA · Retest Lulus → Siap Rekon Klien</span><span class="jira-msg-badge">PASS · REKON READY</span></div>
-                Retest selesai: data filter akurat, file export terbuka utuh tanpa error HTTP 500. Seluruh DoD terpenuhi dan dicatat pada rekap Story Point Rekon mingguan.
+              <div class="exec-item">
+                <div class="exec-title">Bulanan · Cut-Off SPK &amp; Audit Payroll</div>
+                Tutup buku target kontrak bulanan setiap tgl 25 dan rekonsiliasi Story Point Rekon per Developer di Microsoft Excel &amp; Google Sheets sebagai dasar pencairan payroll akurat.
+              </div>
+              <div class="exec-item">
+                <div class="exec-title">Pendukung Kualitas · Koordinasi Dev–QA</div>
+                Menyelaraskan <strong>357/434 tiket Jira</strong> dengan DoD, <strong>277+ bukti uji QA</strong> di komentar tiket, dan triage ruang lingkup awal — membantu menurunkan transisi Revisi <strong>71× → 19×</strong>.
               </div>
             </div>
           </div>
 
           <div class="modal-box">
-            <div class="modal-box-title">Kompetensi &amp; Tools di Proyek Ini</div>
+            <div class="modal-box-title">Kompetensi &amp; Tools IT PM di Proyek Ini</div>
             <div class="chip-wrap">
-              <span class="skill-chip">Jira</span><span class="skill-chip">SDLC</span><span class="skill-chip">PRD Breakdown</span><span class="skill-chip">Agile Sprint Monitoring</span><span class="skill-chip">Capacity Planning</span><span class="skill-chip">Definition of Done (DoD)</span><span class="skill-chip">QA Workflow Alignment</span><span class="skill-chip">Release Readiness</span><span class="skill-chip">Contract Target (SPK)</span><span class="skill-chip">Telegram &amp; PDF Weekly Reporting</span><span class="skill-chip">Microsoft Excel &amp; Google Sheets</span><span class="skill-chip">Playwright (E2E Automation)</span>
+              <span class="skill-chip">WBS &amp; PRD Breakdown</span><span class="skill-chip">Agile Sprint Planning</span><span class="skill-chip">Capacity Planning (40–45 SP/mgg)</span><span class="skill-chip">Risk &amp; Blocker Management</span><span class="skill-chip">Contract Target (SPK)</span><span class="skill-chip">Stakeholder Reporting (PDF &amp; Telegram)</span><span class="skill-chip">Scope Alignment</span><span class="skill-chip">Release Readiness</span><span class="skill-chip">Definition of Done (DoD)</span><span class="skill-chip">Jira</span><span class="skill-chip">Microsoft Excel &amp; Google Sheets</span><span class="skill-chip">SDLC</span>
             </div>
           </div>
-          <div class="nda-note"><strong>Catatan NDA:</strong> Alih-alih menampilkan tangkapan layar Jira internal atau halaman staging klien, bukti kerja disajikan lewat ilustrasi struktur asli yang telah disamarkan dari URL internal, kode tiket nyata, identitas personel, dan dokumen kontrak demi kepatuhan NDA.</div>`
+          <div class="nda-note"><strong>Catatan NDA:</strong> Alih-alih menampilkan tangkapan layar Jira internal, kontrak SPK, atau staging klien, seluruh bukti disajikan dalam bentuk data agregat terverifikasi &amp; risk register yang disamarkan dari URL internal, kode tiket asli, dan identitas personel.</div>`
       },
 
       qa: {
@@ -879,14 +848,14 @@ use: { storageState: 'session.json' };</pre>
     en: {
       pm: {
         eyebrow: "CASE STUDY 01 · IT PROJECT MANAGEMENT (STAR)",
-        title: "DiGASSS: Jira Workflow Standardization & Sprint Capacity Control",
+        title: "DiGASSS: End-to-End Delivery, Sprint Capacity & SPK Governance",
         meta: "IT Project Manager Intern · PT Qansa Solusi Indonesia (Client: PT Telkom Infrastruktur Indonesia / TIF Regional I) · August 2026 – December 2026",
         html: `
           <div class="modal-kpis cols-4">
             <div class="kpi-card"><div class="kpi-val">765 SP</div><div class="kpi-lbl">40 Rekon · 4 Live · 10 Modules</div></div>
-            <div class="kpi-card sig"><div class="kpi-val">71 → 19</div><div class="kpi-lbl">Revision Tickets Cut (Sep–Nov)</div></div>
-            <div class="kpi-card sig"><div class="kpi-val">171 / 160 SP</div><div class="kpi-lbl">Oct 2026 SPK Contract Target</div></div>
-            <div class="kpi-card"><div class="kpi-val">357 / 434</div><div class="kpi-lbl">Tickets Standardized · 277+ QA</div></div>
+            <div class="kpi-card sig"><div class="kpi-val">171 / 160 SP</div><div class="kpi-lbl">106.9% of Oct SPK Contract Target</div></div>
+            <div class="kpi-card"><div class="kpi-val">40–45 SP</div><div class="kpi-lbl">Weekly Safe Capacity Guardrail</div></div>
+            <div class="kpi-card sig"><div class="kpi-val">71 → 19</div><div class="kpi-lbl">Revision Bounces (Sep–Nov)</div></div>
           </div>
 
           <div class="modal-box">
@@ -894,76 +863,38 @@ use: { storageState: 'session.json' };</pre>
             <div class="star-grid">
               <div class="star-card">
                 <div class="star-head"><span class="star-badge">S</span><span class="star-title">Situation</span></div>
-                The enterprise <strong>DiGASSS</strong> platform supports TIF Regional I field operations under a <strong>160 SP/month</strong> contract target (SPK). Initially, many Jira tickets contained brief Developer notes without Definition of Done or QA guides, unclear scope boundaries triggered invalid bug escalations, and an early October sprint hit <strong>101 SP overload</strong> with zero Stories completing Rekon.
+                The enterprise <strong>DiGASSS</strong> platform powers TIF Regional I field operations under a <strong>160 SP/month</strong> commercial contract target (day-25 SPK cut-off). Early October faced a <strong>101 SP sprint overload</strong> with zero Stories completing Rekon, compounded by ad-hoc backlogs and delayed visibility across stakeholders.
               </div>
               <div class="star-card">
                 <div class="star-head"><span class="star-badge">T</span><span class="star-title">Task</span></div>
-                Coordinate end-to-end delivery across <strong>10 business modules</strong> (<em>Recovery, QE Capex/Opex, Rekon LOP/GOP, Technician Monitoring &amp; Live Tracking, Gamas Tickets, Helpdesk, and DAMAN</em>) with <strong>2 Developers and 2 QA testers</strong> alongside the Tech Lead: convert PRDs into Jira backlogs, protect sprint capacity, align QA records, and safeguard client visibility &amp; release readiness.
+                Own <em>scope, schedule, capacity, risk,</em> and <em>stakeholder communication</em> for <strong>2 Developers &amp; 2 QA testers</strong> alongside the Tech Lead across <strong>10 business modules + platform modernization</strong> (<em>Recovery, QE Capex/Opex, Rekon LOP/GOP, Technician Monitoring &amp; Live Tracking, Gamas Tickets, Helpdesk, DAMAN</em>) — 12 weekly sprints (Sep–Nov) plus 1 modernization sprint (Dec).
               </div>
               <div class="star-card">
                 <div class="star-head"><span class="star-badge">A</span><span class="star-title">Action</span></div>
-                Standardized <strong>357 of 434 Jira tickets</strong> (DoD, SP/PIC allocations, client-aligned QA guides); enforced a <strong>40–45 SP/week</strong> capacity limit; aligned <strong>277+ structured QA test records in Jira comments</strong> with initial scope &amp; dependency triage; applied sampling-based QA; and delivered daily internal updates (Telegram), <strong>7+ Friday client progress reports (PDF)</strong>, and Rekon SP reconciliations in Microsoft Excel &amp; Google Sheets.
+                Decomposed approved PRDs into structured WBS (<strong>59 Stories · 463 Subtasks</strong>) with DoD/SP/PIC allocations (<strong>357/434 tickets</strong>); enforced a <strong>40–45 SP/week</strong> safe limit &amp; <em>zero-overlap</em> parallel work split for 2 Devs; re-sequenced sprints toward day-25 SPK cut-offs; mitigated scope creep &amp; blockers; and delivered daily Telegram updates, <strong>7+ Friday client PDFs</strong>, and Rekon SP payroll audits.
               </div>
               <div class="star-card result">
                 <div class="star-head"><span class="star-badge">R</span><span class="star-title">Result &amp; Business Impact</span></div>
-                Delivered <strong>40 Stories through client reconciliation (Rekon)</strong> and <strong>4 Stories to Live Production (765 SP)</strong>; prevented invalid bug escalations &amp; accelerated client Rekon sign-off; cut Revision tickets from <strong>71 (Sep) to 19 (Nov)</strong>; achieved <strong>171 of 160 SP</strong> in October 2026; and ensured accurate <strong>payroll for 2 Developers</strong>.
+                Stabilized delivery: <strong>40 Stories client-approved (Rekon) &amp; 4 Live Production (765 SP)</strong>; exceeded October's SPK target at <strong>171 of 160 SP (106.9%)</strong>; cut Revision bounces from <strong>71× (Sep) to 19× (Nov)</strong>; and kept <strong>2 Developers' payroll</strong> reconciliations &amp; client visibility completely transparent.
               </div>
             </div>
           </div>
 
           <div class="modal-box">
-            <div class="modal-box-title">Field Execution Playbook (How I Delivered It)</div>
-            <div class="exec-grid">
-              <div class="exec-item">
-                <div class="exec-title">01 · PRD Breakdown &amp; Ticket Precision</div>
-                Translated approved client PRDs into <em>Epic → Story → Subtask</em> structures with numbered ACs &amp; concise DoD (refining description edits from <strong>4.26× → 1.66×</strong>), confirming ambiguous specs with Tech Lead/client before coding.
-              </div>
-              <div class="exec-item">
-                <div class="exec-title">02 · Capacity Guardrail &amp; Day-25 SPK Cut-Off</div>
-                Following an early October overload (<strong>101 SP</strong>), enforced a <strong>40–45 SP/week</strong> safe limit across 2 Developers and re-sequenced sprint priorities to deliver <strong>171 of 160 SP</strong> for October's monthly contract cut-off.
-              </div>
-              <div class="exec-item">
-                <div class="exec-title">03 · Initial Scope Triage &amp; 277+ Jira QA Records</div>
-                Verified page scope, URLs, and backend dependencies before escalating tickets to Revision, while unifying <strong>277+ structured QA test records</strong> (<code>Comment by / Replied by</code>) directly inside Jira threads.
-              </div>
-              <div class="exec-item">
-                <div class="exec-title">04 · Multi-Channel Reporting &amp; Payroll Audit</div>
-                Kept visibility tight via daily Telegram updates, <strong>7+ Friday client progress reports (PDF)</strong>, and verified Rekon SP reconciliations in Microsoft Excel &amp; Google Sheets backing accurate payroll for 2 Developers.
-              </div>
-            </div>
-          </div>
-
-          <div class="modal-box">
-            <div class="modal-box-title">Process Standardization Impact (Sep – Nov 2026)</div>
-            <div class="imp-grid" style="margin-bottom:12px;">
-              <div class="imp-card">
-                <div class="imp-lbl">Tickets With Description</div>
-                <div class="imp-val">82.0% → 99.0%</div>
-                <div class="imp-sub">Issues created with active specs (Aug 41/50 → Nov 202/204; Oct 100%).</div>
-              </div>
-              <div class="imp-card">
-                <div class="imp-lbl">Avg. Description Edits</div>
-                <div class="imp-val">4.26× → 1.66×</div>
-                <div class="imp-sub">Sharp drop in text rewrites (Sep 4.26× · Oct 4.25× → Nov 1.66×).</div>
-              </div>
-              <div class="imp-card">
-                <div class="imp-lbl">Revision Status Bounces</div>
-                <div class="imp-val">71 → 34 → 19</div>
-                <div class="imp-sub">Transitions into Revision by ticket created month (52 → 26 → 18 unique tickets).</div>
-              </div>
-            </div>
-            <div class="flow-grid">
-              <div class="flow-step"><div class="step-num">01 · PRD</div>Approved TIF client specifications</div>
-              <div class="flow-step"><div class="step-num">02 · Jira</div>DoD, SP, PIC &amp; QA guide (357/434)</div>
-              <div class="flow-step"><div class="step-num">03 · Sprint</div>40–45 SP/week capacity limit</div>
-              <div class="flow-step"><div class="step-num">04 · QA</div>277+ QA records &amp; scope triage</div>
-              <div class="flow-step final"><div class="step-num">05 · Rekon</div>40 Rekon · 4 Live · 171/160 SP</div>
-            </div>
-          </div>
-
-          <div class="modal-box">
-            <div class="modal-box-title">Live Jira Audit Breakdown (Aug – Nov 2026)</div>
+            <div class="modal-box-title">WBS Portfolio &amp; Delivery Volume (Live Jira Audit · Aug–Nov 2026)</div>
             <div class="audit-grid" style="margin-bottom:12px;">
+              <div class="audit-card">
+                <div class="audit-card-title"><span>Subtask WBS by Stream / Module</span><span class="sub">59 Stories · 463 Sub</span></div>
+                <div class="hbar-list">
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">Rekon (LOP/GOP)</span><div class="hbar-track"><div class="hbar-fill" style="width:100%;"></div></div><span class="hbar-val">149</span></div>
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">Platform &amp; Core</span><div class="hbar-track"><div class="hbar-fill" style="width:65.1%;"></div></div><span class="hbar-val">97</span></div>
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">Recovery &amp; BOQ</span><div class="hbar-track"><div class="hbar-fill" style="width:55.7%;"></div></div><span class="hbar-val">83</span></div>
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">Monitoring &amp; LT</span><div class="hbar-track"><div class="hbar-fill" style="width:41.6%;"></div></div><span class="hbar-val">62</span></div>
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">QE (Capex/Opex)</span><div class="hbar-track"><div class="hbar-fill" style="width:28.9%;"></div></div><span class="hbar-val">43</span></div>
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">DAMAN &amp; Assets</span><div class="hbar-track"><div class="hbar-fill muted" style="width:12.1%;"></div></div><span class="hbar-val">18</span></div>
+                  <div class="hbar-row wide-lbl"><span class="hbar-lbl">Helpdesk &amp; Gamas</span><div class="hbar-track"><div class="hbar-fill muted" style="width:7.4%;"></div></div><span class="hbar-val">11</span></div>
+                </div>
+              </div>
               <div class="audit-card">
                 <div class="audit-card-title"><span>Subtasks Created / Month</span><span class="sub">n = 463</span></div>
                 <div class="hbar-list">
@@ -972,9 +903,7 @@ use: { storageState: 'session.json' };</pre>
                   <div class="hbar-row"><span class="hbar-lbl">Oct 2026</span><div class="hbar-track"><div class="hbar-fill" style="width:68%;"></div></div><span class="hbar-val">117</span></div>
                   <div class="hbar-row"><span class="hbar-lbl">Nov 2026</span><div class="hbar-track"><div class="hbar-fill sig" style="width:100%;"></div></div><span class="hbar-val sig">171</span></div>
                 </div>
-              </div>
-              <div class="audit-card">
-                <div class="audit-card-title"><span>Avg. Description Edits / Ticket</span><span class="sub">Changelog</span></div>
+                <div class="audit-card-title" style="margin-top:14px;"><span>Avg. Description Edits (Changelog)</span><span class="sub">Per Ticket</span></div>
                 <div class="hbar-list">
                   <div class="hbar-row"><span class="hbar-lbl">Sep (n=154)</span><div class="hbar-track"><div class="hbar-fill warn" style="width:100%;"></div></div><span class="hbar-val">4.26×</span></div>
                   <div class="hbar-row"><span class="hbar-lbl">Oct (n=134)</span><div class="hbar-track"><div class="hbar-fill warn" style="width:99%;"></div></div><span class="hbar-val">4.25×</span></div>
@@ -982,42 +911,51 @@ use: { storageState: 'session.json' };</pre>
                 </div>
               </div>
             </div>
+            <div class="audit-note"><strong>Data Integrity Note:</strong> Audited directly from the Jira board (<code>543</code> issues created since Aug 2026: <code>3</code> Epics, <code>59</code> Stories, <code>463</code> Subtasks, <code>18</code> Bugs; ticket IDs redacted per NDA). Monthly charts count <strong>subtasks</strong> to avoid conflating subtask totals with the CV's Story-level <code>765 SP</code> metric.</div>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box-title">Project Risk Register &amp; Mitigations (Core PM Ownership)</div>
             <div class="table-wrap"><table class="data-table compact">
-              <thead><tr><th>Ticket Writing Style (Sampled)</th><th>Period</th><th>Characteristics</th><th>Desc. Edits</th></tr></thead>
+              <thead><tr><th>Key Risk</th><th>Business Impact</th><th>PM Mitigation Action</th></tr></thead>
               <tbody>
-                <tr><td><strong>Style A · Free-Form Narrative</strong></td><td>Aug 2026</td><td>Readable for QA, but lacked formal AC/DoD structure.</td><td><strong>9× edits</strong></td></tr>
-                <tr><td><strong>Style B · Verbose PRD + AI</strong></td><td>Oct 2026</td><td>Too dense with technical jargon; drove re-clarifications.</td><td><strong>18× edits</strong></td></tr>
-                <tr><td><strong>Style C · Concise AC-Driven</strong></td><td>Nov 2026</td><td>Numbered ACs, crisp &amp; actionable (40-ticket sample).</td><td class="status-fixed">1.20× avg (1–3×)</td></tr>
+                <tr><td><strong>Sprint Overload (101 SP early Oct)</strong></td><td>Carry-over pile-up, QA bottleneck &amp; 0 Rekon Stories.</td><td>Enforced <strong>40–45 SP/week</strong> safe limit, split Stories across sprints &amp; applied <em>scope swap</em>.</td></tr>
+                <tr><td><strong>Day-25 SPK Contract Cut-Off</strong></td><td>Items cleared after the 25th roll to next month's billing cycle.</td><td>Re-sequenced daily Rekon queue &amp; tracked SP toward <strong>160 SP/mo</strong> (reached <strong>171 SP</strong>).</td></tr>
+                <tr><td><strong>Scope Creep &amp; Ambiguous Specs</strong></td><td>Dev–QA rework &amp; repeated edits (PRD+AI sample: <strong>18× edits</strong>).</td><td>Adopted concise numbered ACs (new sample: <strong>1.20× edits</strong>) &amp; Lead/client sign-off pre-coding.</td></tr>
+                <tr><td><strong>File Conflicts &amp; Dependencies</strong></td><td>Merge conflicts across 2 Devs &amp; blocked downstream features.</td><td>Applied <em>zero-overlap</em> BE/FE splits, logged <em>untracked</em> staging items &amp; target <strong>&lt; 4h</strong> escalation SLA.</td></tr>
               </tbody>
             </table></div>
-            <div class="audit-note"><strong>Data Integrity Note:</strong> Audited directly from the Jira board (<code>543</code> issues created since Aug 2026: <code>3</code> Epics, <code>59</code> Stories, <code>463</code> Subtasks, <code>18</code> Bugs; real ticket IDs redacted per NDA). Monthly charts count <strong>subtasks</strong> (not Story Points) to avoid conflating subtask totals with the CV's Story-level <code>765 SP</code> metric.</div>
           </div>
 
           <div class="modal-box">
-            <div class="modal-box-title">Sanitized Jira QA Proof &amp; Scope Triage Thread (NDA-Safe)</div>
-            <div class="jira-thread">
-              <div class="jira-msg">
-                <div class="jira-msg-head"><span>Comment by QA · Staging Verification (PRJ-104)</span><span class="jira-msg-badge">Scope &amp; Evidence Check</span></div>
-                Tested date filter &amp; Excel export on sample module. Found 1 missing column when date filter is left blank; reproduction steps &amp; evidence logged directly in Jira thread.
+            <div class="modal-box-title">PM Governance Cadence</div>
+            <div class="exec-grid">
+              <div class="exec-item">
+                <div class="exec-title">Daily · Pulse Check &amp; Blocker SLA</div>
+                Morning &amp; EOD Telegram reports tracking sprint flow, QA revisions, and blocker escalation against the contract's <strong>&lt; 4h SLA target</strong>.
               </div>
-              <div class="jira-msg">
-                <div class="jira-msg-head"><span>Replied by PM · Scope &amp; Dependency Triage</span><span class="jira-msg-badge">Prevent Invalid Bug</span></div>
-                Confirmed inside this page's approved PRD scope (not an external module dependency). Moved ticket to <strong>Revision</strong> with same-day staging fix target to keep QA queues flowing.
+              <div class="exec-item">
+                <div class="exec-title">Weekly · Sprint Control &amp; Client PDF</div>
+                Coordinated <strong>12 weekly sprints + 1 modernization sprint</strong>, protecting <strong>40–45 SP/wk</strong> limits and delivering <strong>7+ Friday PDF reports</strong> to TIF stakeholders.
               </div>
-              <div class="jira-msg sig">
-                <div class="jira-msg-head"><span>Replied by QA · Retest Passed → Client Rekon Ready</span><span class="jira-msg-badge">PASS · REKON READY</span></div>
-                Retest verified: filtered output matches spec, export opens intact with zero HTTP 500 errors. All DoD items met and recorded in weekly Rekon SP recap.
+              <div class="exec-item">
+                <div class="exec-title">Monthly · SPK Cut-Off &amp; Payroll Audit</div>
+                Managed day-25 contract cut-offs and audited Rekon Story Points per Developer in Microsoft Excel &amp; Google Sheets supporting accurate payroll.
+              </div>
+              <div class="exec-item">
+                <div class="exec-title">Quality Interface · Dev–QA Alignment</div>
+                Standardized <strong>357/434 Jira tickets</strong> with DoD, <strong>277+ QA records</strong> in ticket comments, and initial scope triage — helping cut Revision bounces <strong>71× → 19×</strong>.
               </div>
             </div>
           </div>
 
           <div class="modal-box">
-            <div class="modal-box-title">Skills &amp; Tools Used</div>
+            <div class="modal-box-title">IT PM Competencies &amp; Tools</div>
             <div class="chip-wrap">
-              <span class="skill-chip">Jira</span><span class="skill-chip">SDLC</span><span class="skill-chip">PRD Breakdown</span><span class="skill-chip">Agile Sprint Monitoring</span><span class="skill-chip">Capacity Planning</span><span class="skill-chip">Definition of Done (DoD)</span><span class="skill-chip">QA Workflow Alignment</span><span class="skill-chip">Release Readiness</span><span class="skill-chip">Contract Target (SPK)</span><span class="skill-chip">Telegram &amp; PDF Weekly Reporting</span><span class="skill-chip">Microsoft Excel &amp; Google Sheets</span><span class="skill-chip">Playwright (E2E Automation)</span>
+              <span class="skill-chip">WBS &amp; PRD Breakdown</span><span class="skill-chip">Agile Sprint Planning</span><span class="skill-chip">Capacity Planning (40–45 SP/wk)</span><span class="skill-chip">Risk &amp; Blocker Management</span><span class="skill-chip">Contract Target (SPK)</span><span class="skill-chip">Stakeholder Reporting (PDF &amp; Telegram)</span><span class="skill-chip">Scope Alignment</span><span class="skill-chip">Release Readiness</span><span class="skill-chip">Definition of Done (DoD)</span><span class="skill-chip">Jira</span><span class="skill-chip">Microsoft Excel &amp; Google Sheets</span><span class="skill-chip">SDLC</span>
             </div>
           </div>
-          <div class="nda-note"><strong>NDA Compliance:</strong> Rather than exposing raw internal Jira or client staging screenshots, workflow evidence is presented through sanitized structural replicas free of internal URLs, real ticket IDs, staff names, and contract figures.</div>`
+          <div class="nda-note"><strong>NDA Compliance:</strong> Rather than exposing internal Jira screens, SPK contracts, or client staging views, evidence is presented through verified aggregate metrics and sanitized risk registers free of internal URLs, real ticket IDs, and staff names.</div>`
       },
 
       qa: {
