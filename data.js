@@ -519,7 +519,7 @@ window.SITE_DATA = {
               <tbody>
                 <tr><td><strong>Overload Sprint (101 SP awal Okt)</strong></td><td>Carry-over menumpuk, QA bottleneck &amp; 0 Story Rekon.</td><td>Tarik batas aman <strong>40–45 SP/minggu</strong>, pecah Story lintas sprint &amp; <em>scope swap</em>.</td></tr>
                 <tr><td><strong>Cut-Off Kontrak SPK Tgl 25</strong></td><td>Pekerjaan lewat tgl 25 tertunda ke tagihan bulan depan.</td><td>Prioritaskan urutan Rekon harian &amp; audit SP menuju target <strong>160 SP/bln</strong> (tercapai <strong>171 SP</strong>).</td></tr>
-                <tr><td><strong>Scope Creep &amp; Deskripsi Ambigu</strong></td><td>Rework Dev–QA &amp; edit berulang (sampel PRD+AI: <strong>18× edit</strong>).</td><td>Terapkan AC bernomor ringkas (sampel baru: <strong>1,20× edit</strong>) &amp; konfirmasi ke Lead/klien sebelum coding.</td></tr>
+                <tr><td><strong>Scope Creep &amp; Deskripsi Ambigu</strong></td><td>Rework Dev–QA, revisi tiket tinggi (<strong>71× di Sep</strong>), &amp; klarifikasi berulang saat eksekusi.</td><td>Terapkan AC &amp; DoD ringkas serta konfirmasi ke Lead/klien sebelum coding (revisi turun ke <strong>19× di Nov</strong>).</td></tr>
                 <tr><td><strong>Konflik File &amp; Blocker Dependensi</strong></td><td>Merge conflict 2 Dev &amp; fitur konsumen ikut tertahan.</td><td>Pembagian domain <em>zero-overlap</em> (BE vs FE), catat alur <em>untracked</em> ke subtask resmi &amp; target SLA eskalasi <strong>&lt; 4 jam</strong>.</td></tr>
               </tbody>
             </table></div>
@@ -916,7 +916,7 @@ use: { storageState: 'session.json' };</pre>
               <tbody>
                 <tr><td><strong>Sprint Overload (101 SP early Oct)</strong></td><td>Carry-over pile-up, QA bottleneck &amp; 0 Rekon Stories.</td><td>Enforced <strong>40–45 SP/week</strong> safe limit, split Stories across sprints &amp; applied <em>scope swap</em>.</td></tr>
                 <tr><td><strong>Day-25 SPK Contract Cut-Off</strong></td><td>Items cleared after the 25th roll to next month's billing cycle.</td><td>Re-sequenced daily Rekon queue &amp; tracked SP toward <strong>160 SP/mo</strong> (reached <strong>171 SP</strong>).</td></tr>
-                <tr><td><strong>Scope Creep &amp; Ambiguous Specs</strong></td><td>Dev–QA rework &amp; repeated edits (PRD+AI sample: <strong>18× edits</strong>).</td><td>Adopted concise numbered ACs (new sample: <strong>1.20× edits</strong>) &amp; Lead/client sign-off pre-coding.</td></tr>
+                <tr><td><strong>Scope Creep &amp; Ambiguous Specs</strong></td><td>Dev–QA rework, high revision bounces (<strong>71× in Sep</strong>), &amp; repeated mid-sprint clarifications.</td><td>Adopted concise ACs &amp; DoD with pre-coding Lead/client alignment (revisions cut to <strong>19× in Nov</strong>).</td></tr>
                 <tr><td><strong>File Conflicts &amp; Dependencies</strong></td><td>Merge conflicts across 2 Devs &amp; blocked downstream features.</td><td>Applied <em>zero-overlap</em> BE/FE splits, logged <em>untracked</em> staging items &amp; target <strong>&lt; 4h</strong> escalation SLA.</td></tr>
               </tbody>
             </table></div>
