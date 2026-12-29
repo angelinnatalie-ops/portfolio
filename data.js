@@ -6,8 +6,6 @@
 
 window.SITE_DATA = {
   email: "napitupuluangelin@gmail.com",
-  phone: "+62 813-6072-6474",
-  waUrl: "https://wa.me/6281360726474",
   linkedinUrl: "https://www.linkedin.com/in/angelinataliee",
   linkedinLabel: "linkedin.com/in/angelinataliee",
 
@@ -217,14 +215,12 @@ window.SITE_DATA = {
       ct_lead: "Terbuka untuk peluang kerja full-time dan diskusi proyek di bidang IT Project Management, Software QA, maupun Project Operations.",
       ct_email_lbl: "Email",
       ct_email_btn: "Kirim Email ↗",
-      ct_wa_lbl: "WhatsApp",
-      ct_wa_btn: "Buka WhatsApp ↗",
       ct_li_lbl: "LinkedIn",
       ct_li_btn: "Buka LinkedIn ↗",
       ct_loc_title: "Lokasi & Preferensi Kerja",
       ct_loc_val: "Binjai / Medan, Sumatera Utara · Fleksibel untuk skema onsite, hybrid, maupun remote.",
-      ct_cv_title: "Permintaan CV & Detail Proyek",
-      ct_cv_val: "Tersedia CV ATS-ready khusus jalur IT Project Manager maupun Software QA (ID & EN) sesuai posisi yang dibutuhkan — silakan hubungi melalui Email atau LinkedIn."
+      ct_cv_title: "Permintaan CV & Nomor WhatsApp",
+      ct_cv_val: "Untuk menjaga privasi, nomor WhatsApp dan CV ATS-ready khusus jalur IT Project Manager maupun Software QA (ID & EN) dibagikan melalui kontak awal via Email atau LinkedIn."
     },
 
     en: {
@@ -432,14 +428,12 @@ window.SITE_DATA = {
       ct_lead: "Open to full-time roles and project conversations across IT Project Management, Software QA, and Project Operations.",
       ct_email_lbl: "Email",
       ct_email_btn: "Send Email ↗",
-      ct_wa_lbl: "WhatsApp",
-      ct_wa_btn: "Open WhatsApp ↗",
       ct_li_lbl: "LinkedIn",
       ct_li_btn: "Open LinkedIn ↗",
       ct_loc_title: "Location & Work Preference",
       ct_loc_val: "Binjai / Medan, North Sumatra · Flexible for onsite, hybrid, or remote arrangements.",
-      ct_cv_title: "CV & Reference Requests",
-      ct_cv_val: "Role-tailored ATS-ready CVs for IT Project Manager and Software QA (ID & EN) are available upon request via Email or LinkedIn."
+      ct_cv_title: "CV & WhatsApp Requests",
+      ct_cv_val: "For privacy, my WhatsApp number and role-tailored ATS-ready CVs (IT Project Manager / Software QA, ID & EN) are shared after an initial message via Email or LinkedIn."
     }
   },
 
