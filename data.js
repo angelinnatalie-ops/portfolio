@@ -140,7 +140,6 @@ window.SITE_DATA = {
       qansa_sub: "Proyek Enterprise DiGASSS · PT Telkom Infrastruktur Indonesia (TIF / InfraNexia) Regional I",
       qansa_prog: "Progresi Peran: QA Intern → IT PM Intern (Apr – Des 2026)",
       lbl_outcomes: "Hasil Utama (STAR Impact)",
-      lbl_see_proof: "Lihat studi kasus STAR →",
       lbl_see_qa: "Studi kasus Manual QA →",
       lbl_see_auto: "Studi kasus Playwright E2E →",
 
@@ -356,7 +355,6 @@ window.SITE_DATA = {
       qansa_sub: "Enterprise DiGASSS Platform · PT Telkom Infrastruktur Indonesia (TIF / InfraNexia) Regional I",
       qansa_prog: "Role Progression: QA Intern → IT PM Intern (Apr – Dec 2026)",
       lbl_outcomes: "Key Outcomes (STAR Impact)",
-      lbl_see_proof: "View STAR case study →",
       lbl_see_qa: "Manual QA case study →",
       lbl_see_auto: "Playwright E2E case study →",
 
