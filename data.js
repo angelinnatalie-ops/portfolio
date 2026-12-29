@@ -69,7 +69,7 @@ window.SITE_DATA = {
 
       // HOME — Featured Projects
       home_proj_eyebrow: "Sorotan Studi Kasus",
-      home_proj_title: "Karya Utama & Bukti Kerja STAR",
+      home_proj_title: "Proyek & Studi Kasus Utama",
       other_lbl: "Proyek Lainnya:",
       other_all: "Lihat Semua Proyek (5) →",
 
@@ -284,7 +284,7 @@ window.SITE_DATA = {
 
       // HOME — Featured Projects
       home_proj_eyebrow: "Featured Case Studies",
-      home_proj_title: "Key Work & STAR Evidence",
+      home_proj_title: "Featured Projects & Case Studies",
       other_lbl: "Other Projects:",
       other_all: "View All Projects (5) →",
 
