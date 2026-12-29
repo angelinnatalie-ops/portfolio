@@ -72,7 +72,6 @@ window.SITE_DATA = {
       // HOME — Featured Projects
       home_proj_eyebrow: "Sorotan Studi Kasus",
       home_proj_title: "Karya Utama & Bukti Kerja STAR",
-      home_proj_sub: "Setiap studi kasus disusun dengan kerangka Situation–Task–Action–Result (STAR), tools lapangan, dan bukti aman NDA.",
       other_lbl: "Proyek Lainnya:",
       other_all: "Lihat Semua Proyek (5) →",
 
@@ -289,7 +288,6 @@ window.SITE_DATA = {
       // HOME — Featured Projects
       home_proj_eyebrow: "Featured Case Studies",
       home_proj_title: "Key Work & STAR Evidence",
-      home_proj_sub: "Every case study follows the Situation–Task–Action–Result (STAR) structure, paired with real field tools and NDA-safe documentation.",
       other_lbl: "Other Projects:",
       other_all: "View All Projects (5) →",
 
