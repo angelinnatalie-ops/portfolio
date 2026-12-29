@@ -33,7 +33,6 @@ window.SITE_DATA = {
       modal_next: "Proyek Berikutnya →",
 
       // HOME — Hero
-      hero_status: "Terbuka untuk Full-Time · IT PM & Software QA",
       hero_role: "IT Project Management · Software QA · Project Operations",
       hero_desc: "Mengelola tata kelola Jira, kapasitas Agile Sprint, dan kualitas rilis web &amp; mobile pada proyek enterprise <strong>DiGASSS</strong> untuk <strong>PT Telkom Infrastruktur Indonesia (TIF / InfraNexia) Regional I</strong> — membawa progresi nyata dari Software QA hingga IT Project Manager.",
       hero_cta_proj: "Lihat Studi Kasus →",
@@ -249,7 +248,6 @@ window.SITE_DATA = {
       modal_next: "Next Project →",
 
       // HOME — Hero
-      hero_status: "Open to Full-Time · IT PM & Software QA",
       hero_role: "IT Project Management · Software QA · Project Operations",
       hero_desc: "Driving Jira governance, Agile sprint capacity, and web &amp; mobile release quality on the enterprise <strong>DiGASSS</strong> platform for <strong>PT Telkom Infrastruktur Indonesia (TIF / InfraNexia) Regional I</strong> — progressing from Software QA to IT Project Manager.",
       hero_cta_proj: "View Case Studies →",
