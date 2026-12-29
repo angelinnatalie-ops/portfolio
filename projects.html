@@ -3,33 +3,47 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Projects — Angelin Natalia Napitupulu</title>
+  <title>Proyek &amp; Studi Kasus — Angelin Natalia Napitupulu</title>
+  <meta name="description" content="Lima studi kasus berstandar STAR &amp; Artifacts Vault aman NDA milik Angelin Natalia Napitupulu: IT Project Management, Manual QA Web &amp; Mobile, Playwright E2E, Web LKP BEST, dan PDAM Tirtanadi." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Proyek &amp; Studi Kasus STAR — Angelin Natalia Napitupulu" />
+  <meta property="og:description" content="Bedah studi kasus STAR lengkap, contoh format tiket Jira, bug report, dan weekly report klien aman NDA." />
+  <meta property="og:url" content="https://angelinnatalie-ops.github.io/portfolio/projects.html" />
+  <meta property="og:image" content="https://angelinnatalie-ops.github.io/portfolio/assets/profile_1.jpeg" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <script>(function(){if(localStorage.getItem("an_portfolio_theme")==="dark")document.documentElement.setAttribute("data-theme","dark");})();</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body data-page="projects">
 
   <header class="site-header">
     <div class="container nav-inner">
-      <a class="brand" href="index.html"><span data-i18n="brand_txt">PORTOFOLIO</span></a>
-      <nav class="nav-links">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">AN</span>
+        <span data-i18n="brand_txt">PORTOFOLIO</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi Utama">
         <a href="index.html" data-i18n="nav_home">Beranda</a>
         <a href="experience.html" data-i18n="nav_exp">Pengalaman</a>
         <a href="projects.html" class="active" data-i18n="nav_proj">Proyek</a>
         <a href="contact.html" data-i18n="nav_contact">Kontak</a>
       </nav>
       <div class="nav-controls">
-        <div class="seg-btn">
+        <div class="seg-btn" role="group" aria-label="Bahasa">
           <button id="lang-id" class="active" onclick="setLang('id')">ID</button>
           <button id="lang-en" onclick="setLang('en')">EN</button>
         </div>
-        <button id="theme-toggle" class="icon-btn" onclick="toggleTheme()">🌙 Dark</button>
-        <button class="mobile-menu-btn" onclick="toggleMobileNav()" aria-label="Menu">☰</button>
+        <button id="theme-toggle" class="icon-btn" onclick="toggleTheme()" aria-label="Ganti tema">
+          <span class="theme-ico" aria-hidden="true">🌙</span>
+          <span class="theme-lbl" data-i18n="theme_dark">Dark</span>
+        </button>
+        <button class="mobile-menu-btn" onclick="toggleMobileNav()" aria-label="Buka menu navigasi">☰</button>
       </div>
     </div>
-    <nav id="mobile-nav" class="mobile-nav">
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Navigasi Mobile">
       <a href="index.html" data-i18n="nav_home">Beranda</a>
       <a href="experience.html" data-i18n="nav_exp">Pengalaman</a>
       <a href="projects.html" class="active" data-i18n="nav_proj">Proyek</a>
@@ -40,38 +54,49 @@
   <main>
     <section class="page-head">
       <div class="container">
-        <div class="eyebrow" data-i18n="proj_eyebrow">Bukti Kerja</div>
+        <div class="eyebrow" data-i18n="proj_eyebrow">Bukti Kerja &amp; Studi Kasus</div>
         <h1 class="page-title" data-i18n="proj_title">Proyek &amp; Dokumentasi</h1>
         <p class="lead" data-i18n="proj_lead"></p>
       </div>
     </section>
 
-    <!-- Featured Card + 2x2 Grid (Original Porto Rhythm) -->
+    <!-- Featured Card + 2x2 Grid -->
     <section class="section">
       <div class="container">
-        <div class="filter-row">
-          <button class="filter-btn active" onclick="filterProjects('all', this)" data-i18n="f_all">Semua (5)</button>
-          <button class="filter-btn" onclick="filterProjects('pm', this)" data-i18n="f_pm">IT PM (1)</button>
-          <button class="filter-btn" onclick="filterProjects('qa', this)" data-i18n="f_qa">QA &amp; Automation (2)</button>
-          <button class="filter-btn" onclick="filterProjects('other', this)" data-i18n="f_other">Lainnya (2)</button>
+        <div class="filter-row" role="tablist" aria-label="Filter kategori proyek">
+          <button class="filter-btn active" data-cat="all" onclick="filterProjects('all', this)" data-i18n="f_all">Semua (5)</button>
+          <button class="filter-btn" data-cat="pm" onclick="filterProjects('pm', this)" data-i18n="f_pm">IT PM (1)</button>
+          <button class="filter-btn" data-cat="qa" onclick="filterProjects('qa', this)" data-i18n="f_qa">QA &amp; Automation (2)</button>
+          <button class="filter-btn" data-cat="other" onclick="filterProjects('other', this)" data-i18n="f_other">Lainnya (2)</button>
         </div>
 
         <div class="proj-grid-v2">
           <!-- 01 IT PM (FEATURED SPAN 2) -->
-          <article class="proj-card featured" data-proj-cat="pm" onclick="openModal('pm')">
+          <article class="proj-card featured" data-proj-cat="pm" tabindex="0" role="button" onclick="openModal('pm')">
             <div class="proj-thumb">
               <div class="mini-visual">
-                <div style="display:flex; justify-content:space-between; font-size:12px; color:var(--muted); font-weight:600;">
-                  <span>PRD → Jira → Rekon</span><span style="color:var(--accent-2);">357 / 434 Tiket</span>
+                <div class="vis-top">
+                  <span data-i18n="v_pm_top_long">Penurunan Tiket Revisi (Jira)</span>
+                  <span class="vis-badge-sig">171 / 160 SP</span>
                 </div>
-                <div class="mini-bars" style="height:88px;">
-                  <div class="mini-bar" style="height:28%;"></div>
-                  <div class="mini-bar" style="height:48%;"></div>
-                  <div class="mini-bar" style="height:68%;"></div>
-                  <div class="mini-bar accent" style="height:95%;"></div>
-                  <div class="mini-bar teal" style="height:82%;"></div>
+                <div class="trend-bars" aria-label="Tren penurunan tiket revisi dari 71 ke 34 ke 19">
+                  <div class="trend-col">
+                    <span class="trend-num">71</span>
+                    <div class="trend-bar" style="height:84%;"></div>
+                    <span class="trend-lbl" data-i18n="v_sep">Sep</span>
+                  </div>
+                  <div class="trend-col mid">
+                    <span class="trend-num">34</span>
+                    <div class="trend-bar" style="height:46%;"></div>
+                    <span class="trend-lbl" data-i18n="v_oct">Okt</span>
+                  </div>
+                  <div class="trend-col good">
+                    <span class="trend-num">19</span>
+                    <div class="trend-bar" style="height:26%;"></div>
+                    <span class="trend-lbl" data-i18n="v_nov">Nov</span>
+                  </div>
                 </div>
-                <div style="font-size:12px; color:var(--text-soft);">10 Modul Bisnis · 44 Story · 765 Story Point · 171 / 160 SP Okt</div>
+                <div class="vis-foot" data-i18n="v_pm_foot_long">357 / 434 Tiket Terstandar · 277+ Bukti QA · 10 Modul Bisnis · 765 SP</div>
               </div>
             </div>
             <div class="proj-body">
@@ -80,50 +105,50 @@
                   <span class="pill" data-i18n="p1_tag">01 · IT PM</span>
                   <span class="proj-role-meta" data-i18n="p1_role">IT PM Intern · TIF Reg I</span>
                 </div>
-                <h2 class="proj-title" data-i18n="p1_title">DiGASSS: Standardisasi Jira &amp; Sprint</h2>
+                <h2 class="proj-title" data-i18n="p1_title">DiGASSS: Standardisasi Jira &amp; Kontrol Sprint</h2>
                 <div class="proj-pr" data-i18n-html="p1_pr"></div>
                 <div class="proj-chips" data-i18n-html="p1_tools"></div>
               </div>
               <div class="proj-meta">
-                <span data-i18n="p1_period">Agu 2026 – Sekarang</span>
-                <span class="proj-link" data-i18n="open_detail">Lihat Detail →</span>
+                <span data-i18n="p1_period">Agustus 2026 – Desember 2026</span>
+                <span class="proj-link" data-i18n="open_detail">Bedah STAR →</span>
               </div>
             </div>
           </article>
 
           <!-- 02 QA -->
-          <article class="proj-card" data-proj-cat="qa" onclick="openModal('qa')">
+          <article class="proj-card" data-proj-cat="qa" tabindex="0" role="button" onclick="openModal('qa')">
             <div class="proj-thumb">
-              <img src="assets/digasss_login.png" alt="Antarmuka Login DiGASSS" />
+              <img src="assets/digasss_login.png" alt="Antarmuka Login Publik DiGASSS" loading="lazy" />
             </div>
             <div class="proj-body">
               <div>
                 <div class="proj-top-row">
                   <span class="pill pill-teal" data-i18n="p2_tag">02 · Manual QA</span>
-                  <span class="proj-role-meta" data-i18n="p2_role">QA Intern · 3 Bulan</span>
+                  <span class="proj-role-meta" data-i18n="p2_role">QA Intern · Manual &amp; UAT</span>
                 </div>
-                <h2 class="proj-title" data-i18n="p2_title">DiGASSS: Validasi Web &amp; Mobile</h2>
+                <h2 class="proj-title" data-i18n="p2_title">DiGASSS: Validasi Web, Mobile &amp; UAT</h2>
                 <div class="proj-pr" data-i18n-html="p2_pr"></div>
                 <div class="proj-chips" data-i18n-html="p2_tools"></div>
               </div>
               <div class="proj-meta">
-                <span data-i18n="p2_period">Apr – Jun 2026</span>
-                <span class="proj-link" data-i18n="open_detail">Lihat Detail →</span>
+                <span data-i18n="p2_period">April 2026 – Juli 2026</span>
+                <span class="proj-link" data-i18n="open_detail">Bedah STAR →</span>
               </div>
             </div>
           </article>
 
           <!-- 03 Playwright -->
-          <article class="proj-card" data-proj-cat="qa" onclick="openModal('auto')">
+          <article class="proj-card" data-proj-cat="qa" tabindex="0" role="button" onclick="openModal('auto')">
             <div class="proj-thumb">
-              <div class="mini-visual" style="background:var(--code-bg); color:var(--code-fg); font-family:'JetBrains Mono',monospace;">
+              <div class="mini-visual code-vis">
                 <div style="font-size:11.5px; opacity:0.75;">auth.setup.js · storageState</div>
                 <div style="font-size:12.5px; line-height:1.65;">
                   <div>await context.storageState(</div>
                   <div style="padding-left:14px;">{ path: 'session.json' }</div>
                   <div>);</div>
                 </div>
-                <div style="font-size:11px; opacity:0.8;">3 scripts · 76 assertions · 1x OTP</div>
+                <div style="font-size:11px; opacity:0.88; color:#7AC7B3;" data-i18n="v_auto_foot">3 skrip E2E · 76 assertion · 1× OTP per sesi</div>
               </div>
             </div>
             <div class="proj-body">
@@ -137,16 +162,16 @@
                 <div class="proj-chips" data-i18n-html="p3_tools"></div>
               </div>
               <div class="proj-meta">
-                <span data-i18n="p3_period">Jul 2026</span>
-                <span class="proj-link" data-i18n="open_detail">Lihat Detail →</span>
+                <span data-i18n="p3_period">Juli 2026</span>
+                <span class="proj-link" data-i18n="open_detail">Bedah STAR →</span>
               </div>
             </div>
           </article>
 
           <!-- 04 LKP BEST -->
-          <article class="proj-card" data-proj-cat="other" onclick="openModal('lkpbest')">
+          <article class="proj-card" data-proj-cat="other" tabindex="0" role="button" onclick="openModal('lkpbest')">
             <div class="proj-thumb">
-              <img src="assets/lkpbest_1.png" alt="Website LKP BEST Binjai" />
+              <img src="assets/lkpbest_1.jpg" alt="Website Sistem Informasi LKP BEST Binjai" loading="lazy" />
             </div>
             <div class="proj-body">
               <div>
@@ -160,27 +185,30 @@
               </div>
               <div class="proj-meta">
                 <span data-i18n="p4_period">2022 – 2023</span>
-                <span class="proj-link" data-i18n="open_detail">Lihat Detail →</span>
+                <span class="proj-link" data-i18n="open_detail">Bedah STAR →</span>
               </div>
             </div>
           </article>
 
           <!-- 05 PDAM -->
-          <article class="proj-card" data-proj-cat="other" onclick="openModal('pdam')">
+          <article class="proj-card" data-proj-cat="other" tabindex="0" role="button" onclick="openModal('pdam')">
             <div class="proj-thumb">
               <div class="mini-visual">
-                <div style="display:flex; justify-content:space-between; font-size:12px; color:var(--muted); font-weight:600;">
-                  <span>Unit Bengkel Meter</span><span style="color:var(--accent-2);">Excel · Filing</span>
+                <div class="vis-top">
+                  <span data-i18n="v_pdam_unit">Unit Bengkel Meter</span>
+                  <span style="color:var(--accent-text);">Excel · Filing</span>
                 </div>
-                <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:6px 0;">
+                <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:4px 0;">
                   <div style="background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:10px 12px; font-size:12px; color:var(--muted);">
-                    <strong style="display:block; color:var(--text);">Validasi</strong>Data uji meter
+                    <strong style="display:block; color:var(--text);" data-i18n="v_pdam_c1_t">Validasi</strong>
+                    <span data-i18n="v_pdam_c1_d">Data uji meter</span>
                   </div>
                   <div style="background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:10px 12px; font-size:12px; color:var(--muted);">
-                    <strong style="display:block; color:var(--text);">Arsip</strong>Surat &amp; dokumen
+                    <strong style="display:block; color:var(--text);" data-i18n="v_pdam_c2_t">Arsip</strong>
+                    <span data-i18n="v_pdam_c2_d">Surat &amp; dokumen</span>
                   </div>
                 </div>
-                <div style="font-size:11.5px; color:var(--text-soft);">PDAM Tirtanadi Medan Kota · 2022</div>
+                <div class="vis-foot">PDAM Tirtanadi Medan Kota · 2022</div>
               </div>
             </div>
             <div class="proj-body">
@@ -194,8 +222,8 @@
                 <div class="proj-chips" data-i18n-html="p5_tools"></div>
               </div>
               <div class="proj-meta">
-                <span data-i18n="p5_period">Jun – Jul 2022</span>
-                <span class="proj-link" data-i18n="open_detail">Lihat Detail →</span>
+                <span data-i18n="p5_period">Juni 2022 – Juli 2022</span>
+                <span class="proj-link" data-i18n="open_detail">Bedah STAR →</span>
               </div>
             </div>
           </article>
@@ -203,17 +231,17 @@
       </div>
     </section>
 
-    <!-- Artifacts Vault (Sanitized Jira Replica + Tables) -->
+    <!-- Artifacts Vault -->
     <section class="section-tight sec-alt">
       <div class="container">
         <div class="eyebrow" data-i18n="art_eyebrow">Artifacts Vault</div>
-        <h2 class="section-title" data-i18n="art_title">Contoh Format Dokumentasi</h2>
+        <h2 class="section-title" data-i18n="art_title">Contoh Format Dokumentasi (Aman NDA)</h2>
         <p class="lead" style="margin-bottom:20px;" data-i18n="art_sub"></p>
 
         <div class="card">
-          <div class="filter-row" style="margin-bottom:16px;">
+          <div class="filter-row" style="margin-bottom:16px;" role="tablist">
             <button class="tab-btn active" onclick="switchTab('jira', this)" data-i18n="tab_jira">Template Tiket Jira</button>
-            <button class="tab-btn" onclick="switchTab('bug', this)" data-i18n="tab_bug">Contoh Bug Report</button>
+            <button class="tab-btn" onclick="switchTab('bug', this)" data-i18n="tab_bug">Contoh Defect Log / Bug Report</button>
             <button class="tab-btn" onclick="switchTab('weekly', this)" data-i18n="tab_weekly">Format Weekly Report</button>
           </div>
           <div id="art-jira" class="art-panel" data-i18n-html="art_jira_html"></div>
@@ -226,23 +254,23 @@
     <!-- Working Standards -->
     <section class="section-tight">
       <div class="container">
-        <div class="eyebrow" data-i18n="bts_eyebrow">Standar Kerja</div>
-        <h2 class="section-title" data-i18n="bts_title">Fokus Utama Eksekusi</h2>
+        <div class="eyebrow" data-i18n="bts_eyebrow">Standar Kerja Enterprise</div>
+        <h2 class="section-title" data-i18n="bts_title">Prinsip Eksekusi di Setiap Sprint</h2>
         <p class="lead" style="margin-bottom:22px;" data-i18n="bts_sub"></p>
 
         <div class="grid-3">
           <div class="card">
-            <span class="pill pill-teal" data-i18n="bts1_tag">Spec Audit</span>
+            <span class="pill pill-teal" data-i18n="bts1_tag">Spec Alignment</span>
             <h3 style="font-size:16px; font-weight:700; margin-top:12px;" data-i18n="bts1_t"></h3>
             <p style="font-size:13.8px; color:var(--muted); margin-top:6px; line-height:1.62;" data-i18n="bts1_d"></p>
           </div>
           <div class="card">
-            <span class="pill pill-teal" data-i18n="bts2_tag">Delivery Flow</span>
+            <span class="pill pill-teal" data-i18n="bts2_tag">Flow Control</span>
             <h3 style="font-size:16px; font-weight:700; margin-top:12px;" data-i18n="bts2_t"></h3>
             <p style="font-size:13.8px; color:var(--muted); margin-top:6px; line-height:1.62;" data-i18n="bts2_d"></p>
           </div>
           <div class="card">
-            <span class="pill pill-teal" data-i18n="bts3_tag">Quality Mindset</span>
+            <span class="pill pill-teal" data-i18n="bts3_tag">Risk-Based QA</span>
             <h3 style="font-size:16px; font-weight:700; margin-top:12px;" data-i18n="bts3_t"></h3>
             <p style="font-size:13.8px; color:var(--muted); margin-top:6px; line-height:1.62;" data-i18n="bts3_d"></p>
           </div>
@@ -251,23 +279,27 @@
     </section>
   </main>
 
-  <!-- Project Modal -->
-  <div id="proj-modal" class="modal-backdrop" onclick="if(event.target===this) closeModal()">
+  <!-- Project Modal (Sticky Header + Scrollable Body + Prev/Next Footer) -->
+  <div id="proj-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="m-title" onclick="if(event.target===this) closeModal()">
     <div class="modal-dialog">
       <div class="modal-head">
         <div>
           <div id="m-eyebrow" class="eyebrow"></div>
-          <h2 id="m-title" style="font-size:21px; font-weight:800;"></h2>
-          <div id="m-meta" style="font-size:12.5px; color:var(--text-soft); margin-top:4px;"></div>
+          <h2 id="m-title" style="font-size:20px; font-weight:800;"></h2>
+          <div id="m-meta" style="font-size:12.4px; color:var(--text-soft); margin-top:4px;"></div>
         </div>
-        <button class="modal-close" onclick="closeModal()" aria-label="Close">×</button>
+        <button class="modal-close" onclick="closeModal()" aria-label="Tutup modal">×</button>
       </div>
       <div id="m-body" class="modal-body"></div>
+      <div class="modal-foot">
+        <button class="btn btn-secondary btn-sm" onclick="navigateModal(-1)" data-i18n="modal_prev">← Proyek Sebelumnya</button>
+        <button class="btn btn-secondary btn-sm" onclick="navigateModal(1)" data-i18n="modal_next">Proyek Berikutnya →</button>
+      </div>
     </div>
   </div>
 
   <!-- Lightbox -->
-  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Perbesar gambar" onclick="closeLightbox()">
     <img id="lightbox-img" src="" alt="Preview" />
   </div>
 
@@ -278,7 +310,7 @@
     </div>
   </footer>
 
-  <div id="toast" class="toast"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <script src="data.js"></script>
   <script src="app.js"></script>
 </body>

@@ -3,33 +3,47 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Experience — Angelin Natalia Napitupulu</title>
+  <title>Pengalaman — Angelin Natalia Napitupulu</title>
+  <meta name="description" content="Riwayat karier dan progresi peran Angelin Natalia Napitupulu dari Software QA Intern ke IT Project Manager Intern di PT Qansa Solusi Indonesia (Proyek DiGASSS, TIF Regional I)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Pengalaman Kerja — Angelin Natalia Napitupulu" />
+  <meta property="og:description" content="Progresi peran QA Intern → IT Project Manager Intern pada proyek enterprise DiGASSS untuk PT Telkom Infrastruktur Indonesia (TIF / InfraNexia) Regional I." />
+  <meta property="og:url" content="https://angelinnatalie-ops.github.io/portfolio/experience.html" />
+  <meta property="og:image" content="https://angelinnatalie-ops.github.io/portfolio/assets/profile_1.jpeg" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <script>(function(){if(localStorage.getItem("an_portfolio_theme")==="dark")document.documentElement.setAttribute("data-theme","dark");})();</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body data-page="experience">
 
   <header class="site-header">
     <div class="container nav-inner">
-      <a class="brand" href="index.html"><span data-i18n="brand_txt">PORTOFOLIO</span></a>
-      <nav class="nav-links">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">AN</span>
+        <span data-i18n="brand_txt">PORTOFOLIO</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi Utama">
         <a href="index.html" data-i18n="nav_home">Beranda</a>
         <a href="experience.html" class="active" data-i18n="nav_exp">Pengalaman</a>
         <a href="projects.html" data-i18n="nav_proj">Proyek</a>
         <a href="contact.html" data-i18n="nav_contact">Kontak</a>
       </nav>
       <div class="nav-controls">
-        <div class="seg-btn">
+        <div class="seg-btn" role="group" aria-label="Bahasa">
           <button id="lang-id" class="active" onclick="setLang('id')">ID</button>
           <button id="lang-en" onclick="setLang('en')">EN</button>
         </div>
-        <button id="theme-toggle" class="icon-btn" onclick="toggleTheme()">🌙 Dark</button>
-        <button class="mobile-menu-btn" onclick="toggleMobileNav()" aria-label="Menu">☰</button>
+        <button id="theme-toggle" class="icon-btn" onclick="toggleTheme()" aria-label="Ganti tema">
+          <span class="theme-ico" aria-hidden="true">🌙</span>
+          <span class="theme-lbl" data-i18n="theme_dark">Dark</span>
+        </button>
+        <button class="mobile-menu-btn" onclick="toggleMobileNav()" aria-label="Buka menu navigasi">☰</button>
       </div>
     </div>
-    <nav id="mobile-nav" class="mobile-nav">
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Navigasi Mobile">
       <a href="index.html" data-i18n="nav_home">Beranda</a>
       <a href="experience.html" class="active" data-i18n="nav_exp">Pengalaman</a>
       <a href="projects.html" data-i18n="nav_proj">Proyek</a>
@@ -46,54 +60,66 @@
       </div>
     </section>
 
-    <!-- 2-Column Vertical Timeline (Original Porto Structure) -->
+    <!-- 2-Column Vertical Timeline with Company Progression Grouping -->
     <section class="section">
       <div class="container">
         <div class="timeline">
 
-          <!-- Role 1: IT PM -->
+          <!-- Progression Group Banner: PT Qansa Solusi Indonesia -->
+          <div class="company-banner">
+            <div>
+              <div class="company-banner-title">PT Qansa Solusi Indonesia, Medan</div>
+              <div class="company-banner-sub" data-i18n="qansa_sub">Proyek Enterprise DiGASSS · PT Telkom Infrastruktur Indonesia (TIF / InfraNexia) Regional I</div>
+            </div>
+            <span class="pill pill-signal" data-i18n="qansa_prog">Progresi Peran: QA Intern → IT PM Intern (Apr – Des 2026)</span>
+          </div>
+
+          <!-- Role 1: IT PM Intern -->
           <article class="exp-card">
             <div>
-              <span class="exp-period" data-i18n="exp1_period">Agustus 2026 – Sekarang</span>
+              <span class="exp-period" data-i18n="exp1_period">Agustus 2026 – Desember 2026</span>
               <h2 class="exp-role" data-i18n="exp1_role">IT Project Manager Intern</h2>
               <div class="exp-company" data-i18n="exp1_org">PT Qansa Solusi Indonesia, Medan (Proyek DiGASSS, TIF Regional I)</div>
-              <span class="badge-type">Proyek DiGASSS · TIF Reg I</span>
+              <span class="badge-type" data-i18n="exp1_badge">Proyek DiGASSS · TIF / InfraNexia Reg I</span>
             </div>
             <div class="exp-body">
               <p class="exp-desc" data-i18n="exp1_sum"></p>
-              <div class="sub-label" data-i18n="lbl_outcomes">Hasil utama</div>
+              <div class="sub-label" data-i18n="lbl_outcomes">Hasil Utama (STAR Impact)</div>
               <ul class="check-list">
                 <li data-i18n-html="exp1_b1"></li>
                 <li data-i18n-html="exp1_b2"></li>
                 <li data-i18n-html="exp1_b3"></li>
                 <li data-i18n-html="exp1_b4"></li>
+                <li data-i18n-html="exp1_b5"></li>
               </ul>
               <div class="exp-links">
-                <a class="proj-link" href="projects.html?open=pm" data-i18n="lbl_see_proof">Lihat detail proyek →</a>
+                <a class="proj-link" href="projects.html?open=pm" data-i18n="lbl_see_proof">Lihat studi kasus STAR →</a>
               </div>
             </div>
           </article>
 
-          <!-- Role 2: Software QA (Merged Manual + Playwright) -->
+          <!-- Role 2: Software QA Intern -->
           <article class="exp-card">
             <div>
-              <span class="exp-period" data-i18n="exp2_period">April – Juli 2026</span>
+              <span class="exp-period" data-i18n="exp2_period">April 2026 – Juli 2026</span>
               <h2 class="exp-role" data-i18n="exp2_role">Software Quality Assurance Intern</h2>
               <div class="exp-company" data-i18n="exp2_org">PT Qansa Solusi Indonesia, Medan (Proyek DiGASSS)</div>
-              <span class="badge-type">Manual (3 bln) · Playwright (1 bln)</span>
+              <span class="badge-type" data-i18n="exp2_badge">Manual (3 Bulan) · Playwright (1 Bulan)</span>
             </div>
             <div class="exp-body">
               <p class="exp-desc" data-i18n="exp2_sum"></p>
-              <div class="sub-label" data-i18n="lbl_outcomes">Hasil utama</div>
+              <div class="sub-label" data-i18n="lbl_outcomes">Hasil Utama (STAR Impact)</div>
               <ul class="check-list">
                 <li data-i18n-html="exp2_b1"></li>
                 <li data-i18n-html="exp2_b2"></li>
                 <li data-i18n-html="exp2_b3"></li>
                 <li data-i18n-html="exp2_b4"></li>
+                <li data-i18n-html="exp2_b5"></li>
+                <li data-i18n-html="exp2_b6"></li>
               </ul>
               <div class="exp-links">
-                <a class="proj-link" href="projects.html?open=qa" data-i18n="lbl_see_proof">Lihat detail proyek →</a>
-                <a class="proj-link" href="projects.html?open=auto">Playwright E2E →</a>
+                <a class="proj-link" href="projects.html?open=qa" data-i18n="lbl_see_qa">Studi kasus Manual QA →</a>
+                <a class="proj-link" href="projects.html?open=auto" data-i18n="lbl_see_auto">Studi kasus Playwright E2E →</a>
               </div>
             </div>
           </article>
@@ -101,19 +127,19 @@
           <!-- Role 3: Admin Intern PDAM -->
           <article class="exp-card">
             <div>
-              <span class="exp-period" data-i18n="exp3_period">Juni – Juli 2022</span>
+              <span class="exp-period" data-i18n="exp3_period">Juni 2022 – Juli 2022</span>
               <h2 class="exp-role" data-i18n="exp3_role">Admin Intern (Unit Bengkel Meter)</h2>
               <div class="exp-company" data-i18n="exp3_org">PDAM Tirtanadi Medan Kota</div>
-              <span class="badge-type">Data &amp; Systematic Filing</span>
+              <span class="badge-type" data-i18n="exp3_badge">Validasi Data &amp; Arsip Sistematis</span>
             </div>
             <div class="exp-body">
               <p class="exp-desc" data-i18n="exp3_sum"></p>
-              <div class="sub-label" data-i18n="lbl_outcomes">Hasil utama</div>
+              <div class="sub-label" data-i18n="lbl_outcomes">Hasil Utama (STAR Impact)</div>
               <ul class="check-list">
                 <li data-i18n-html="exp3_b1"></li>
               </ul>
               <div class="exp-links">
-                <a class="proj-link" href="projects.html?open=pdam" data-i18n="lbl_see_proof">Lihat detail proyek →</a>
+                <a class="proj-link" href="projects.html?open=pdam" data-i18n="lbl_see_proof">Lihat studi kasus STAR →</a>
               </div>
             </div>
           </article>
@@ -122,22 +148,38 @@
       </div>
     </section>
 
-    <!-- Education & Languages (No Courses/Certifications; Skills live inside Projects) -->
+    <!-- Education & Languages -->
     <section class="section-tight sec-alt">
       <div class="container grid-2">
         <div class="card">
           <div class="eyebrow" data-i18n="edu_title">Pendidikan</div>
           <h3 style="font-size:17.5px; font-weight:700;">Universitas Sumatera Utara (USU)</h3>
-          <p style="font-size:14px; color:var(--text); margin-top:5px;" data-i18n="edu_deg">D3 Teknik Informatika, IPK 3,70 / 4,00</p>
+          <p style="font-size:14px; color:var(--text); margin-top:5px;" data-i18n="edu_deg">D3 Teknik Informatika, IPK 3.7/4.0</p>
           <p style="font-size:13px; color:var(--text-soft); margin-top:2px;">2020 – 2023</p>
           <p style="font-size:13px; margin-top:12px;">
-            <a class="proj-link" href="projects.html?open=lkpbest" data-i18n="edu_fp">Tugas Akhir: Website Sistem Informasi LKP BEST Binjai (2022 – 2023)</a>
+            <a class="proj-link" href="projects.html?open=lkpbest" data-i18n="edu_fp">Tugas Akhir: Website Sistem Informasi LKP BEST Binjai (2022 – 2023) →</a>
           </p>
         </div>
         <div class="card">
           <div class="eyebrow" data-i18n="lang_title">Bahasa</div>
           <h3 style="font-size:17.5px; font-weight:700; margin-bottom:6px;">ID &amp; EN</h3>
           <p style="font-size:14px; color:var(--muted); line-height:1.68;" data-i18n="lang_v"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing CTA -->
+    <section class="section-tight">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <h3 data-i18n="exp_cta_title">Ingin melihat bukti kerja &amp; artefak dokumentasinya?</h3>
+            <p data-i18n="exp_cta_sub"></p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary btn-sm" href="projects.html" data-i18n="hero_cta_proj">Lihat Studi Kasus →</a>
+            <a class="btn btn-secondary btn-sm" href="contact.html" data-i18n="hero_cta_contact">Hubungi Saya</a>
+          </div>
         </div>
       </div>
     </section>
@@ -150,7 +192,7 @@
     </div>
   </footer>
 
-  <div id="toast" class="toast"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <script src="data.js"></script>
   <script src="app.js"></script>
 </body>

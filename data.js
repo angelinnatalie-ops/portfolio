@@ -1,7 +1,7 @@
 /* ==========================================================================
    Content & Bilingual Data (ID / EN) — Angelin Natalia Napitupulu
-   Polished HR-focused copywriting · 100% synced with verified CV/Jira/QA facts.
-   Skills & Tools embedded directly inside each Project card and detail modal.
+   Standard: Full STAR (Situation · Task · Action · Result) + Enterprise NDA
+   100% Synced with Final Ready-to-Send CVs (29 Dec 2026) & Master Data Bank
    ========================================================================== */
 
 window.SITE_DATA = {
@@ -13,6 +13,13 @@ window.SITE_DATA = {
 
   i18n: {
     id: {
+      // Dynamic Page Titles
+      page_title_home: "Angelin Natalia Napitupulu — Portofolio IT PM & Software QA",
+      page_title_experience: "Pengalaman Kerja — Angelin Natalia Napitupulu",
+      page_title_projects: "Proyek & Studi Kasus STAR — Angelin Natalia Napitupulu",
+      page_title_contact: "Kontak — Angelin Natalia Napitupulu",
+
+      // Shared Chrome
       brand_txt: "PORTOFOLIO",
       nav_home: "Beranda",
       nav_exp: "Pengalaman",
@@ -23,140 +30,193 @@ window.SITE_DATA = {
       footer_note: "© 2026 Angelin Natalia Napitupulu · Binjai / Medan, Sumatera Utara",
       footer_updated: "Terakhir diperbarui: Des 2026",
       toast_copied: "Email berhasil disalin",
+      modal_prev: "← Proyek Sebelumnya",
+      modal_next: "Proyek Berikutnya →",
 
-      // HOME
+      // HOME — Hero
+      hero_status: "Terbuka untuk Full-Time · IT PM & Software QA",
       hero_role: "IT Project Management · Software QA · Project Operations",
-      hero_desc: "Mengawal sprint mingguan dan workflow Jira proyek DiGASSS (TIF Regional I), memvalidasi kualitas rilis web & mobile, serta menjaga pelaporan klien tetap rapi dan terukur.",
-      hero_cta_proj: "Lihat Proyek →",
+      hero_desc: "Mengelola tata kelola Jira, kapasitas Agile Sprint, dan kualitas rilis web &amp; mobile pada proyek enterprise <strong>DiGASSS</strong> untuk <strong>PT Telkom Infrastruktur Indonesia (TIF / InfraNexia) Regional I</strong> — membawa progresi nyata dari Software QA hingga IT Project Manager.",
+      hero_cta_proj: "Lihat Studi Kasus →",
+      hero_cta_exp: "Pengalaman Kerja",
       hero_cta_contact: "Hubungi Saya",
       hero_cta_copy: "Salin Email",
-      profile_loc: "Binjai, Sumatera Utara",
-      profile_org: "Proyek DiGASSS · TIF Regional I",
-      m1_lbl: "Story Selesai",
-      m1_sub: "40 Rekon · 4 Live",
-      m2_lbl: "Capaian Okt 2026",
-      m2_sub: "Target 160 SP TIF",
-      m3_lbl: "Test Case Manual",
-      m3_sub: "599 Positif · 66 Negatif",
-      m4_lbl: "Bug Pre-Release",
-      m4_sub: "dari 23 Fail Report",
+      profile_loc: "Binjai / Medan, Sumatera Utara",
+      profile_org: "Proyek DiGASSS · TIF / InfraNexia Reg I",
 
-      home_proj_eyebrow: "Sorotan Proyek",
-      home_proj_title: "Karya Utama & Bukti Kerja",
-      home_proj_sub: "Setiap studi kasus memuat alur kerja, tools yang digunakan, hasil terukur, dan bukti aman NDA.",
+      m1_lbl: "Delivery Terkawal",
+      m1_sub: "40 Rekon · 4 Live · 10 Modul",
+      m2_lbl: "Penurunan Tiket Revisi",
+      m2_sub: "Sep–Nov · 357/434 Tiket Jira",
+      m3_lbl: "Test Case Fungsional",
+      m3_sub: "dari 1.480 Tim · 616 Pass",
+      m4_lbl: "Est. Defect Leakage Prod",
+      m4_sub: "23/37 Bug Tim · 20 High Pre-Release",
+
+      // HOME — Dual-Track Pillars
+      focus_eyebrow: "Fokus Peran",
+      focus_title: "Dua Pilar Eksekusi di Proyek Enterprise",
+      focus_sub: "Pilih jalur peran yang paling relevan dengan kebutuhan tim Anda untuk langsung melihat studi kasus terkait.",
+      pil1_tag: "Jalur 01 · IT Project Management",
+      pil1_kpi: "171 / 160 SP Okt",
+      pil1_title: "Tata Kelola Backlog Jira, Agile Sprint & Pelaporan Klien",
+      pil1_desc: "Memecah PRD ke backlog Jira dengan Definition of Done (DoD), menjaga kapasitas 40–45 SP/minggu, menyelaraskan 277+ bukti uji QA di Jira, menekan tiket revisi 71 → 19, serta rutin merilis laporan harian Telegram & 7+ weekly report klien (PDF).",
+      pil1_cta: "Lihat studi kasus IT PM →",
+
+      pil2_tag: "Jalur 02 · Software QA & Automation",
+      pil2_kpi: "20 High / 37 Bug Tim",
+      pil2_title: "Validasi 24 Peran RBAC, Figma & Playwright E2E",
+      pil2_desc: "Mengeksekusi 669 dari 1.480 test case tim (616 Pass) lintas 6 modul, validasi 24 peran RBAC & anti-duplikasi BOQ, audit UI Figma (3 modul), hingga Playwright E2E (storageState & Page Object Model).",
+      pil2_cta: "Lihat studi kasus QA & Automation →",
+
+      // HOME — Featured Projects
+      home_proj_eyebrow: "Sorotan Studi Kasus",
+      home_proj_title: "Karya Utama & Bukti Kerja STAR",
+      home_proj_sub: "Setiap studi kasus disusun dengan kerangka Situation–Task–Action–Result (STAR), tools lapangan, dan bukti aman NDA.",
       other_lbl: "Proyek Lainnya:",
       other_all: "Lihat Semua Proyek (5) →",
 
-      // PROJECT CARDS (with project-linked skills & tools)
+      // Mini-Visual Labels (100% i18n)
+      v_pm_top: "Tren Tiket Revisi",
+      v_pm_top_long: "Penurunan Tiket Revisi (Jira)",
+      v_sep: "Sep",
+      v_oct: "Okt",
+      v_nov: "Nov",
+      v_pm_foot: "357/434 Tiket · 277+ Bukti QA · 10 Modul · 765 SP",
+      v_pm_foot_long: "357 / 434 Tiket Terstandar · 277+ Bukti QA · 10 Modul Bisnis · 765 SP",
+      v_auto_foot: "3 skrip E2E · 76 assertion · 1× OTP per sesi",
+      v_pdam_unit: "Unit Bengkel Meter",
+      v_pdam_c1_t: "Validasi",
+      v_pdam_c1_d: "Data uji meter Excel",
+      v_pdam_c2_t: "Arsip",
+      v_pdam_c2_d: "Systematic filing surat",
+
+      // PROJECT CARDS
       p1_tag: "01 · IT PM",
       p1_role: "IT PM Intern · TIF Reg I",
-      p1_title: "DiGASSS: Standardisasi Jira & Sprint",
-      p1_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Masalah</span><span class='proj-pr-val'>Tiket tanpa DoD &amp; panduan uji; sprint awal Okt overload (101 SP).</span></div><div class='proj-pr-row'><span class='proj-pr-lbl'>Hasil</span><span class='proj-pr-val res'><strong>357/434 tiket</strong> terstandar · <strong>40 Rekon, 4 Live</strong> · <strong>171/160 SP</strong>.</span></div>",
-      p1_tools: "<span class='proj-chip'>Jira</span><span class='proj-chip'>PRD Breakdown</span><span class='proj-chip'>Sprint Control</span><span class='proj-chip'>Client Reporting</span>",
-      p1_period: "Agu 2026 – Sekarang",
+      p1_title: "DiGASSS: Standardisasi Jira & Kontrol Sprint",
+      p1_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Masalah</span><span class='proj-pr-val'>Tiket belum punya DoD &amp; panduan uji QA; sprint awal Okt sempat overload (101 SP).</span></div><div class='proj-pr-row'><span class='proj-pr-lbl sig'>Hasil</span><span class='proj-pr-val res'><strong>357/434 tiket</strong> terstandar · <strong>277+ bukti QA</strong> · revisi <strong>71 → 19</strong> · <strong>171/160 SP</strong> Okt.</span></div>",
+      p1_tools: "<span class='proj-chip'>Jira</span><span class='proj-chip'>SDLC / PRD</span><span class='proj-chip'>Agile Sprint</span><span class='proj-chip'>Client Reporting (PDF)</span>",
+      p1_period: "Agustus 2026 – Desember 2026",
 
       p2_tag: "02 · Manual QA",
-      p2_role: "QA Intern · 3 Bulan",
-      p2_title: "DiGASSS: Validasi Web & Mobile",
-      p2_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Masalah</span><span class='proj-pr-val'>Risiko bug akses, dokumen &amp; UI sebelum rilis klien.</span></div><div class='proj-pr-row'><span class='proj-pr-lbl'>Hasil</span><span class='proj-pr-val res'><strong>669 test case</strong> · <strong>20 High bug</strong> tertangkap (<strong>14 fixed</strong>).</span></div>",
-      p2_tools: "<span class='proj-chip'>Web &amp; Mobile</span><span class='proj-chip'>RBAC</span><span class='proj-chip'>Figma</span><span class='proj-chip'>UAT</span>",
-      p2_period: "Apr – Jun 2026",
+      p2_role: "QA Intern · Manual & UAT",
+      p2_title: "DiGASSS: Validasi Web, Mobile & UAT",
+      p2_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Masalah</span><span class='proj-pr-val'>Belum ada quality gate QA formal; risiko celah 24 peran RBAC, Signed BACT PDF &amp; sinkronisasi lolos ke klien.</span></div><div class='proj-pr-row'><span class='proj-pr-lbl sig'>Hasil</span><span class='proj-pr-val res'><strong>669/1.480 test case</strong> (616 Pass) · <strong>23/37 bug tim (20 High)</strong> · defect leakage <strong>~30% → ~10%</strong>.</span></div>",
+      p2_tools: "<span class='proj-chip'>Web &amp; Mobile QA</span><span class='proj-chip'>24 Role RBAC</span><span class='proj-chip'>Figma Audit</span><span class='proj-chip'>UAT</span>",
+      p2_period: "April 2026 – Juli 2026",
 
       p3_tag: "03 · Playwright",
       p3_role: "QA Intern · 1 Bulan",
       p3_title: "DiGASSS: Optimasi Login OTP E2E",
-      p3_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Masalah</span><span class='proj-pr-val'>Login, CAPTCHA &amp; OTP diulang manual di tiap run test.</span></div><div class='proj-pr-row'><span class='proj-pr-lbl'>Hasil</span><span class='proj-pr-val res'><strong>3 script E2E (76 assertion)</strong> · OTP cukup <strong>1× per sesi</strong>.</span></div>",
-      p3_tools: "<span class='proj-chip'>Playwright</span><span class='proj-chip'>JavaScript</span><span class='proj-chip'>Node.js</span><span class='proj-chip'>storageState</span>",
-      p3_period: "Jul 2026",
+      p3_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Masalah</span><span class='proj-pr-val'>Login, CAPTCHA &amp; OTP harus diulang manual di setiap eksekusi skrip pengujian.</span></div><div class='proj-pr-row'><span class='proj-pr-lbl sig'>Hasil</span><span class='proj-pr-val res'><strong>3 skrip E2E (76 assertion)</strong> · verifikasi OTP cukup <strong>1× per sesi</strong> via storageState.</span></div>",
+      p3_tools: "<span class='proj-chip'>Playwright</span><span class='proj-chip'>JavaScript</span><span class='proj-chip'>storageState</span><span class='proj-chip'>POM</span>",
+      p3_period: "Juli 2026",
 
       p4_tag: "04 · Tugas Akhir",
       p4_role: "Developer & Tester · USU",
       p4_title: "Sistem Informasi LKP BEST Binjai",
-      p4_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Masalah</span><span class='proj-pr-val'>Butuh media info kursus web bebas error saat digunakan.</span></div><div class='proj-pr-row'><span class='proj-pr-lbl'>Hasil</span><span class='proj-pr-val res'>Website selesai dengan <strong>manual testing</strong> &amp; <strong>perbaikan bug login</strong>.</span></div>",
-      p4_tools: "<span class='proj-chip'>Web Dev</span><span class='proj-chip'>Manual Testing</span><span class='proj-chip'>Bug Report</span>",
+      p4_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Masalah</span><span class='proj-pr-val'>Butuh sistem informasi kursus berbasis web yang stabil dan bebas bug pada alur login utama.</span></div><div class='proj-pr-row'><span class='proj-pr-lbl sig'>Hasil</span><span class='proj-pr-val res'>Website selesai dibangun dengan <strong>manual testing</strong> &amp; <strong>perbaikan bug redirect login</strong>.</span></div>",
+      p4_tools: "<span class='proj-chip'>Web Development</span><span class='proj-chip'>Manual Testing</span><span class='proj-chip'>Bug Report</span>",
       p4_period: "2022 – 2023",
 
       p5_tag: "05 · Administrasi",
       p5_role: "Admin Intern · Bengkel Meter",
       p5_title: "Data Uji Meter PDAM Tirtanadi",
-      p5_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Masalah</span><span class='proj-pr-val'>Data uji meter &amp; arsip surat butuh pencatatan rapi dan cepat dicari.</span></div><div class='proj-pr-row'><span class='proj-pr-lbl'>Hasil</span><span class='proj-pr-val res'>Rekap Excel tervalidasi &amp; <strong>systematic filing</strong> divisi tertata.</span></div>",
-      p5_tools: "<span class='proj-chip'>Microsoft Excel</span><span class='proj-chip'>Data Validation</span><span class='proj-chip'>Filing</span>",
-      p5_period: "Jun – Jul 2022",
-      open_detail: "Lihat Detail →",
+      p5_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Masalah</span><span class='proj-pr-val'>Catatan pengujian meter dan arsip surat harian rawan selisih serta lambat ditelusuri.</span></div><div class='proj-pr-row'><span class='proj-pr-lbl sig'>Hasil</span><span class='proj-pr-val res'>Rekap Excel tervalidasi &amp; <strong>systematic filing</strong> surat masuk/keluar divisi tertata.</span></div>",
+      p5_tools: "<span class='proj-chip'>Microsoft Excel</span><span class='proj-chip'>Data Validation</span><span class='proj-chip'>Systematic Filing</span>",
+      p5_period: "Juni 2022 – Juli 2022",
+      open_detail: "Bedah STAR →",
 
-      // EXPERIENCE PAGE (2-Column Timeline)
+      // CTA Bands
+      cta_title: "Siap berdiskusi untuk peran IT Project Manager atau Software QA?",
+      cta_sub: "Tersedia untuk posisi full-time (onsite, hybrid, maupun remote) dengan rekam jejak terukur di proyek enterprise.",
+      exp_cta_title: "Ingin melihat bedah STAR & contoh format dokumentasinya?",
+      exp_cta_sub: "Setiap peran di atas dilengkapi bedah studi kasus STAR, dampak standardisasi proses, dan contoh artefak kerja aman NDA.",
+
+      // EXPERIENCE PAGE
       exp_eyebrow: "Riwayat Karier",
       exp_title: "Pengalaman Kerja",
-      exp_lead: "Tiga peran nyata dari administrasi operasional, QA manual dan automation, hingga pengelolaan sprint di proyek DiGASSS.",
-      lbl_outcomes: "Hasil utama",
-      lbl_see_proof: "Lihat detail proyek →",
+      exp_lead: "Perjalanan karier dari administrasi operasional, validasi QA manual dan automation, hingga dipercaya mengawal delivery proyek enterprise DiGASSS sebagai IT Project Manager Intern.",
+      qansa_sub: "Proyek Enterprise DiGASSS · PT Telkom Infrastruktur Indonesia (TIF / InfraNexia) Regional I",
+      qansa_prog: "Progresi Peran: QA Intern → IT PM Intern (Apr – Des 2026)",
+      lbl_outcomes: "Hasil Utama (STAR Impact)",
+      lbl_see_proof: "Lihat studi kasus STAR →",
+      lbl_see_qa: "Studi kasus Manual QA →",
+      lbl_see_auto: "Studi kasus Playwright E2E →",
 
       exp1_role: "IT Project Manager Intern",
-      exp1_period: "Agustus 2026 – Sekarang",
+      exp1_period: "Agustus 2026 – Desember 2026",
       exp1_org: "PT Qansa Solusi Indonesia, Medan (Proyek DiGASSS, TIF Regional I)",
-      exp1_sum: "Memecah PRD menjadi backlog Jira yang siap dikerjakan, memantau sprint 2 Developer dan 2 QA, serta menjaga laporan klien tetap transparan.",
-      exp1_b1: "<strong>Delivery Fitur:</strong> Mengawal <strong>10 modul dan fitur bisnis</strong> hingga <strong>40 Story Rekon</strong> dan <strong>4 Live Production (765 SP)</strong>.",
-      exp1_b2: "<strong>Standardisasi Jira:</strong> Melengkapi <strong>357 dari 434 tiket</strong> sejak Sep 2026 dengan Definition of Done, PIC, Story Point, dan panduan uji QA agar serah tugas jelas.",
-      exp1_b3: "<strong>Kontrol Kapasitas:</strong> Menetapkan batas <strong>40–45 SP/minggu</strong> setelah evaluasi overload awal Oktober (101 SP, 0 SP Rekon), menghasilkan <strong>171/160 SP</strong> pada Oktober 2026.",
-      exp1_b4: "<strong>Pelaporan &amp; Rekap:</strong> Menyusun <strong>daily update</strong> tim, <strong>weekly report klien</strong> setiap Jumat, evaluasi bulanan, dan rekap SP Rekon untuk <strong>payroll 2 Developer</strong>.",
+      exp1_badge: "Proyek DiGASSS · TIF / InfraNexia Reg I",
+      exp1_sum: "Mengawal penerjemahan PRD ke backlog Jira, tata kelola QA workflow, pengendalian kapasitas Agile Sprint bersama 2 Developer dan 2 QA, serta menjaga pelaporan klien & release readiness tetap transparan.",
+      exp1_b1: "<strong>Mengawal delivery end-to-end 10 modul bisnis</strong> (Recovery, QE Capex/Opex, Rekon LOP/GOP, Monitoring Teknisi &amp; Live Tracking, Tiket Gamas, Helpdesk, dan DAMAN) melalui breakdown PRD ke backlog Jira bersama 2 Developer dan 2 QA, menghasilkan <strong>40 Story lulus validasi klien (Rekon)</strong> dan <strong>4 Story ke Live Production (total 765 Story Point)</strong>.",
+      exp1_b2: "<strong>Menstandardisasi 357 dari 434 tiket Jira</strong> (September 2026 – Desember 2026) dengan Definition of Done (DoD), alokasi Story Point dan PIC, serta panduan uji QA berbasis dokumen klien, melancarkan koordinasi Developer–QA serta membantu menurunkan tiket masuk status Revisi dari <strong>71 (September) menjadi 19 (November)</strong>.",
+      exp1_b3: "<strong>Mengoptimalkan kapasitas Agile Sprint</strong> melalui batas aman <strong>40–45 Story Point per minggu</strong> pasca evaluasi lonjakan beban awal Oktober (101 Story Point), menjaga ritme tim hingga memenuhi target kontrak TIF sebesar <strong>171 dari 160 Story Point</strong> pada Oktober 2026.",
+      exp1_b4: "<strong>Menyelaraskan 277+ bukti uji QA terstruktur pada kolom komentar Jira</strong> serta melakukan triage awal ruang lingkup halaman dan dependensi fitur, mencegah laporan bug tidak valid dan mempercepat persetujuan Rekon klien.",
+      exp1_b5: "<strong>Mengelola transparansi progres &amp; release readiness</strong> melalui laporan harian internal (Telegram), <strong>7+ laporan mingguan klien setiap Jumat (PDF)</strong> (Oktober 2026 – Desember 2026), serta rekap Story Point Rekon di Microsoft Excel dan Google Sheets guna mendukung visibilitas TIF dan akurasi <strong>payroll 2 Developer</strong>.",
 
       exp2_role: "Software Quality Assurance Intern",
-      exp2_period: "April – Juli 2026",
+      exp2_period: "April 2026 – Juli 2026",
       exp2_org: "PT Qansa Solusi Indonesia, Medan (Proyek DiGASSS)",
-      exp2_sum: "Menggabungkan 3 bulan manual testing web & mobile dengan 1 bulan dasar Playwright automation pada modul operasional utama.",
-      exp2_b1: "<strong>Manual Testing (3 Bulan):</strong> Mengeksekusi <strong>669 test case</strong> (599 positif, 66 negatif) lintas user role, termasuk regression testing saat alur bisnis berubah.",
-      exp2_b2: "<strong>Pelaporan &amp; Retest Bug:</strong> Mencatat <strong>23 Fail Report</strong> (<strong>20 Severity High</strong>, 3 Low), melaporkan isu harian ke tim, dan melakukan retest hingga <strong>14 temuan fixed</strong> sebelum rilis.",
-      exp2_b3: "<strong>UI/UX Mobile &amp; UAT:</strong> Memeriksa kesesuaian layar mobile terhadap Figma, menyiapkan <strong>User Acceptance Testing (UAT)</strong>, dan mengirim <strong>weekly report QA setiap Jumat</strong>.",
-      exp2_b4: "<strong>Dasar Playwright (1 Bulan):</strong> Membangun <strong>3 script happy path E2E</strong> (JavaScript, Node.js, <strong>76 assertion</strong>) dengan auth.setup.js (storageState) agar CAPTCHA dan OTP cukup sekali per sesi.",
+      exp2_badge: "Manual (3 Bulan) · Playwright (1 Bulan)",
+      exp2_sum: "Membangun disiplin pengujian fungsional web & mobile (669 dari 1.480 test case tim, 24 peran RBAC, dan 23 dari 37 bug formal), dilengkapi dukungan UAT, weekly QA report, serta inisiatif Playwright E2E automation.",
+      exp2_b1: "<strong>Menekan defect leakage (bug pasca-rilis) dari ~30% menjadi ~10%</strong> dengan melacak <strong>23 dari 37 bug formal tim QA</strong> lengkap steps to reproduce &amp; bukti visual (<strong>20 Severity High</strong> terkait RBAC, Signed BACT PDF, &amp; sinkronisasi mobile–web) hingga <strong>14 temuan Fixed</strong> sebelum rilis.",
+      exp2_b2: "<strong>Merancang &amp; mengeksekusi 669 dari 1.480 test case tim QA</strong> (<strong>616 Pass</strong>; positif, negatif, &amp; regression testing di Microsoft Excel &amp; Google Sheets) lintas <strong>6 modul</strong> (QE Capex/Opex, Recovery, Rekon Comtest/GOP/BACT, Helpdesk, Tiket Gamas, DAMAN) guna menjaga keandalan alur bisnis sebelum UAT.",
+      exp2_b3: "<strong>Memvalidasi 24 peran RBAC, logika form, dan data lapangan</strong> (anti-duplikasi BOQ, sinkronisasi dashboard, Kamera/GPS, serta file <code>SOR/OTDR</code>) pada aplikasi web dan mobile, mencegah celah hak akses dan inkonsistensi data operasional.",
+      exp2_b4: "<strong>Mengotomasi pengujian E2E dengan Playwright</strong> (JavaScript, Node.js, Page Object Model) melalui <strong>3 skrip happy-path (76 assertion)</strong> dan reusable login session (<code>storageState</code>) agar CAPTCHA &amp; OTP cukup sekali per sesi, mempercepat regression testing alur inti &amp; panduan tim QA.",
+      exp2_b5: "<strong>Mengaudit kesesuaian UI/UX mobile terhadap desain Figma</strong> pada <strong>3 modul utama</strong> (Recovery, QE, Rekon), mencegah error antarmuka (tombol terpotong, inkonsistensi teks, &amp; double-submit) sebelum deployment.",
+      exp2_b6: "<strong>Menyusun skenario User Acceptance Testing (UAT)</strong> bersama 2 Developer dan tim QA serta menyampaikan <strong>weekly QA progress report setiap Jumat</strong>, memastikan kesiapan rilis tepat waktu dan transparansi kualitas bagi klien.",
 
       exp3_role: "Admin Intern (Unit Bengkel Meter)",
-      exp3_period: "Juni – Juli 2022",
+      exp3_period: "Juni 2022 – Juli 2022",
       exp3_org: "PDAM Tirtanadi Medan Kota",
-      exp3_sum: "Menjaga akurasi data uji meter, tertib administrasi surat, dan kerapian arsip harian Unit Bengkel Meter.",
-      exp3_b1: "<strong>Validasi Data &amp; Arsip:</strong> Memvalidasi catatan uji meter di Microsoft Excel serta menerapkan systematic filing surat masuk/keluar agar laporan akurat dan dokumen cepat ditemukan.",
+      exp3_badge: "Validasi Data & Arsip Sistematis",
+      exp3_sum: "Menjaga akurasi rekap data pengujian meter, tertib administrasi surat, dan kerapian sistem pengarsipan harian Unit Bengkel Meter.",
+      exp3_b1: "<strong>Memvalidasi dan merekapitulasi data pengujian meter</strong> di Microsoft Excel serta menerapkan <strong>systematic filing</strong> surat masuk dan keluar untuk menjaga akurasi laporan dan kecepatan pencarian arsip divisi.",
 
       edu_title: "Pendidikan",
-      edu_deg: "D3 Teknik Informatika, IPK 3,70 / 4,00",
-      edu_fp: "Tugas Akhir: Website Sistem Informasi LKP BEST Binjai (2022 – 2023)",
+      edu_deg: "D3 Teknik Informatika, IPK 3.7/4.0",
+      edu_fp: "Tugas Akhir: Sistem Informasi Kursus Bahasa Inggris Berbasis Website pada LKP BEST Binjai (2022 – 2023) →",
       lang_title: "Bahasa",
-      lang_v: "Bahasa Indonesia (Native) · Bahasa Inggris (Basic, mampu membaca dokumentasi teknis)",
+      lang_v: "Bahasa Indonesia (Native) · Bahasa Inggris (Dasar Profesional — mampu memahami dokumentasi teknis & requirement)",
 
       // PROJECTS PAGE
-      proj_eyebrow: "Bukti Kerja",
+      proj_eyebrow: "Bukti Kerja & Studi Kasus",
       proj_title: "Proyek & Dokumentasi",
-      proj_lead: "Lima studi kasus ringkas lengkap dengan tools yang dipakai di lapangan dan bukti aman NDA.",
+      proj_lead: "Lima studi kasus terstruktur dengan kerangka STAR, tools yang dipakai langsung di lapangan, dan contoh artefak kerja yang aman secara NDA.",
       f_all: "Semua (5)",
       f_pm: "IT PM (1)",
       f_qa: "QA & Automation (2)",
       f_other: "Lainnya (2)",
 
       art_eyebrow: "Artifacts Vault",
-      art_title: "Contoh Format Dokumentasi",
-      art_sub: "Template kerja harian yang disamarkan dari seluruh data sensitif klien.",
+      art_title: "Contoh Format Dokumentasi (Aman NDA)",
+      art_sub: "Template kerja harian yang telah disamarkan dari URL internal, kode tiket asli, data akun, dan informasi rahasia klien.",
       tab_jira: "Template Tiket Jira",
-      tab_bug: "Contoh Bug Report",
+      tab_bug: "Contoh Defect Log / Bug Report",
       tab_weekly: "Format Weekly Report",
-      art_jira_html: "<div class='jira-ba'><div class='jira-card'><div class='jira-head'><span class='jira-key'>CONTOH · SEBELUM</span><span class='pill'>Tanpa Standar</span></div><div style='font-weight:600; margin-bottom:6px;'>Update halaman filter laporan</div><p style='font-size:12.8px; color:var(--muted);'>Catatan singkat Developer saja. Belum ada Definition of Done, PIC/SP, maupun langkah uji untuk QA.</p></div><div class='jira-card after'><div class='jira-head'><span class='jira-key'>PRJ-104 · Subtask · 2 SP</span><span class='pill'>Format Baru (357/434)</span></div><div style='font-weight:700; margin-bottom:6px;'>Validasi filter &amp; export laporan (Disamarkan)</div><div class='jira-sec'><div class='jira-sec-title'>Action Items &amp; Target File</div><p style='font-size:12.8px; color:var(--muted);'>Sesuaikan parameter filter tanggal/status dan kolom export mengikuti spesifikasi resmi klien.</p></div><div class='jira-sec'><div class='jira-sec-title'>Definition of Done (DoD)</div><ul class='jira-todo'><li>Filter berjalan tanpa error 500 di staging.</li><li>Kolom file export sesuai spesifikasi.</li></ul></div><div class='jira-sec'><div class='jira-sec-title'>Panduan QA Testing</div><p style='font-size:12.8px; color:var(--muted);'>Uji filter valid &amp; kosong → <strong>Pass</strong> jika data akurat dan file terbuka utuh; <strong>Revisi</strong> jika kolom hilang atau error.</p></div></div></div>",
-      art_bug_html: "<div class='table-wrap'><table class='data-table'><thead><tr><th>Tipe</th><th>Skenario (Disamarkan)</th><th>Expected Result</th><th>Status</th></tr></thead><tbody><tr><td><strong>RBAC · High</strong></td><td>Akses tombol tambah data memakai role tanpa izin.</td><td>Tombol tersembunyi atau aksi ditolak sesuai hak akses.</td><td style='color:var(--text); font-weight:700;'>Fixed</td></tr><tr><td><strong>Sync · High</strong></td><td>Ubah status di mobile lalu periksa tampilan web.</td><td>Timeline mobile dan web menampilkan status yang sama.</td><td style='color:var(--text); font-weight:700;'>Fixed</td></tr></tbody></table></div>",
-      art_weekly_html: "<div class='table-wrap'><table class='data-table'><thead><tr><th>Bagian Laporan (Jumat)</th><th>Isi Utama</th><th>Format Ringkas</th></tr></thead><tbody><tr><td><strong>1. Status Sprint</strong></td><td>Ringkasan makro sprint berjalan.</td><td>On Progress / Done</td></tr><tr><td><strong>2. Matriks Status Tiket</strong></td><td>Posisi item dari To Do hingga Rekon.</td><td>To Do · In Progress · Revisi · Rekon</td></tr><tr><td><strong>3. Kendala &amp; Solusi</strong></td><td>Diisi hanya jika ada blocker nyata.</td><td>Blocker A → Solusi B (atau &quot;-&quot;)</td></tr><tr><td><strong>4. Rekap SP Rekon</strong></td><td>Capaian per Developer vs kuota SPK.</td><td>Dev A / Dev B · Total SP Rekon</td></tr></tbody></table></div>",
+      art_jira_html: "<div class='jira-ba'><div class='jira-card'><div class='jira-head'><span class='jira-key'>FORMAT AWAL · AD-HOC</span><span class='pill'>Tanpa DoD &amp; Panduan QA</span></div><div style='font-weight:600; margin-bottom:6px;'>Update halaman filter laporan</div><p style='font-size:12.8px; color:var(--muted);'>Hanya memuat catatan teknis singkat Developer. Belum ada Definition of Done, estimasi SP/PIC, maupun kriteria Pass/Revisi untuk QA.</p></div><div class='jira-card after'><div class='jira-head'><span class='jira-key'>STANDAR BARU · PRJ-104 (2 SP)</span><span class='pill pill-signal'>Terstandar (357/434 · 277+ Bukti QA)</span></div><div style='font-weight:700; margin-bottom:6px;'>Validasi filter &amp; export laporan (Disamarkan)</div><div class='jira-sec'><div class='jira-sec-title'>Action Items &amp; Acuan PRD</div><p style='font-size:12.8px; color:var(--muted);'>Selaraskan parameter filter tanggal/status serta kolom export dengan dokumen spesifikasi resmi klien.</p></div><div class='jira-sec'><div class='jira-sec-title'>Definition of Done (DoD)</div><ul class='jira-todo'><li>Filter berjalan tanpa error HTTP 500 di lingkungan staging.</li><li>Kolom berkas export sesuai spesifikasi resmi yang disetujui.</li></ul></div><div class='jira-sec'><div class='jira-sec-title'>Panduan QA Testing &amp; Bukti Komentar</div><p style='font-size:12.8px; color:var(--muted);'>Uji filter valid &amp; kosong → <strong>Pass</strong> jika data akurat dan file terbuka utuh; <strong>Revisi</strong> jika kolom hilang atau error, lalu catat bukti uji terstruktur di komentar Jira.</p></div></div></div><div class='nda-note' style='margin-top:12px;'><strong>Glosarium Singkat:</strong> <em>Rekon</em> = tahap validasi &amp; persetujuan hasil kerja oleh klien (client sign-off). <em>SPK</em> = target plafon kapasitas kontrak bulanan (Story Point).</div>",
+      art_bug_html: "<div class='table-wrap'><table class='data-table'><thead><tr><th>Kategori &amp; Severity</th><th>Skenario Uji (Disamarkan)</th><th>Expected Result</th><th>Dampak Bisnis Dicegah</th><th>Status</th></tr></thead><tbody><tr><td><strong>RBAC · High</strong></td><td>Mengakses aksi validasi data memakai peran tanpa otorisasi.</td><td>Tombol tersembunyi atau aksi ditolak sistem sesuai hak akses peran.</td><td>Mencegah persetujuan anggaran/data oleh peran yang tidak berwenang.</td><td class='status-fixed'>Fixed</td></tr><tr><td><strong>Signed BACT · High</strong></td><td>Upload &amp; unduh dokumen penagihan legal (Signed BACT PDF) tahap akhir.</td><td>Dokumen terunggah utuh dan dapat diunduh tanpa korup/error.</td><td>Menghindari hambatan administrasi &amp; keterlambatan proses penagihan.</td><td class='status-fixed'>Fixed</td></tr><tr><td><strong>Sync · High</strong></td><td>Memperbarui status pekerjaan di aplikasi mobile lalu memeriksa web.</td><td>Timeline aplikasi mobile dan dashboard web menampilkan status sinkron.</td><td>Menjaga akurasi monitoring operasional &amp; SLA penanganan di lapangan.</td><td class='status-fixed'>Fixed</td></tr></tbody></table></div>",
+      art_weekly_html: "<div class='table-wrap'><table class='data-table'><thead><tr><th>Bagian Weekly Report (Jumat · PDF)</th><th>Tujuan Tata Kelola</th><th>Format Ringkas</th></tr></thead><tbody><tr><td><strong>1. Status Sprint Berjalan</strong></td><td>Ringkasan makro kondisi sprint agar stakeholder langsung menangkap posisi proyek.</td><td>On Progress / Done</td></tr><tr><td><strong>2. Matriks Status Pekerjaan</strong></td><td>Transparansi posisi setiap tiket dari backlog hingga validasi klien.</td><td>To Do · In Progress · Testing · Revisi · Rekon</td></tr><tr><td><strong>3. Kendala &amp; Rencana Solusi</strong></td><td>Fokus pada blocker nyata beserta aksi mitigasi; dikosongkan (-) jika lancar.</td><td>Blocker A → Rencana Solusi B (atau &quot;-&quot;)</td></tr><tr><td><strong>4. Rekap Story Point Rekon</strong></td><td>Monitoring progres aktual per Developer (Excel &amp; Sheets) terhadap target SPK bulanan.</td><td>Dev A / Dev B · Total SP Rekon</td></tr></tbody></table></div>",
 
-      bts_eyebrow: "Standar Kerja",
-      bts_title: "Fokus Utama Eksekusi",
-      bts_sub: "Tiga kebiasaan kerja yang dijaga di setiap sprint.",
-      bts1_tag: "Spec Audit",
-      bts1_t: "Cocokkan ke Dokumen Klien",
-      bts1_d: "Memastikan tiket Jira selalu selaras dengan dokumen resmi klien sebelum dikerjakan dan diuji.",
-      bts2_tag: "Delivery Flow",
-      bts2_t: "Cegah Antrean & Bottleneck",
-      bts2_d: "Menyiapkan task berikutnya dan panduan uji lebih awal agar waktu tim tidak terbuang menunggu.",
-      bts3_tag: "Quality Mindset",
-      bts3_t: "Prioritaskan Risiko Utama",
-      bts3_d: "Memeriksa hak akses, validasi data, dokumen, dan alur bisnis inti lebih dulu sebelum rilis.",
+      bts_eyebrow: "Standar Kerja Enterprise",
+      bts_title: "Prinsip Eksekusi di Setiap Sprint",
+      bts_sub: "Tiga standar operasional yang dijaga konsisten untuk menekan rework dan menjaga kualitas rilis.",
+      bts1_tag: "Spec Alignment",
+      bts1_t: "Selaraskan ke PRD & Dokumen Klien",
+      bts1_d: "Memastikan setiap tiket Jira memiliki Definition of Done dan ruang lingkup presisi sebelum masuk tahap coding maupun pengujian.",
+      bts2_tag: "Flow Control",
+      bts2_t: "Jaga Kapasitas & Cegah Bottleneck",
+      bts2_d: "Mengawal batas beban sprint 40–45 SP/minggu, menyiapkan panduan uji lebih awal, dan memitigasi antrean QA dengan metode sampling bersama Lead.",
+      bts3_tag: "Risk-Based QA",
+      bts3_t: "Prioritaskan Risiko Bisnis Utama",
+      bts3_d: "Mendahulukan validasi hak akses RBAC, integritas dokumen penagihan, sinkronisasi mobile–web, dan alur transaksi inti sebelum rilis klien.",
 
       // CONTACT PAGE
       ct_eyebrow: "Kontak",
       ct_title: "Mari Berdiskusi",
-      ct_lead: "Terbuka untuk peluang kerja dan diskusi di bidang IT Project Management, Software QA, maupun Project Operations.",
+      ct_lead: "Terbuka untuk peluang kerja full-time dan diskusi proyek di bidang IT Project Management, Software QA, maupun Project Operations.",
       ct_email_lbl: "Email",
       ct_email_btn: "Kirim Email ↗",
       ct_wa_lbl: "WhatsApp",
@@ -164,10 +224,19 @@ window.SITE_DATA = {
       ct_li_lbl: "LinkedIn",
       ct_li_btn: "Buka LinkedIn ↗",
       ct_loc_title: "Lokasi & Preferensi Kerja",
-      ct_loc_val: "Binjai / Medan, Sumatera Utara · Fleksibel untuk onsite, hybrid, maupun remote."
+      ct_loc_val: "Binjai / Medan, Sumatera Utara · Fleksibel untuk skema onsite, hybrid, maupun remote.",
+      ct_cv_title: "Permintaan CV & Detail Proyek",
+      ct_cv_val: "Tersedia CV ATS-ready khusus jalur IT Project Manager maupun Software QA (ID & EN) sesuai posisi yang dibutuhkan — silakan hubungi melalui Email atau LinkedIn."
     },
 
     en: {
+      // Dynamic Page Titles
+      page_title_home: "Angelin Natalia Napitupulu — IT PM & Software QA Portfolio",
+      page_title_experience: "Experience — Angelin Natalia Napitupulu",
+      page_title_projects: "Projects & STAR Case Studies — Angelin Natalia Napitupulu",
+      page_title_contact: "Contact — Angelin Natalia Napitupulu",
+
+      // Shared Chrome
       brand_txt: "PORTFOLIO",
       nav_home: "Home",
       nav_exp: "Experience",
@@ -178,140 +247,193 @@ window.SITE_DATA = {
       footer_note: "© 2026 Angelin Natalia Napitupulu · Binjai / Medan, Indonesia",
       footer_updated: "Last updated: Dec 2026",
       toast_copied: "Email copied to clipboard",
+      modal_prev: "← Previous Project",
+      modal_next: "Next Project →",
 
-      // HOME
+      // HOME — Hero
+      hero_status: "Open to Full-Time · IT PM & Software QA",
       hero_role: "IT Project Management · Software QA · Project Operations",
-      hero_desc: "Coordinates weekly sprints and Jira workflows on DiGASSS (TIF Regional I), validates web & mobile releases, and keeps client reporting sharp and measurable.",
-      hero_cta_proj: "View Projects →",
+      hero_desc: "Driving Jira governance, Agile sprint capacity, and web &amp; mobile release quality on the enterprise <strong>DiGASSS</strong> platform for <strong>PT Telkom Infrastruktur Indonesia (TIF / InfraNexia) Regional I</strong> — progressing from Software QA into IT Project Management.",
+      hero_cta_proj: "View Case Studies →",
+      hero_cta_exp: "Work Experience",
       hero_cta_contact: "Contact Me",
       hero_cta_copy: "Copy Email",
-      profile_loc: "Binjai, North Sumatra",
-      profile_org: "DiGASSS Project · TIF Regional I",
-      m1_lbl: "Stories Delivered",
-      m1_sub: "40 Rekon · 4 Live",
-      m2_lbl: "Oct 2026 Output",
-      m2_sub: "160 SP TIF Target",
-      m3_lbl: "Manual Test Cases",
-      m3_sub: "599 Positive · 66 Negative",
-      m4_lbl: "Pre-Release Bugs",
-      m4_sub: "of 23 Fail Reports",
+      profile_loc: "Binjai / Medan, North Sumatra",
+      profile_org: "DiGASSS Project · TIF / InfraNexia Reg I",
 
-      home_proj_eyebrow: "Featured Projects",
-      home_proj_title: "Key Work & Evidence",
-      home_proj_sub: "Each case study pairs the workflow, tools used, measurable results, and NDA-safe proof.",
+      m1_lbl: "Delivery Tracked",
+      m1_sub: "40 Rekon · 4 Live · 10 Modules",
+      m2_lbl: "Revision Tickets Cut",
+      m2_sub: "Sep–Nov · 357/434 Jira Tickets",
+      m3_lbl: "Functional Test Cases",
+      m3_sub: "of 1,480 Team · 616 Passed",
+      m4_lbl: "Est. Prod Defect Leakage",
+      m4_sub: "23/37 Team Bugs · 20 High Pre-Release",
+
+      // HOME — Dual-Track Pillars
+      focus_eyebrow: "Role Focus",
+      focus_title: "Two Execution Pillars in Enterprise Delivery",
+      focus_sub: "Jump straight into the project track most relevant to your hiring needs.",
+      pil1_tag: "Track 01 · IT Project Management",
+      pil1_kpi: "171 / 160 SP Oct",
+      pil1_title: "Jira Backlog Governance, Agile Sprints & Client Reporting",
+      pil1_desc: "Translating PRDs into Definition-of-Done backlogs, enforcing 40–45 SP/week capacity guardrails, aligning 277+ QA records in Jira, cutting Revision tickets 71 → 19, and delivering daily Telegram updates & 7+ Friday client reports (PDF).",
+      pil1_cta: "Explore IT PM case study →",
+
+      pil2_tag: "Track 02 · Software QA & Automation",
+      pil2_kpi: "20 High / 37 Team Bugs",
+      pil2_title: "24-Role RBAC Validation, Figma & Playwright E2E",
+      pil2_desc: "Executing 669 of 1,480 team test cases (616 Passed) across 6 modules, validating 24 RBAC roles & BOQ deduplication, auditing Figma UI (3 modules), and building Playwright E2E scripts (storageState & Page Object Model).",
+      pil2_cta: "Explore QA & Automation case studies →",
+
+      // HOME — Featured Projects
+      home_proj_eyebrow: "Featured Case Studies",
+      home_proj_title: "Key Work & STAR Evidence",
+      home_proj_sub: "Every case study follows the Situation–Task–Action–Result (STAR) structure, paired with real field tools and NDA-safe documentation.",
       other_lbl: "Other Projects:",
       other_all: "View All Projects (5) →",
+
+      // Mini-Visual Labels (100% i18n)
+      v_pm_top: "Revision Ticket Trend",
+      v_pm_top_long: "Revision Ticket Reduction (Jira)",
+      v_sep: "Sep",
+      v_oct: "Oct",
+      v_nov: "Nov",
+      v_pm_foot: "357/434 Tickets · 277+ QA Proof · 10 Modules · 765 SP",
+      v_pm_foot_long: "357 / 434 Standardized Tickets · 277+ QA Records · 10 Business Modules · 765 SP",
+      v_auto_foot: "3 E2E scripts · 76 assertions · 1× OTP per session",
+      v_pdam_unit: "Meter Workshop Unit",
+      v_pdam_c1_t: "Validation",
+      v_pdam_c1_d: "Excel meter test records",
+      v_pdam_c2_t: "Filing",
+      v_pdam_c2_d: "Systematic correspondence",
 
       // PROJECT CARDS
       p1_tag: "01 · IT PM",
       p1_role: "IT PM Intern · TIF Reg I",
-      p1_title: "DiGASSS: Jira Standardization & Sprint",
-      p1_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Problem</span><span class='proj-pr-val'>Tickets lacked DoD &amp; QA guides; early Oct sprint overloaded (101 SP).</span></div><div class='proj-pr-row'><span class='proj-pr-lbl'>Result</span><span class='proj-pr-val res'><strong>357/434 tickets</strong> standardized · <strong>40 Rekon, 4 Live</strong> · <strong>171/160 SP</strong>.</span></div>",
-      p1_tools: "<span class='proj-chip'>Jira</span><span class='proj-chip'>PRD Breakdown</span><span class='proj-chip'>Sprint Control</span><span class='proj-chip'>Client Reporting</span>",
-      p1_period: "Aug 2026 – Present",
+      p1_title: "DiGASSS: Jira Standardization & Sprint Control",
+      p1_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Problem</span><span class='proj-pr-val'>Tickets lacked DoD &amp; QA guides; early Oct sprint overloaded at 101 SP.</span></div><div class='proj-pr-row'><span class='proj-pr-lbl sig'>Result</span><span class='proj-pr-val res'><strong>357/434 tickets</strong> standardized · <strong>277+ QA records</strong> · revisions <strong>71 → 19</strong> · <strong>171/160 SP</strong> Oct.</span></div>",
+      p1_tools: "<span class='proj-chip'>Jira</span><span class='proj-chip'>SDLC / PRD</span><span class='proj-chip'>Agile Sprint</span><span class='proj-chip'>Client Reporting (PDF)</span>",
+      p1_period: "August 2026 – December 2026",
 
       p2_tag: "02 · Manual QA",
-      p2_role: "QA Intern · 3 Months",
-      p2_title: "DiGASSS: Web & Mobile Validation",
-      p2_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Problem</span><span class='proj-pr-val'>Risk of role-access, file &amp; mobile UI bugs reaching client release.</span></div><div class='proj-pr-row'><span class='proj-pr-lbl'>Result</span><span class='proj-pr-val res'><strong>669 test cases</strong> · <strong>20 High bugs</strong> caught (<strong>14 fixed</strong>).</span></div>",
-      p2_tools: "<span class='proj-chip'>Web &amp; Mobile</span><span class='proj-chip'>RBAC</span><span class='proj-chip'>Figma</span><span class='proj-chip'>UAT</span>",
-      p2_period: "Apr – Jun 2026",
+      p2_role: "QA Intern · Manual & UAT",
+      p2_title: "DiGASSS: Web, Mobile & UAT Validation",
+      p2_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Problem</span><span class='proj-pr-val'>No formal QA gate previously; risk of 24-role RBAC gaps, Signed BACT PDF &amp; sync bugs reaching clients.</span></div><div class='proj-pr-row'><span class='proj-pr-lbl sig'>Result</span><span class='proj-pr-val res'><strong>669/1,480 test cases</strong> (616 Passed) · <strong>23/37 team bugs (20 High)</strong> · defect leakage <strong>~30% → ~10%</strong>.</span></div>",
+      p2_tools: "<span class='proj-chip'>Web &amp; Mobile QA</span><span class='proj-chip'>24-Role RBAC</span><span class='proj-chip'>Figma Audit</span><span class='proj-chip'>UAT</span>",
+      p2_period: "April 2026 – July 2026",
 
       p3_tag: "03 · Playwright",
       p3_role: "QA Intern · 1 Month",
       p3_title: "DiGASSS: Reusable OTP E2E Setup",
-      p3_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Problem</span><span class='proj-pr-val'>Manual login, CAPTCHA &amp; OTP repeated on every test run.</span></div><div class='proj-pr-row'><span class='proj-pr-lbl'>Result</span><span class='proj-pr-val res'><strong>3 E2E scripts (76 assertions)</strong> · OTP run <strong>1× per session</strong>.</span></div>",
-      p3_tools: "<span class='proj-chip'>Playwright</span><span class='proj-chip'>JavaScript</span><span class='proj-chip'>Node.js</span><span class='proj-chip'>storageState</span>",
-      p3_period: "Jul 2026",
+      p3_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Problem</span><span class='proj-pr-val'>Manual login, CAPTCHA &amp; OTP had to be repeated on every automated test run.</span></div><div class='proj-pr-row'><span class='proj-pr-lbl sig'>Result</span><span class='proj-pr-val res'><strong>3 E2E scripts (76 assertions)</strong> · OTP verified <strong>1× per session</strong> via storageState.</span></div>",
+      p3_tools: "<span class='proj-chip'>Playwright</span><span class='proj-chip'>JavaScript</span><span class='proj-chip'>storageState</span><span class='proj-chip'>POM</span>",
+      p3_period: "July 2026",
 
       p4_tag: "04 · Final Project",
       p4_role: "Developer & Tester · USU",
       p4_title: "Web Info System — LKP BEST Binjai",
-      p4_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Problem</span><span class='proj-pr-val'>Course info site needed to be built and verified error-free.</span></div><div class='proj-pr-row'><span class='proj-pr-lbl'>Result</span><span class='proj-pr-val res'>Completed with <strong>manual testing</strong> &amp; <strong>login bug fixes</strong>.</span></div>",
-      p4_tools: "<span class='proj-chip'>Web Dev</span><span class='proj-chip'>Manual Testing</span><span class='proj-chip'>Bug Report</span>",
+      p4_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Problem</span><span class='proj-pr-val'>Course info website needed reliable functionality and a defect-free login workflow.</span></div><div class='proj-pr-row'><span class='proj-pr-lbl sig'>Result</span><span class='proj-pr-val res'>Delivered with <strong>manual testing</strong> &amp; <strong>resolved silent login redirect bug</strong>.</span></div>",
+      p4_tools: "<span class='proj-chip'>Web Development</span><span class='proj-chip'>Manual Testing</span><span class='proj-chip'>Bug Report</span>",
       p4_period: "2022 – 2023",
 
       p5_tag: "05 · Administration",
       p5_role: "Admin Intern · Meter Unit",
       p5_title: "Meter Test Data — PDAM Tirtanadi",
-      p5_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Problem</span><span class='proj-pr-val'>Meter records and letters needed accurate tracking and quick lookup.</span></div><div class='proj-pr-row'><span class='proj-pr-lbl'>Result</span><span class='proj-pr-val res'>Validated Excel recaps &amp; <strong>systematic filing</strong> in place.</span></div>",
-      p5_tools: "<span class='proj-chip'>Microsoft Excel</span><span class='proj-chip'>Data Validation</span><span class='proj-chip'>Filing</span>",
-      p5_period: "Jun – Jul 2022",
-      open_detail: "View Details →",
+      p5_pr: "<div class='proj-pr-row'><span class='proj-pr-lbl'>Problem</span><span class='proj-pr-val'>Daily meter test logs and correspondence risked inaccuracies and slow retrieval.</span></div><div class='proj-pr-row'><span class='proj-pr-lbl sig'>Result</span><span class='proj-pr-val res'>Validated Excel recaps &amp; <strong>systematic filing</strong> established across unit archives.</span></div>",
+      p5_tools: "<span class='proj-chip'>Microsoft Excel</span><span class='proj-chip'>Data Validation</span><span class='proj-chip'>Systematic Filing</span>",
+      p5_period: "June 2022 – July 2022",
+      open_detail: "View STAR →",
+
+      // CTA Bands
+      cta_title: "Looking for an IT Project Manager or Software QA?",
+      cta_sub: "Available for full-time roles (onsite, hybrid, or remote) with measurable enterprise delivery and quality assurance outcomes.",
+      exp_cta_title: "Want to inspect the STAR case studies & documentation?",
+      exp_cta_sub: "Each role links to full STAR case studies, measurable process impact, and NDA-safe documentation templates.",
 
       // EXPERIENCE PAGE
       exp_eyebrow: "Career Journey",
-      exp_title: "Experience",
-      exp_lead: "Three roles spanning operations admin, manual & automated QA, and sprint coordination on DiGASSS.",
-      lbl_outcomes: "Key outcomes",
-      lbl_see_proof: "View project details →",
+      exp_title: "Work Experience",
+      exp_lead: "Career progression from operational administration through manual and automated QA, advancing into IT Project Management on the enterprise DiGASSS platform.",
+      qansa_sub: "Enterprise DiGASSS Platform · PT Telkom Infrastruktur Indonesia (TIF / InfraNexia) Regional I",
+      qansa_prog: "Role Progression: QA Intern → IT PM Intern (Apr – Dec 2026)",
+      lbl_outcomes: "Key Outcomes (STAR Impact)",
+      lbl_see_proof: "View STAR case study →",
+      lbl_see_qa: "Manual QA case study →",
+      lbl_see_auto: "Playwright E2E case study →",
 
       exp1_role: "IT Project Manager Intern",
-      exp1_period: "Aug 2026 – Present",
+      exp1_period: "August 2026 – December 2026",
       exp1_org: "PT Qansa Solusi Indonesia, Medan (DiGASSS Project, TIF Regional I)",
-      exp1_sum: "Turns approved PRDs into ready-to-build Jira backlogs, coordinates sprints for 2 Developers and 2 QA testers, and keeps client updates transparent.",
-      exp1_b1: "<strong>Feature Delivery:</strong> Tracked <strong>10 business modules and features</strong> through <strong>40 Stories to Rekon</strong> and <strong>4 to Live Production (765 SP)</strong>.",
-      exp1_b2: "<strong>Jira Standardization:</strong> Upgraded <strong>357 of 434 tickets</strong> since Sep 2026 with Definition of Done, PIC, Story Points, and QA test guides to clarify handoffs.",
-      exp1_b3: "<strong>Capacity Control:</strong> Set a <strong>40–45 SP/week</strong> cap after an early October overload (101 SP, 0 SP Rekon), reaching <strong>171/160 SP</strong> in October 2026.",
-      exp1_b4: "<strong>Reporting &amp; Recap:</strong> Delivers <strong>daily internal updates</strong>, <strong>Friday client reports</strong>, monthly team reviews, and Rekon SP recaps for <strong>2 Developers' payroll</strong>.",
+      exp1_badge: "DiGASSS Project · TIF / InfraNexia Reg I",
+      exp1_sum: "Owned PRD-to-Jira backlog breakdowns, QA workflow governance, Agile sprint capacity control across 2 Developers and 2 QA testers, and transparent client reporting & release readiness.",
+      exp1_b1: "<strong>Coordinated end-to-end delivery across 10 business modules</strong> (Recovery, QE Capex/Opex, Rekon LOP/GOP, Technician Monitoring &amp; Live Tracking, Gamas Tickets, Helpdesk, and DAMAN) by translating approved PRDs into Jira backlogs for 2 Developers and 2 QA testers, delivering <strong>40 Stories through client reconciliation (Rekon)</strong> and <strong>4 Stories to Live Production (765 Story Points total)</strong>.",
+      exp1_b2: "<strong>Standardized 357 of 434 Jira tickets</strong> (September 2026 – December 2026) with Definition of Done (DoD), Story Point and PIC allocations, and client-aligned QA guides, streamlining Developer–QA coordination and helping reduce Revision tickets from <strong>71 (September) to 19 (November)</strong>.",
+      exp1_b3: "<strong>Optimized Agile sprint capacity</strong> by enforcing a <strong>40–45 Story Point weekly limit</strong> after an early October overload (101 Story Points), stabilizing delivery so the team achieved <strong>171 of 160 Story Points</strong> for TIF's October 2026 monthly contract target.",
+      exp1_b4: "<strong>Aligned 277+ structured QA test records in Jira comments</strong> and ran initial scope and dependency triage, preventing invalid bug escalations and accelerating client Rekon sign-off.",
+      exp1_b5: "<strong>Maintained project visibility &amp; release readiness</strong> via daily internal updates (Telegram), <strong>7+ Friday client progress reports (PDF)</strong> (October 2026 – December 2026), and Rekon Story Point reconciliations in Microsoft Excel and Google Sheets supporting TIF tracking and accurate <strong>payroll for 2 Developers</strong>.",
 
       exp2_role: "Software Quality Assurance Intern",
-      exp2_period: "Apr – Jul 2026",
+      exp2_period: "April 2026 – July 2026",
       exp2_org: "PT Qansa Solusi Indonesia, Medan (DiGASSS Project)",
-      exp2_sum: "Paired 3 months of manual web & mobile testing with 1 month of basic Playwright automation across core operational modules.",
-      exp2_b1: "<strong>Manual Testing (3 Months):</strong> Executed <strong>669 test cases</strong> (599 positive, 66 negative) across user roles, plus regression testing after workflow changes.",
-      exp2_b2: "<strong>Bug Reporting &amp; Retest:</strong> Logged <strong>23 Fail Reports</strong> (<strong>20 High</strong>, 3 Low), flagged daily issues early, and retested fixes until <strong>14 were verified fixed</strong> pre-release.",
-      exp2_b3: "<strong>Mobile UI/UX &amp; UAT:</strong> Checked mobile screens against Figma, prepared <strong>User Acceptance Testing (UAT)</strong>, and sent <strong>Friday QA weekly reports</strong>.",
-      exp2_b4: "<strong>Basic Playwright (1 Month):</strong> Built <strong>3 happy path E2E scripts</strong> (JavaScript, Node.js, <strong>76 assertions</strong>) using auth.setup.js (storageState) for once-per-session CAPTCHA and OTP.",
+      exp2_badge: "Manual (3 Months) · Playwright (1 Month)",
+      exp2_sum: "Built web & mobile functional QA discipline (669 of 1,480 team test cases, 24 RBAC roles, and 23 of 37 formal defects), paired with UAT, weekly QA reporting, and Playwright E2E automation.",
+      exp2_b1: "<strong>Reduced defect leakage (post-release bugs) from ~30% to ~10%</strong> by logging <strong>23 of 37 formal team QA defects</strong> with steps to reproduce &amp; visual evidence (<strong>20 High-severity</strong> across RBAC, Signed BACT PDF, &amp; mobile–web sync) until <strong>14 defects were Fixed</strong> pre-release.",
+      exp2_b2: "<strong>Authored &amp; executed 669 of 1,480 team QA test cases</strong> (<strong>616 Passed</strong>; positive, negative, &amp; regression testing in Microsoft Excel &amp; Google Sheets) across <strong>6 modules</strong> (QE Capex/Opex, Recovery, Rekon Comtest/GOP/BACT, Helpdesk, Gamas Tickets, DAMAN) to safeguard workflow reliability before UAT.",
+      exp2_b3: "<strong>Validated 24 RBAC roles, form logic, and field data</strong> (BOQ deduplication, dashboard sync, Camera/GPS, and <code>SOR/OTDR</code> files) across web and mobile, preventing access-control gaps and operational data inconsistencies.",
+      exp2_b4: "<strong>Automated E2E testing with Playwright</strong> (JavaScript, Node.js, Page Object Model) via <strong>3 happy-path scripts (76 assertions)</strong> using reusable login sessions (<code>storageState</code>) so CAPTCHA &amp; OTP ran once per session, accelerating core regression cycles &amp; internal QA guides.",
+      exp2_b5: "<strong>Audited mobile UI/UX alignment against Figma designs</strong> across <strong>3 core modules</strong> (Recovery, QE, Rekon), preventing UI defects (clipped buttons, copy mismatches, &amp; double-submit risks) before deployment.",
+      exp2_b6: "<strong>Prepared User Acceptance Testing (UAT) scenarios</strong> with 2 Developers and QA peers plus <strong>weekly Friday QA progress reports</strong>, ensuring timely release readiness and clear quality visibility for client stakeholders.",
 
       exp3_role: "Admin Intern (Meter Workshop Unit)",
-      exp3_period: "Jun – Jul 2022",
+      exp3_period: "June 2022 – July 2022",
       exp3_org: "PDAM Tirtanadi Medan Kota",
-      exp3_sum: "Kept meter test records accurate, correspondence organized, and unit files easy to retrieve.",
-      exp3_b1: "<strong>Data Validation &amp; Filing:</strong> Validated meter testing records in Microsoft Excel and applied systematic filing for incoming/outgoing letters, keeping reports accurate and retrieval fast.",
+      exp3_badge: "Data Validation & Systematic Filing",
+      exp3_sum: "Kept daily meter test logs accurate, correspondence organized, and unit archives fast to retrieve.",
+      exp3_b1: "<strong>Validated and compiled meter-testing records</strong> in Microsoft Excel while organizing division correspondence through <strong>systematic filing</strong>, improving reporting accuracy and document retrieval speed.",
 
       edu_title: "Education",
-      edu_deg: "Associate Degree (D3) in Informatics Engineering, GPA 3.70 / 4.00",
-      edu_fp: "Final Project: Web Information System for LKP BEST Binjai (2022 – 2023)",
+      edu_deg: "Associate Degree (D3) in Informatics Engineering, GPA 3.7/4.0",
+      edu_fp: "Final Project: Web-Based Course Information System for LKP BEST Binjai (2022 – 2023) →",
       lang_title: "Languages",
-      lang_v: "Indonesian (Native) · English (Basic, technical reading proficiency)",
+      lang_v: "Indonesian (Native) · English (Elementary Professional — proficient in reading technical documentation & requirements)",
 
       // PROJECTS PAGE
-      proj_eyebrow: "Proof of Work",
+      proj_eyebrow: "Proof of Work & Case Studies",
       proj_title: "Projects & Documentation",
-      proj_lead: "Five concise case studies pairing real tools used on the job with NDA-safe proof.",
+      proj_lead: "Five structured STAR case studies pairing real field tools with NDA-safe documentation templates.",
       f_all: "All (5)",
       f_pm: "IT PM (1)",
       f_qa: "QA & Automation (2)",
       f_other: "Others (2)",
 
       art_eyebrow: "Artifacts Vault",
-      art_title: "Documentation Formats",
-      art_sub: "Daily working templates stripped of all sensitive client data.",
+      art_title: "Documentation Formats (NDA-Safe)",
+      art_sub: "Daily working templates sanitized of all internal URLs, real ticket IDs, account credentials, and confidential client records.",
       tab_jira: "Jira Ticket Template",
-      tab_bug: "Bug Report Sample",
+      tab_bug: "Defect Log / Bug Sample",
       tab_weekly: "Weekly Report Format",
-      art_jira_html: "<div class='jira-ba'><div class='jira-card'><div class='jira-head'><span class='jira-key'>SAMPLE · BEFORE</span><span class='pill'>Unstructured</span></div><div style='font-weight:600; margin-bottom:6px;'>Update report filter page</div><p style='font-size:12.8px; color:var(--muted);'>Brief Developer note only. No Definition of Done, PIC/SP allocation, or QA test steps.</p></div><div class='jira-card after'><div class='jira-head'><span class='jira-key'>PRJ-104 · Subtask · 2 SP</span><span class='pill'>New Format (357/434)</span></div><div style='font-weight:700; margin-bottom:6px;'>Validate filter &amp; report export (Redacted)</div><div class='jira-sec'><div class='jira-sec-title'>Action Items &amp; Target File</div><p style='font-size:12.8px; color:var(--muted);'>Align date/status filters and export columns with official client specification.</p></div><div class='jira-sec'><div class='jira-sec-title'>Definition of Done (DoD)</div><ul class='jira-todo'><li>Filters run without HTTP 500 on staging.</li><li>Exported columns match approved spec.</li></ul></div><div class='jira-sec'><div class='jira-sec-title'>QA Testing Guide</div><p style='font-size:12.8px; color:var(--muted);'>Test valid &amp; empty filters → <strong>Pass</strong> if accurate and file opens cleanly; <strong>Revise</strong> if missing columns or error.</p></div></div></div>",
-      art_bug_html: "<div class='table-wrap'><table class='data-table'><thead><tr><th>Type</th><th>Scenario (Redacted)</th><th>Expected Result</th><th>Status</th></tr></thead><tbody><tr><td><strong>RBAC · High</strong></td><td>Click add-data action using an unauthorized role.</td><td>Button is hidden or blocked per role permissions.</td><td style='color:var(--text); font-weight:700;'>Fixed</td></tr><tr><td><strong>Sync · High</strong></td><td>Update status in mobile app, then check web view.</td><td>Mobile and web timelines display the same status.</td><td style='color:var(--text); font-weight:700;'>Fixed</td></tr></tbody></table></div>",
-      art_weekly_html: "<div class='table-wrap'><table class='data-table'><thead><tr><th>Report Section (Friday)</th><th>Core Content</th><th>Sample Format</th></tr></thead><tbody><tr><td><strong>1. Sprint Status</strong></td><td>Macro overview of the active sprint.</td><td>On Progress / Done</td></tr><tr><td><strong>2. Task Status Matrix</strong></td><td>Item breakdown from To Do through Rekon.</td><td>To Do · In Progress · Revise · Rekon</td></tr><tr><td><strong>3. Blockers &amp; Solutions</strong></td><td>Added only when real blockers exist.</td><td>Blocker A → Action B (or &quot;-&quot;)</td></tr><tr><td><strong>4. Rekon SP Recap</strong></td><td>Per Developer output vs SPK quota.</td><td>Dev A / Dev B · Total Rekon SP</td></tr></tbody></table></div>",
+      art_jira_html: "<div class='jira-ba'><div class='jira-card'><div class='jira-head'><span class='jira-key'>INITIAL FORMAT · AD-HOC</span><span class='pill'>No DoD or QA Guide</span></div><div style='font-weight:600; margin-bottom:6px;'>Update report filter page</div><p style='font-size:12.8px; color:var(--muted);'>Contained only a short Developer note. Lacked Definition of Done, SP/PIC allocation, and QA Pass/Revision criteria.</p></div><div class='jira-card after'><div class='jira-head'><span class='jira-key'>STANDARDIZED · PRJ-104 (2 SP)</span><span class='pill pill-signal'>Standardized (357/434 · 277+ QA)</span></div><div style='font-weight:700; margin-bottom:6px;'>Validate filter &amp; report export (Sanitized)</div><div class='jira-sec'><div class='jira-sec-title'>Action Items &amp; PRD Reference</div><p style='font-size:12.8px; color:var(--muted);'>Align date/status filter parameters and export columns with approved client specification.</p></div><div class='jira-sec'><div class='jira-sec-title'>Definition of Done (DoD)</div><ul class='jira-todo'><li>Filters execute with zero HTTP 500 errors on staging.</li><li>Exported columns match the approved specification.</li></ul></div><div class='jira-sec'><div class='jira-sec-title'>QA Testing Guide &amp; Comment Proof</div><p style='font-size:12.8px; color:var(--muted);'>Test valid &amp; empty filters → <strong>Pass</strong> if output is accurate and file opens cleanly; <strong>Revise</strong> if columns are missing or error occurs, logging structured proof in Jira comments.</p></div></div></div><div class='nda-note' style='margin-top:12px;'><strong>Quick Glossary:</strong> <em>Rekon</em> = formal client reconciliation &amp; sign-off milestone. <em>SPK</em> = monthly contract Story Point delivery target.</div>",
+      art_bug_html: "<div class='table-wrap'><table class='data-table'><thead><tr><th>Category &amp; Severity</th><th>Test Scenario (Sanitized)</th><th>Expected Result</th><th>Business Risk Mitigated</th><th>Status</th></tr></thead><tbody><tr><td><strong>RBAC · High</strong></td><td>Trigger data validation action using an unauthorized role.</td><td>Action button is hidden or blocked per role permission matrix.</td><td>Prevents unauthorized budget or operational approvals.</td><td class='status-fixed'>Fixed</td></tr><tr><td><strong>Signed BACT · High</strong></td><td>Upload &amp; download legal billing Signed BACT PDF during reconciliation.</td><td>PDF uploads cleanly and downloads intact without corruption.</td><td>Prevents invoicing bottlenecks and billing administration delays.</td><td class='status-fixed'>Fixed</td></tr><tr><td><strong>Sync · High</strong></td><td>Update job progress in mobile app, then verify web dashboard.</td><td>Mobile and web timelines reflect identical real-time status.</td><td>Protects operational SLA monitoring and field reporting accuracy.</td><td class='status-fixed'>Fixed</td></tr></tbody></table></div>",
+      art_weekly_html: "<div class='table-wrap'><table class='data-table'><thead><tr><th>Weekly Report Section (Friday · PDF)</th><th>Governance Purpose</th><th>Concise Format</th></tr></thead><tbody><tr><td><strong>1. Active Sprint Status</strong></td><td>Macro sprint snapshot so client stakeholders grasp health within seconds.</td><td>On Progress / Done</td></tr><tr><td><strong>2. Task Status Matrix</strong></td><td>Full item-level visibility from backlog through client reconciliation.</td><td>To Do · In Progress · Testing · Revise · Rekon</td></tr><tr><td><strong>3. Blockers &amp; Mitigation</strong></td><td>Documents real blockers paired with action plans; left blank (-) when clear.</td><td>Blocker A → Action Plan B (or &quot;-&quot;)</td></tr><tr><td><strong>4. Rekon Story Point Recap</strong></td><td>Tracks verified per-Developer output (Excel &amp; Sheets) against monthly SPK target.</td><td>Dev A / Dev B · Total Rekon SP</td></tr></tbody></table></div>",
 
-      bts_eyebrow: "Working Standards",
-      bts_title: "Core Execution Focus",
-      bts_sub: "Three habits kept consistent across every sprint.",
-      bts1_tag: "Spec Audit",
-      bts1_t: "Verify Against Client Specs",
-      bts1_d: "Keep every Jira ticket aligned with approved client docs before coding and testing begin.",
-      bts2_tag: "Delivery Flow",
-      bts2_t: "Prevent Bottlenecks Early",
-      bts2_d: "Prepare upcoming tasks and QA guides ahead of time so the team avoids waiting idle.",
-      bts3_tag: "Quality Mindset",
-      bts3_t: "Test Highest Risks First",
-      bts3_d: "Prioritize permissions, data validation, billing files, and core rules ahead of every release.",
+      bts_eyebrow: "Enterprise Working Standards",
+      bts_title: "Execution Principles Every Sprint",
+      bts_sub: "Three repeatable operational habits designed to reduce rework and protect release quality.",
+      bts1_tag: "Spec Alignment",
+      bts1_t: "Verify Against Approved PRDs",
+      bts1_d: "Ensure every Jira ticket carries clear scope and Definition of Done aligned with client documents before coding or testing begins.",
+      bts2_tag: "Flow Control",
+      bts2_t: "Guard Capacity & Prevent Bottlenecks",
+      bts2_d: "Enforce 40–45 SP/week capacity guardrails, prep QA guides early, and apply sampling-based verification with the Tech Lead to avoid QA queues.",
+      bts3_tag: "Risk-Based QA",
+      bts3_t: "Prioritize High-Impact Business Risks",
+      bts3_d: "Validate RBAC permissions, legal billing files, mobile–web synchronization, and core transaction rules first prior to every client release.",
 
       // CONTACT PAGE
       ct_eyebrow: "Contact",
       ct_title: "Let's Connect",
-      ct_lead: "Open to roles and project discussions in IT Project Management, Software QA, and Project Operations.",
+      ct_lead: "Open to full-time roles and project conversations across IT Project Management, Software QA, and Project Operations.",
       ct_email_lbl: "Email",
       ct_email_btn: "Send Email ↗",
       ct_wa_lbl: "WhatsApp",
@@ -319,173 +441,363 @@ window.SITE_DATA = {
       ct_li_lbl: "LinkedIn",
       ct_li_btn: "Open LinkedIn ↗",
       ct_loc_title: "Location & Work Preference",
-      ct_loc_val: "Binjai / Medan, North Sumatra · Flexible for onsite, hybrid, or remote."
+      ct_loc_val: "Binjai / Medan, North Sumatra · Flexible for onsite, hybrid, or remote arrangements.",
+      ct_cv_title: "CV & Reference Requests",
+      ct_cv_val: "Role-tailored ATS-ready CVs for IT Project Manager and Software QA (ID & EN) are available upon request via Email or LinkedIn."
     }
   },
 
   modals: {
     id: {
       pm: {
-        eyebrow: "PROYEK 01 · IT PM",
-        title: "DiGASSS: Standardisasi Jira & Kontrol Sprint",
-        meta: "IT Project Manager Intern · PT Qansa Solusi Indonesia (TIF Regional I) · Agu 2026 – Sekarang",
+        eyebrow: "STUDI KASUS 01 · IT PROJECT MANAGEMENT (STAR)",
+        title: "DiGASSS: Standardisasi Workflow Jira & Kontrol Kapasitas Sprint",
+        meta: "IT Project Manager Intern · PT Qansa Solusi Indonesia (Klien: PT Telkom Infrastruktur Indonesia / TIF Regional I) · Agustus 2026 – Desember 2026",
         html: `
+          <div class="modal-kpis cols-4">
+            <div class="kpi-card"><div class="kpi-val">765 SP</div><div class="kpi-lbl">40 Rekon · 4 Live · 10 Modul</div></div>
+            <div class="kpi-card sig"><div class="kpi-val">71 → 19</div><div class="kpi-lbl">Penurunan Tiket Revisi (Sep–Nov)</div></div>
+            <div class="kpi-card sig"><div class="kpi-val">171 / 160 SP</div><div class="kpi-lbl">Target Kontrak SPK Okt 2026</div></div>
+            <div class="kpi-card"><div class="kpi-val">357 / 434</div><div class="kpi-lbl">Tiket Terstandar · 277+ Bukti QA</div></div>
+          </div>
+
           <div class="modal-box">
-            <div class="modal-box-title">Kompetensi &amp; Tools di Proyek Ini</div>
-            <div class="chip-wrap">
-              <span class="skill-chip">Jira</span><span class="skill-chip">PRD Breakdown</span><span class="skill-chip">Agile / Scrum Sprint</span><span class="skill-chip">Capacity Planning</span><span class="skill-chip">Risk &amp; Blocker Tracking</span><span class="skill-chip">Scope Alignment</span><span class="skill-chip">SPK Target Tracking</span><span class="skill-chip">Client Reporting</span><span class="skill-chip">Story Point Recap</span><span class="skill-chip">Monthly Evaluation</span>
+            <div class="modal-box-title">Bedah Studi Kasus — Kerangka STAR</div>
+            <div class="star-grid">
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">S</span><span class="star-title">Situation (Konteks &amp; Masalah)</span></div>
+                Proyek enterprise <strong>DiGASSS</strong> melayani operasional lapangan TIF Regional I dengan target kontrak bulanan <strong>160 SP</strong>. Pada kondisi awal, banyak tiket Jira hanya berisi catatan teknis singkat tanpa Definition of Done maupun panduan uji QA, laporan bug rawan tidak valid akibat beda ruang lingkup, dan sprint awal Oktober sempat mengalami overload hingga <strong>101 SP</strong> tanpa satu pun Story lolos Rekon.
+              </div>
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">T</span><span class="star-title">Task (Mandat &amp; Ruang Lingkup)</span></div>
+                Mengawal delivery <strong>10 modul bisnis</strong> (<em>Recovery, QE Capex/Opex, Rekon LOP/GOP, Monitoring Teknisi &amp; Live Tracking, Tiket Gamas, Helpdesk, dan DAMAN</em>) lintas <strong>2 Developer &amp; 2 QA</strong> bersama Tech Lead: menerjemahkan PRD ke backlog Jira, mengontrol kapasitas sprint, menertibkan jejak uji QA, serta menjaga pelaporan klien &amp; release readiness.
+              </div>
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">A</span><span class="star-title">Action (Eksekusi &amp; Tata Kelola)</span></div>
+                Menstandardisasi <strong>357 dari 434 tiket Jira</strong> (DoD, alokasi SP/PIC, panduan uji QA); menerapkan batas aman <strong>40–45 SP/minggu</strong>; menyelaraskan <strong>277+ bukti uji QA terstruktur pada komentar Jira</strong> beserta triage awal ruang lingkup &amp; dependensi fitur; menerapkan sampling QA; serta mengirim laporan harian internal (Telegram), <strong>7+ weekly report klien (PDF)</strong> tiap Jumat, dan rekap SP Rekon di Microsoft Excel &amp; Google Sheets.
+              </div>
+              <div class="star-card result">
+                <div class="star-head"><span class="star-badge">R</span><span class="star-title">Result &amp; Business Impact</span></div>
+                Mengawal <strong>40 Story lulus validasi klien (Rekon)</strong> dan <strong>4 Story ke Live Production (765 SP)</strong>; mencegah laporan bug tidak valid &amp; mempercepat persetujuan Rekon; menurunkan tiket Revisi dari <strong>71 (Sep) → 19 (Nov)</strong>; mencapai target kontrak Oktober <strong>171 dari 160 SP</strong>; dan menjaga akurasi <strong>payroll 2 Developer</strong>.
+              </div>
             </div>
           </div>
+
           <div class="modal-box">
-            <div class="modal-box-title">Alur Delivery (5 Langkah)</div>
+            <div class="modal-box-title">Mekanisme Eksekusi Lapangan (Detail Cara Kerja PM)</div>
+            <div class="exec-grid">
+              <div class="exec-item">
+                <div class="exec-title">01 · Breakdown PRD &amp; Ketajaman Tiket</div>
+                Menguraikan PRD disetujui klien menjadi struktur <em>Epic → Story → Subtask</em> dengan AC bernomor &amp; DoD ringkas (belajar dari kurva revisi deskripsi <strong>4,26× → 1,66×</strong>), serta mengonfirmasi ruang lingkup ambigu ke Tech Lead/klien sebelum coding.
+              </div>
+              <div class="exec-item">
+                <div class="exec-title">02 · Kontrol Kapasitas &amp; Cut-Off SPK Tgl 25</div>
+                Pasca overload awal Oktober (<strong>101 SP</strong>), mengawal batas aman <strong>40–45 SP/minggu</strong> untuk 2 Developer dan menyelaraskan urutan prioritas sprint agar target tutup buku kontrak (<strong>171/160 SP</strong>) tercapai tanpa bottleneck.
+              </div>
+              <div class="exec-item">
+                <div class="exec-title">03 · Triage Awal &amp; 277+ Bukti Uji di Jira</div>
+                Memverifikasi halaman, URL uji, dan dependensi backend sebelum laporan masuk status Revisi Dev, sambil menyatukan <strong>277+ catatan uji QA</strong> berformat <code>Comment by / Replied by</code> di kolom komentar Jira.
+              </div>
+              <div class="exec-item">
+                <div class="exec-title">04 · Pelaporan Multi-Kanal &amp; Audit Payroll</div>
+                Menjaga transparansi lewat daily update internal (Telegram), <strong>7+ weekly report klien (PDF)</strong> setiap Jumat, serta rekonsiliasi SP Rekon per Developer di Microsoft Excel &amp; Google Sheets sebagai dasar payroll akurat.
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box-title">Dampak Standardisasi Proses (Sep – Nov 2026)</div>
+            <div class="imp-grid" style="margin-bottom:12px;">
+              <div class="imp-card">
+                <div class="imp-lbl">Kelengkapan Deskripsi Tiket</div>
+                <div class="imp-val">75,1% → 96,9%</div>
+                <div class="imp-sub">Dilengkapi Acceptance Criteria, DoD &amp; panduan uji QA terstruktur.</div>
+              </div>
+              <div class="imp-card">
+                <div class="imp-lbl">Rata-rata Revisi Deskripsi</div>
+                <div class="imp-val">4,26× → 1,66×</div>
+                <div class="imp-sub">Penurunan edit berulang per tiket (Sep → Nov) berkat format ringkas berbasis AC.</div>
+              </div>
+              <div class="imp-card">
+                <div class="imp-lbl">Tiket Mental ke Status Revisi</div>
+                <div class="imp-val">71 → 34 → 19</div>
+                <div class="imp-sub">Penurunan rework konsisten seiring 277+ bukti uji &amp; triage awal di Jira.</div>
+              </div>
+            </div>
             <div class="flow-grid">
-              <div class="flow-step"><div class="step-num">01 · PRD</div>Acuan kebutuhan resmi klien TIF</div>
-              <div class="flow-step"><div class="step-num">02 · Jira</div>DoD, SP, PIC &amp; QA guide (357/434)</div>
-              <div class="flow-step"><div class="step-num">03 · Sprint</div>Batas 40–45 SP/minggu</div>
-              <div class="flow-step"><div class="step-num">04 · QA</div>Hasil uji &amp; bug di komentar Jira</div>
-              <div class="flow-step final"><div class="step-num">05 · Hasil</div>40 Rekon · 4 Live · 171/160 SP</div>
+              <div class="flow-step"><div class="step-num">01 · PRD</div>Bedah spesifikasi resmi klien TIF</div>
+              <div class="flow-step"><div class="step-num">02 · Jira</div>DoD, SP, PIC &amp; panduan uji (357/434)</div>
+              <div class="flow-step"><div class="step-num">03 · Sprint</div>Kontrol beban 40–45 SP/minggu</div>
+              <div class="flow-step"><div class="step-num">04 · QA</div>277+ bukti uji &amp; triage awal di Jira</div>
+              <div class="flow-step final"><div class="step-num">05 · Rekon</div>40 Rekon · 4 Live · 171/160 SP</div>
             </div>
           </div>
+
           <div class="modal-box">
-            <div class="modal-box-title">Before vs After</div>
-            <div class="ba-grid">
-              <div class="ba-card"><div style="font-weight:700; margin-bottom:6px;">Sebelum</div>Tiket hanya memuat catatan teknis Developer tanpa panduan uji QA. Sprint awal Oktober sempat overload (101 SP, 0 SP Rekon).</div>
-              <div class="ba-card after"><div style="font-weight:700; color:var(--text); margin-bottom:6px;">Sesudah</div>357/434 tiket terstandar, beban terjaga di 40–45 SP/minggu, dan target Oktober tercapai 171/160 SP.</div>
+            <div class="modal-box-title">Ilustrasi Alur Komentar Bukti Uji &amp; Triage Jira (Aman NDA)</div>
+            <div class="jira-thread">
+              <div class="jira-msg">
+                <div class="jira-msg-head"><span>Comment by QA · Verifikasi Staging (PRJ-104)</span><span class="jira-msg-badge">Scope &amp; Evidence Check</span></div>
+                Uji filter tanggal &amp; export Excel pada modul sampel. Menemukan 1 kolom kosong saat filter tanggal tidak diisi; bukti langkah uji &amp; tangkapan layar dilampirkan di thread tiket.
+              </div>
+              <div class="jira-msg">
+                <div class="jira-msg-head"><span>Replied by PM · Triage Ruang Lingkup &amp; Dependensi</span><span class="jira-msg-badge">Prevent Invalid Bug</span></div>
+                Terverifikasi masuk ruang lingkup PRD halaman ini (bukan dependensi modul lain). Tiket dipindah ke <strong>Revisi</strong> dengan target deploy staging sore ini agar antrean QA tetap lancar.
+              </div>
+              <div class="jira-msg sig">
+                <div class="jira-msg-head"><span>Replied by QA · Retest Lulus → Siap Rekon Klien</span><span class="jira-msg-badge">PASS · REKON READY</span></div>
+                Retest selesai: data filter akurat, file export terbuka utuh tanpa error HTTP 500. Seluruh DoD terpenuhi dan dicatat pada rekap Story Point Rekon mingguan.
+              </div>
             </div>
           </div>
-          <div class="modal-box">
-            <div class="modal-box-title">Perbaikan Alur Kerja &amp; Ruang Lingkup</div>
-            <ul class="clean-list">
-              <li><strong>Percepatan Pengujian QA:</strong> Menerapkan metode sampling uji bersama Lead agar QA cukup menguji 1–2 fitur perwakilan, bukan semua halaman satu per satu.</li>
-              <li><strong>Pemisahan Laporan:</strong> Membedakan daily update teknis tim dari weekly report klien (PDF setiap Jumat) serta rekap Story Point payroll 2 Developer.</li>
-              <li><strong>Cakupan Pekerjaan:</strong> Mengawal <strong>10 modul bisnis + 1 area fondasi</strong> (Auth, RBAC &amp; sistem inti) dengan total <strong>44 Story (765 Story Point)</strong> — nama modul internal disamarkan demi menjaga kerahasiaan klien.</li>
-            </ul>
-          </div>`
-      },
-      qa: {
-        eyebrow: "PROYEK 02 · MANUAL QA",
-        title: "DiGASSS: Validasi Web & Mobile (Recovery, QE & Rekon)",
-        meta: "Software QA Intern · PT Qansa Solusi Indonesia · Apr – Jun 2026",
-        html: `
+
           <div class="modal-box">
             <div class="modal-box-title">Kompetensi &amp; Tools di Proyek Ini</div>
             <div class="chip-wrap">
-              <span class="skill-chip">Functional Testing</span><span class="skill-chip">Regression Testing</span><span class="skill-chip">UAT Preparation</span><span class="skill-chip">Test Case Design</span><span class="skill-chip">Positive &amp; Negative</span><span class="skill-chip">Web &amp; Mobile</span><span class="skill-chip">RBAC Testing</span><span class="skill-chip">Figma</span><span class="skill-chip">Google Sheets</span><span class="skill-chip">Bug Reporting</span><span class="skill-chip">Retesting</span>
+              <span class="skill-chip">Jira</span><span class="skill-chip">SDLC</span><span class="skill-chip">PRD Breakdown</span><span class="skill-chip">Agile Sprint Monitoring</span><span class="skill-chip">Capacity Planning</span><span class="skill-chip">Definition of Done (DoD)</span><span class="skill-chip">QA Workflow Alignment</span><span class="skill-chip">Release Readiness</span><span class="skill-chip">Contract Target (SPK)</span><span class="skill-chip">Telegram &amp; PDF Weekly Reporting</span><span class="skill-chip">Microsoft Excel &amp; Google Sheets</span><span class="skill-chip">Playwright (E2E Automation)</span>
             </div>
           </div>
+          <div class="nda-note"><strong>Catatan NDA:</strong> Alih-alih menampilkan tangkapan layar Jira internal atau halaman staging klien, bukti kerja disajikan lewat ilustrasi struktur asli yang telah disamarkan dari URL internal, kode tiket nyata, identitas personel, dan dokumen kontrak demi kepatuhan NDA.</div>`
+      },
+
+      qa: {
+        eyebrow: "STUDI KASUS 02 · MANUAL SOFTWARE QA & UAT (STAR)",
+        title: "DiGASSS: Validasi Web & Mobile Lintas 6 Modul & 24 Peran RBAC",
+        meta: "Software QA Intern · PT Qansa Solusi Indonesia · April 2026 – Juli 2026",
+        html: `
+          <div class="modal-kpis cols-4">
+            <div class="kpi-card"><div class="kpi-val">669 / 1.480</div><div class="kpi-lbl">Test Case Tim (616 Pass · 6 Modul)</div></div>
+            <div class="kpi-card sig"><div class="kpi-val">23 / 37</div><div class="kpi-lbl">Bug Formal Tim (20 Severity High)</div></div>
+            <div class="kpi-card sig"><div class="kpi-val">~30% → ~10%</div><div class="kpi-lbl">Defect Leakage (Bug Pasca-Rilis)</div></div>
+            <div class="kpi-card"><div class="kpi-val">24 Peran</div><div class="kpi-lbl">RBAC &amp; Validasi Integritas Data</div></div>
+          </div>
+
           <div class="modal-box">
-            <div class="modal-box-title">Masalah → Aksi → Hasil</div>
-            <div class="case-grid">
-              <div class="case-item"><strong class="case-lbl">Masalah</strong>Risiko bug hak akses, file teknis, sinkronisasi mobile–web, dan UI terpotong lolos ke rilis klien.</div>
-              <div class="case-item"><strong class="case-lbl">Aksi</strong>Menjalankan 669 test case (599 positif, 66 negatif), cek UI Figma, regression testing, dan persiapan UAT pada Recovery, QE (Opex), dan Rekon.</div>
-              <div class="case-item result"><strong class="case-lbl">Hasil</strong>23 Fail Report tercatat (<strong>20 Severity High</strong>, 3 Low) dan <strong>14 temuan fixed</strong> terverifikasi sebelum rilis.</div>
+            <div class="modal-box-title">Bedah Studi Kasus — Kerangka STAR</div>
+            <div class="star-grid">
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">S</span><span class="star-title">Situation (Konteks &amp; Masalah)</span></div>
+                Sebelumnya proyek belum memiliki tim QA formal sehingga pengujian bergantung pada self-testing Developer. Alur multi-peran lintas <strong>6 modul operasional</strong> web &amp; mobile (<em>QE Capex/Opex, Recovery, Rekon Comtest/GOP/BACT, Helpdesk, Tiket Gamas, dan DAMAN</em>) berisiko meloloskan celah hak akses RBAC, duplikasi BOQ, dokumen penagihan, dan bug UI mobile ke klien.
+              </div>
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">T</span><span class="star-title">Task (Mandat &amp; Ruang Lingkup)</span></div>
+                Membangun quality gate pra-rilis dengan merancang test case positif, negatif, &amp; regression di Microsoft Excel &amp; Google Sheets, memvalidasi <strong>24 peran RBAC</strong> beserta data lapangan, mengaudit UI aplikasi mobile terhadap Figma di 3 modul utama, serta mendukung UAT &amp; weekly QA report bersama 2 Developer dan tim QA.
+              </div>
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">A</span><span class="star-title">Action (Eksekusi Pengujian)</span></div>
+                Mengeksekusi <strong>669 dari 1.480 test case tim QA</strong> (<strong>616 Pass</strong>); memvalidasi <strong>24 peran RBAC</strong>, anti-duplikasi BOQ, sinkronisasi dashboard, Kamera/GPS, &amp; file teknis <code>SOR/OTDR</code>; mengaudit UI mobile vs Figma (Recovery, QE, Rekon); melacak <strong>23 dari 37 bug formal tim</strong> lengkap steps to reproduce &amp; bukti visual; mengawal retesting; serta mengirim weekly QA progress report tiap Jumat.
+              </div>
+              <div class="star-card result">
+                <div class="star-head"><span class="star-badge">R</span><span class="star-title">Result &amp; Business Impact</span></div>
+                Menangkap <strong>20 bug Severity High</strong> (celah RBAC validasi BOQ, gagal upload/unduh Signed BACT PDF, desinkronisasi timeline mobile–web, tombol terpotong &amp; double-submit) hingga <strong>14 temuan Fixed</strong> sebelum rilis, membantu menekan <strong>defect leakage (bug pasca-rilis) dari ~30% menjadi ~10%</strong>.
+              </div>
             </div>
           </div>
+
           <div class="modal-box">
-            <div class="modal-box-title">Contoh Skenario Uji (Disamarkan)</div>
+            <div class="modal-box-title">Cakupan Pengujian &amp; Validasi Inti</div>
+            <div class="exec-grid">
+              <div class="exec-item">
+                <div class="exec-title">01 · Functional &amp; Regression (6 Modul)</div>
+                <strong>669 dari 1.480 test case tim (616 Pass)</strong> lintas <em>QE Capex/Opex, Recovery, Rekon Comtest/GOP/BACT, Helpdesk, Tiket Gamas, &amp; DAMAN</em> menggunakan Microsoft Excel &amp; Google Sheets.
+              </div>
+              <div class="exec-item">
+                <div class="exec-title">02 · 24 Peran RBAC &amp; Data Integrity</div>
+                Verifikasi otorisasi lintas <strong>24 peran pengguna</strong>, logika form, <strong>anti-duplikasi BOQ</strong>, sinkronisasi dashboard mobile–web, validasi Kamera/GPS, serta file teknis <code>SOR/OTDR</code>.
+              </div>
+              <div class="exec-item">
+                <div class="exec-title">03 · UI/UX Audit (Figma · 3 Modul)</div>
+                Membandingkan layar mobile langsung terhadap desain Figma di modul <em>Recovery, QE, dan Rekon</em> guna mencegah tombol terpotong, inkonsistensi teks, &amp; risiko double-submit.
+              </div>
+              <div class="exec-item">
+                <div class="exec-title">04 · Defect Lifecycle, UAT &amp; Reporting</div>
+                Dokumentasi <strong>23 dari 37 bug formal tim</strong> dengan bukti visual &amp; retesting (<strong>14 Fixed</strong> pre-release), skenario UAT bersama 2 Dev &amp; tim QA, plus weekly QA progress report tiap Jumat.
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box-title">Contoh Skenario Uji Berisiko Tinggi (Disamarkan)</div>
             <div class="table-wrap"><table class="data-table">
-              <thead><tr><th>Tipe</th><th>Modul</th><th>Skenario</th><th>Hasil</th></tr></thead>
+              <thead><tr><th>Tipe Uji</th><th>Modul</th><th>Skenario</th><th>Risiko Bisnis Dicegah</th><th>Hasil</th></tr></thead>
               <tbody>
-                <tr><td><strong>Positif</strong></td><td>QE (Opex)</td><td>Tambah multi item BOQ lalu ubah kuantitas.</td><td>Pass</td></tr>
-                <tr><td><strong>Negatif / RBAC</strong></td><td>Rekon</td><td>Akses tombol Validasi BOQ memakai role tanpa izin.</td><td>Bug · High</td></tr>
-                <tr><td><strong>UI Mobile</strong></td><td>Ubah Kata Sandi</td><td>Cek tombol Simpan pada layar mobile standar.</td><td>Bug · High</td></tr>
+                <tr><td><strong>Data Integrity</strong></td><td>QE (Opex)</td><td>Tambah multi-item BOQ &amp; cek validasi anti-duplikasi kuantitas.</td><td>Memastikan kalkulasi anggaran operasional akurat.</td><td class="status-fixed">Pass</td></tr>
+                <tr><td><strong>Negatif / RBAC</strong></td><td>Rekon</td><td>Akses tombol Validasi BOQ memakai peran tanpa otorisasi (matriks 24 peran).</td><td>Mencegah persetujuan anggaran tak sah.</td><td><strong>Bug · High</strong></td></tr>
+                <tr><td><strong>Dokumen Legal</strong></td><td>Rekon QE</td><td>Upload &amp; unduh Signed BACT PDF tahap akhir.</td><td>Menghindari hambatan pencairan penagihan.</td><td><strong>Bug · High</strong></td></tr>
+                <tr><td><strong>UI Mobile (Figma)</strong></td><td>Recovery / QE</td><td>Cek tombol Simpan &amp; aksi lapangan pada resolusi mobile standar.</td><td>Mencegah tombol terpotong &amp; double-submit di lapangan.</td><td><strong>Bug · High</strong></td></tr>
               </tbody>
             </table></div>
           </div>
+
           <div class="modal-box">
-            <div class="modal-box-title">Antarmuka Publik (Disamarkan)</div>
+            <div class="modal-box-title">Antarmuka Publik (Disamarkan — Klik untuk Memperbesar)</div>
             <div class="gallery-item" style="max-width:560px;">
-              <img src="assets/digasss_login.png" alt="Halaman Login DiGASSS" onclick="zoomImg(this.src)" />
-              <div class="gallery-cap">Halaman login publik dengan placeholder email sudah diblur (klik untuk memperbesar).</div>
+              <img src="assets/digasss_login.png" alt="Halaman Login Publik DiGASSS" onclick="zoomImg(this.src)" />
+              <div class="gallery-cap">Halaman login publik dengan placeholder akun sudah diblur (tanpa data internal staging).</div>
             </div>
-          </div>`
-      },
-      auto: {
-        eyebrow: "PROYEK 03 · AUTOMATION",
-        title: "DiGASSS: Playwright E2E & Optimasi Login OTP",
-        meta: "Software QA Intern · PT Qansa Solusi Indonesia · Jul 2026 (1 Bulan)",
-        html: `
+          </div>
+
           <div class="modal-box">
             <div class="modal-box-title">Kompetensi &amp; Tools di Proyek Ini</div>
             <div class="chip-wrap">
-              <span class="skill-chip">Playwright</span><span class="skill-chip">JavaScript</span><span class="skill-chip">Node.js</span><span class="skill-chip">E2E Testing</span><span class="skill-chip">auth.setup.js</span><span class="skill-chip">storageState</span>
+              <span class="skill-chip">Manual Testing</span><span class="skill-chip">SDLC / STLC</span><span class="skill-chip">Functional &amp; Regression Testing</span><span class="skill-chip">Data Integrity Validation</span><span class="skill-chip">24-Role RBAC</span><span class="skill-chip">UI/UX Audit (Figma)</span><span class="skill-chip">User Acceptance Testing (UAT)</span><span class="skill-chip">Defect Tracking &amp; Retesting</span><span class="skill-chip">Release Readiness</span><span class="skill-chip">Microsoft Excel &amp; Google Sheets</span>
             </div>
-          </div>
-          <div class="modal-box">
-            <div class="modal-box-title">Cakupan Automation</div>
-            <ul class="clean-list">
-              <li>Membangun <strong>3 script happy path E2E</strong> (<strong>76 assertion</strong>) dari pembuatan Request Tiket hingga Analisa Tiket Gamas.</li>
-              <li>Memisahkan login ke auth.setup.js (storageState) agar CAPTCHA dan OTP cukup diinput <strong>satu kali per sesi testing</strong>.</li>
-            </ul>
-          </div>
-          <div class="modal-box">
-            <div class="modal-box-title">Before vs After &amp; Cuplikan Konsep</div>
-            <div class="ba-grid" style="margin-bottom:12px;">
-              <div class="ba-card"><div style="font-weight:700; margin-bottom:4px;">Sebelum</div>Login, CAPTCHA, dan OTP diulang manual setiap kali test dijalankan.</div>
-              <div class="ba-card after"><div style="font-weight:700; color:var(--text); margin-bottom:4px;">Sesudah</div>Sekali login &amp; OTP, simpan sesi ke storageState, lalu jalankan test berikutnya.</div>
-            </div>
-            <pre class="code-block">// Ilustrasi konsep (tanpa URL, kredensial, maupun OTP)
-await page.context().storageState({ path: 'session.json' });
-use: { storageState: 'session.json' };</pre>
           </div>`
       },
-      lkpbest: {
-        eyebrow: "PROYEK 04 · TUGAS AKHIR",
-        title: "Sistem Informasi Kursus — LKP BEST Binjai",
-        meta: "D3 Teknik Informatika USU · Pengembang & Manual Tester · 2022 – 2023",
+
+      auto: {
+        eyebrow: "STUDI KASUS 03 · PLAYWRIGHT E2E AUTOMATION (STAR)",
+        title: "DiGASSS: Optimasi Autentikasi OTP & Skrip E2E Playwright",
+        meta: "Software QA Intern · PT Qansa Solusi Indonesia · Juli 2026 (Inisiatif 1 Bulan)",
         html: `
+          <div class="modal-kpis">
+            <div class="kpi-card"><div class="kpi-val">3 Skrip E2E</div><div class="kpi-lbl">Alur Happy-Path Operasional</div></div>
+            <div class="kpi-card"><div class="kpi-val">76 Assertion</div><div class="kpi-lbl">Verifikasi Otomatis Berantai</div></div>
+            <div class="kpi-card sig"><div class="kpi-val">1× OTP / Sesi</div><div class="kpi-lbl">Reusable Session (storageState)</div></div>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box-title">Bedah Studi Kasus — Kerangka STAR</div>
+            <div class="star-grid">
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">S</span><span class="star-title">Situation (Konteks &amp; Hambatan)</span></div>
+                Setiap kali menguji alur web end-to-end pada sistem DiGASSS yang diproteksi <strong>CAPTCHA dan autentikasi OTP</strong>, proses login harus diulang manual di tiap eksekusi skrip — memperlambat pengujian berulang untuk alur utama.
+              </div>
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">T</span><span class="star-title">Task (Mandat 1 Bulan)</span></div>
+                Membangun fondasi otomasi pengujian web menggunakan <strong>Playwright (JavaScript &amp; Node.js)</strong> untuk alur happy-path prioritas serta mencari pola autentikasi yang aman tanpa mengorbankan mekanisme OTP.
+              </div>
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">A</span><span class="star-title">Action (Eksekusi Teknis)</span></div>
+                Memisahkan langkah login ke dalam <code>auth.setup.js</code> dengan memanfaatkan <code>context.storageState()</code> untuk menyimpan sesi aktif ke berkas sesi lokal; menulis <strong>3 skrip happy-path E2E</strong> (<strong>76 assertion</strong>) dari pembuatan Request Tiket hingga Analisa Tiket Gamas; serta memilah alur yang layak diotomasi vs tetap diuji manual (<em>automation feasibility</em>).
+              </div>
+              <div class="star-card result">
+                <div class="star-head"><span class="star-badge">R</span><span class="star-title">Result &amp; Impact</span></div>
+                Verifikasi manual CAPTCHA dan OTP cukup dilakukan <strong>satu kali per sesi pengujian</strong> sehingga skrip E2E dapat langsung berjalan berantai pada 76 titik validasi — sekaligus menghasilkan dokumentasi pola dasar Playwright internal (<code>Locator → Action → Assertion</code> &amp; <code>storageState</code>).
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box-title">Optimasi Alur Eksekusi Pengujian &amp; Cuplikan Pola Aman</div>
+            <div class="ba-grid" style="margin-bottom:12px;">
+              <div class="ba-card"><div style="font-weight:700; color:var(--text); margin-bottom:4px;">Alur Awal (Manual Berulang)</div>Login, CAPTCHA, dan OTP diinput ulang manual setiap kali test dijalankan.</div>
+              <div class="ba-card after"><div style="font-weight:700; margin-bottom:4px;">Solusi Otomasi (Reusable storageState)</div>Sekali login &amp; OTP, simpan sesi ke <code>storageState</code>, lalu jalankan 3 skrip E2E berantai sebelum rilis.</div>
+            </div>
+            <pre class="code-block">// Ilustrasi pola reusable session (tanpa URL staging, kredensial, maupun OTP)
+await page.context().storageState({ path: 'session.json' });
+// Dipakai ulang di konfigurasi test berikutnya:
+use: { storageState: 'session.json' };</pre>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box-title">Kompetensi &amp; Tools di Proyek Ini</div>
+            <div class="chip-wrap">
+              <span class="skill-chip">Playwright (E2E Automation)</span><span class="skill-chip">JavaScript</span><span class="skill-chip">Node.js</span><span class="skill-chip">E2E Testing</span><span class="skill-chip">Page Object Model</span><span class="skill-chip">auth.setup.js</span><span class="skill-chip">storageState</span><span class="skill-chip">Automation Feasibility</span>
+            </div>
+          </div>`
+      },
+
+      lkpbest: {
+        eyebrow: "STUDI KASUS 04 · TUGAS AKHIR USU (STAR)",
+        title: "Sistem Informasi Kursus Berbasis Web — LKP BEST Binjai",
+        meta: "D3 Teknik Informatika USU (IPK 3.7/4.0) · Pengembang & Manual Tester · 2022 – 2023",
+        html: `
+          <div class="modal-kpis">
+            <div class="kpi-card"><div class="kpi-val">End-to-End</div><div class="kpi-lbl">Pengembangan Web &amp; QA Mandiri</div></div>
+            <div class="kpi-card sig"><div class="kpi-val">Login Bug Fixed</div><div class="kpi-lbl">Perbaikan Gagal Redirect Autentikasi</div></div>
+            <div class="kpi-card"><div class="kpi-val">IPK 3.7/4.0</div><div class="kpi-lbl">D3 Teknik Informatika USU</div></div>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box-title">Bedah Studi Kasus — Kerangka STAR</div>
+            <div class="star-grid">
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">S</span><span class="star-title">Situation</span></div>
+                LKP BEST Binjai membutuhkan media informasi program kursus Bahasa Inggris berbasis web agar calon peserta dapat melihat informasi kursus, pengajar, dan akses akun secara terstruktur.
+              </div>
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">T</span><span class="star-title">Task</span></div>
+                Merancang dan membangun website sistem informasi kursus sebagai Tugas Akhir D3 Teknik Informatika sekaligus menguji kelayakan fungsional utamanya secara manual sebelum sidang.
+              </div>
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">A</span><span class="star-title">Action</span></div>
+                Membangun halaman informasi kursus dan modul autentikasi, lalu melakukan pengujian manual pada alur login serta mendokumentasikan skenario cacat (expected vs actual result) saat kredensial valid gagal mengarahkan pengguna.
+              </div>
+              <div class="star-card result">
+                <div class="star-head"><span class="star-badge">R</span><span class="star-title">Result</span></div>
+                Bug form login (kembali ke halaman login tanpa pesan error) berhasil diidentifikasi, di-debug, dan diperbaiki hingga seluruh alur utama website berjalan stabil dan Tugas Akhir diselesaikan tepat waktu.
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box-title">Contoh Dokumentasi Bug Form Login (Klik Gambar untuk Memperbesar)</div>
+            <div class="table-wrap" style="margin-bottom:12px;"><table class="data-table"><tbody>
+              <tr><th style="width:140px;">Skenario</th><td>Login menggunakan username dan password terdaftar yang valid.</td></tr>
+              <tr><th>Expected</th><td>Berhasil masuk dan diarahkan ke halaman utama sistem.</td></tr>
+              <tr><th>Actual</th><td>Halaman kembali ke form login kosong tanpa menampilkan pesan error.</td></tr>
+            </tbody></table></div>
+            <div class="gallery-grid">
+              <div class="gallery-item"><img src="assets/lkpbest_bug_filled.png" alt="Form Login Terisi" onclick="zoomImg(this.src)" /><div class="gallery-cap">1. Input kredensial uji pada form login</div></div>
+              <div class="gallery-item"><img src="assets/lkpbest_bug_blank.png" alt="Tetap di Form Login" onclick="zoomImg(this.src)" /><div class="gallery-cap">2. Kembali ke form kosong tanpa pesan error</div></div>
+            </div>
+          </div>
+
           <div class="modal-box">
             <div class="modal-box-title">Kompetensi &amp; Tools di Proyek Ini</div>
             <div class="chip-wrap">
               <span class="skill-chip">Web Development</span><span class="skill-chip">Manual Testing</span><span class="skill-chip">Bug Reporting</span><span class="skill-chip">Debugging</span>
             </div>
-          </div>
-          <div class="modal-box">
-            <div class="modal-box-title">Masalah → Aksi → Hasil</div>
-            <div class="case-grid">
-              <div class="case-item"><strong class="case-lbl">Masalah</strong>LKP BEST membutuhkan website informasi kursus yang berfungsi stabil dan bebas bug alur utama.</div>
-              <div class="case-item"><strong class="case-lbl">Aksi</strong>Mengembangkan website tugas akhir lalu melakukan pengujian manual menyeluruh dan mencatat bug form login.</div>
-              <div class="case-item result"><strong class="case-lbl">Hasil</strong>Error form login (gagal redirect tanpa pesan error) teridentifikasi dan diperbaiki hingga tugas akhir selesai.</div>
-            </div>
-          </div>
-          <div class="modal-box">
-            <div class="modal-box-title">Contoh Bug Report Manual (Form Login)</div>
-            <div class="table-wrap" style="margin-bottom:12px;"><table class="data-table"><tbody>
-              <tr><th style="width:150px;">Skenario</th><td>Login memakai username dan password valid.</td></tr>
-              <tr><th>Expected</th><td>Berhasil masuk dan diarahkan ke halaman utama.</td></tr>
-              <tr><th>Actual</th><td>Kembali ke form login tanpa pesan error.</td></tr>
-            </tbody></table></div>
-            <div class="gallery-grid">
-              <div class="gallery-item"><img src="assets/lkpbest_bug_filled.png" alt="Form Login Terisi" onclick="zoomImg(this.src)" /><div class="gallery-cap">1. Input username &amp; password valid</div></div>
-              <div class="gallery-item"><img src="assets/lkpbest_bug_blank.png" alt="Tetap di Form Login" onclick="zoomImg(this.src)" /><div class="gallery-cap">2. Kembali ke form login tanpa pesan error</div></div>
-            </div>
           </div>`
       },
+
       pdam: {
-        eyebrow: "PROYEK 05 · ADMINISTRASI",
-        title: "Data Uji Meter & Arsip — PDAM Tirtanadi Medan Kota",
-        meta: "Admin Intern (PKL) · Unit Bengkel Meter · Jun – Jul 2022",
+        eyebrow: "STUDI KASUS 05 · ADMINISTRASI OPERASIONAL (STAR)",
+        title: "Validasi Data Uji Meter & Arsip — PDAM Tirtanadi Medan Kota",
+        meta: "Admin Intern (PKL) · Unit Bengkel Meter · Juni 2022 – Juli 2022",
         html: `
+          <div class="modal-kpis">
+            <div class="kpi-card"><div class="kpi-val">Excel Recap</div><div class="kpi-lbl">Validasi Catatan Uji Meter</div></div>
+            <div class="kpi-card sig"><div class="kpi-val">Systematic Filing</div><div class="kpi-lbl">Arsip Surat Masuk &amp; Keluar</div></div>
+            <div class="kpi-card"><div class="kpi-val">Unit Bengkel</div><div class="kpi-lbl">PDAM Tirtanadi Medan Kota</div></div>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box-title">Bedah Studi Kasus — Kerangka STAR</div>
+            <div class="star-grid">
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">S</span><span class="star-title">Situation</span></div>
+                Unit Bengkel Meter PDAM Tirtanadi menangani catatan fisik hasil pengujian meter air dan arus surat menyurat harian yang rentan selisih pencatatan dan lambat ditelusuri bila pengarsipan belum teratur.
+              </div>
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">T</span><span class="star-title">Task</span></div>
+                Membantu verifikasi data pengujian meter ke dalam rekap digital serta menertibkan pencatatan dan penyimpanan berkas surat masuk/keluar unit selama masa praktik kerja lapangan.
+              </div>
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">A</span><span class="star-title">Action</span></div>
+                Melakukan input dan validasi silang lembar uji meter fisik ke Microsoft Excel, mencatat registrasi surat masuk/keluar secara kronologis, dan menerapkan systematic filing agar setiap folder mudah diidentifikasi.
+              </div>
+              <div class="star-card result">
+                <div class="star-head"><span class="star-badge">R</span><span class="star-title">Result</span></div>
+                Rekapitulasi data pengujian meter lebih rapi dan akurat untuk pelaporan unit, serta pencarian dokumen fisik surat operasional menjadi jauh lebih cepat saat dibutuhkan tim.
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box-title">Dokumentasi PKL (Klik untuk Memperbesar)</div>
+            <div class="gallery-grid three">
+              <div class="gallery-item"><img src="assets/pdam_1.jpeg" alt="Unit Bengkel Meter PDAM Tirtanadi" onclick="zoomImg(this.src)" /><div class="gallery-cap">Unit Bengkel Meter</div></div>
+              <div class="gallery-item"><img src="assets/pdam_3.png" alt="Lembar Uji Meter" onclick="zoomImg(this.src)" /><div class="gallery-cap">Lembar Uji Meter</div></div>
+              <div class="gallery-item"><img src="assets/pdam_4.png" alt="Rekap Pencatatan" onclick="zoomImg(this.src)" /><div class="gallery-cap">Buku Rekap Pencatatan</div></div>
+            </div>
+          </div>
+
           <div class="modal-box">
             <div class="modal-box-title">Kompetensi &amp; Tools di Proyek Ini</div>
             <div class="chip-wrap">
               <span class="skill-chip">Microsoft Excel</span><span class="skill-chip">Data Validation</span><span class="skill-chip">Correspondence Admin</span><span class="skill-chip">Systematic Filing</span>
-            </div>
-          </div>
-          <div class="modal-box">
-            <div class="modal-box-title">Masalah → Aksi → Hasil</div>
-            <div class="case-grid">
-              <div class="case-item"><strong class="case-lbl">Masalah</strong>Catatan hasil uji meter dan surat menyurat harian rentan tidak akurat dan lambat dicari bila tidak tertata.</div>
-              <div class="case-item"><strong class="case-lbl">Aksi</strong>Memvalidasi data uji meter di Microsoft Excel, mencatat surat masuk/keluar, dan menata systematic filing divisi.</div>
-              <div class="case-item result"><strong class="case-lbl">Hasil</strong>Laporan unit lebih akurat dan pencarian dokumen operasional menjadi jauh lebih cepat.</div>
-            </div>
-          </div>
-          <div class="modal-box">
-            <div class="modal-box-title">Dokumentasi PKL (Klik untuk memperbesar)</div>
-            <div class="gallery-grid three">
-              <div class="gallery-item"><img src="assets/pdam_1.jpeg" alt="PDAM 1" onclick="zoomImg(this.src)" /><div class="gallery-cap">Unit Bengkel Meter</div></div>
-              <div class="gallery-item"><img src="assets/pdam_3.png" alt="PDAM 3" onclick="zoomImg(this.src)" /><div class="gallery-cap">Lembar Uji Meter</div></div>
-              <div class="gallery-item"><img src="assets/pdam_4.png" alt="PDAM 4" onclick="zoomImg(this.src)" /><div class="gallery-cap">Rekap Pencatatan</div></div>
             </div>
           </div>`
       }
@@ -493,166 +805,354 @@ use: { storageState: 'session.json' };</pre>
 
     en: {
       pm: {
-        eyebrow: "PROJECT 01 · IT PM",
-        title: "DiGASSS: Jira Standardization & Sprint Control",
-        meta: "IT Project Manager Intern · PT Qansa Solusi Indonesia (TIF Regional I) · Aug 2026 – Present",
+        eyebrow: "CASE STUDY 01 · IT PROJECT MANAGEMENT (STAR)",
+        title: "DiGASSS: Jira Workflow Standardization & Sprint Capacity Control",
+        meta: "IT Project Manager Intern · PT Qansa Solusi Indonesia (Client: PT Telkom Infrastruktur Indonesia / TIF Regional I) · August 2026 – December 2026",
         html: `
+          <div class="modal-kpis cols-4">
+            <div class="kpi-card"><div class="kpi-val">765 SP</div><div class="kpi-lbl">40 Rekon · 4 Live · 10 Modules</div></div>
+            <div class="kpi-card sig"><div class="kpi-val">71 → 19</div><div class="kpi-lbl">Revision Tickets Cut (Sep–Nov)</div></div>
+            <div class="kpi-card sig"><div class="kpi-val">171 / 160 SP</div><div class="kpi-lbl">Oct 2026 SPK Contract Target</div></div>
+            <div class="kpi-card"><div class="kpi-val">357 / 434</div><div class="kpi-lbl">Tickets Standardized · 277+ QA</div></div>
+          </div>
+
           <div class="modal-box">
-            <div class="modal-box-title">Skills &amp; Tools Used</div>
-            <div class="chip-wrap">
-              <span class="skill-chip">Jira</span><span class="skill-chip">PRD Breakdown</span><span class="skill-chip">Agile / Scrum Sprint</span><span class="skill-chip">Capacity Planning</span><span class="skill-chip">Risk &amp; Blocker Tracking</span><span class="skill-chip">Scope Alignment</span><span class="skill-chip">SPK Target Tracking</span><span class="skill-chip">Client Reporting</span><span class="skill-chip">Story Point Recap</span><span class="skill-chip">Monthly Evaluation</span>
+            <div class="modal-box-title">Case Study Breakdown — STAR Framework</div>
+            <div class="star-grid">
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">S</span><span class="star-title">Situation</span></div>
+                The enterprise <strong>DiGASSS</strong> platform supports TIF Regional I field operations under a <strong>160 SP/month</strong> contract target (SPK). Initially, many Jira tickets contained brief Developer notes without Definition of Done or QA guides, unclear scope boundaries triggered invalid bug escalations, and an early October sprint hit <strong>101 SP overload</strong> with zero Stories completing Rekon.
+              </div>
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">T</span><span class="star-title">Task</span></div>
+                Coordinate end-to-end delivery across <strong>10 business modules</strong> (<em>Recovery, QE Capex/Opex, Rekon LOP/GOP, Technician Monitoring &amp; Live Tracking, Gamas Tickets, Helpdesk, and DAMAN</em>) with <strong>2 Developers and 2 QA testers</strong> alongside the Tech Lead: convert PRDs into Jira backlogs, protect sprint capacity, align QA records, and safeguard client visibility &amp; release readiness.
+              </div>
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">A</span><span class="star-title">Action</span></div>
+                Standardized <strong>357 of 434 Jira tickets</strong> (DoD, SP/PIC allocations, client-aligned QA guides); enforced a <strong>40–45 SP/week</strong> capacity limit; aligned <strong>277+ structured QA test records in Jira comments</strong> with initial scope &amp; dependency triage; applied sampling-based QA; and delivered daily internal updates (Telegram), <strong>7+ Friday client progress reports (PDF)</strong>, and Rekon SP reconciliations in Microsoft Excel &amp; Google Sheets.
+              </div>
+              <div class="star-card result">
+                <div class="star-head"><span class="star-badge">R</span><span class="star-title">Result &amp; Business Impact</span></div>
+                Delivered <strong>40 Stories through client reconciliation (Rekon)</strong> and <strong>4 Stories to Live Production (765 SP)</strong>; prevented invalid bug escalations &amp; accelerated client Rekon sign-off; cut Revision tickets from <strong>71 (Sep) to 19 (Nov)</strong>; achieved <strong>171 of 160 SP</strong> in October 2026; and ensured accurate <strong>payroll for 2 Developers</strong>.
+              </div>
             </div>
           </div>
+
           <div class="modal-box">
-            <div class="modal-box-title">5-Step Delivery Flow</div>
+            <div class="modal-box-title">Field Execution Playbook (How I Delivered It)</div>
+            <div class="exec-grid">
+              <div class="exec-item">
+                <div class="exec-title">01 · PRD Breakdown &amp; Ticket Precision</div>
+                Translated approved client PRDs into <em>Epic → Story → Subtask</em> structures with numbered ACs &amp; concise DoD (refining description edits from <strong>4.26× → 1.66×</strong>), confirming ambiguous specs with Tech Lead/client before coding.
+              </div>
+              <div class="exec-item">
+                <div class="exec-title">02 · Capacity Guardrail &amp; Day-25 SPK Cut-Off</div>
+                Following an early October overload (<strong>101 SP</strong>), enforced a <strong>40–45 SP/week</strong> safe limit across 2 Developers and re-sequenced sprint priorities to deliver <strong>171 of 160 SP</strong> for October's monthly contract cut-off.
+              </div>
+              <div class="exec-item">
+                <div class="exec-title">03 · Initial Scope Triage &amp; 277+ Jira QA Records</div>
+                Verified page scope, URLs, and backend dependencies before escalating tickets to Revision, while unifying <strong>277+ structured QA test records</strong> (<code>Comment by / Replied by</code>) directly inside Jira threads.
+              </div>
+              <div class="exec-item">
+                <div class="exec-title">04 · Multi-Channel Reporting &amp; Payroll Audit</div>
+                Kept visibility tight via daily Telegram updates, <strong>7+ Friday client progress reports (PDF)</strong>, and verified Rekon SP reconciliations in Microsoft Excel &amp; Google Sheets backing accurate payroll for 2 Developers.
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box-title">Process Standardization Impact (Sep – Nov 2026)</div>
+            <div class="imp-grid" style="margin-bottom:12px;">
+              <div class="imp-card">
+                <div class="imp-lbl">Ticket Description Completeness</div>
+                <div class="imp-val">75.1% → 96.9%</div>
+                <div class="imp-sub">Structured with Acceptance Criteria, DoD &amp; actionable QA guides.</div>
+              </div>
+              <div class="imp-card">
+                <div class="imp-lbl">Avg. Ticket Description Edits</div>
+                <div class="imp-val">4.26× → 1.66×</div>
+                <div class="imp-sub">Fewer rewrites per ticket (Sep → Nov) via concise AC-driven formatting.</div>
+              </div>
+              <div class="imp-card">
+                <div class="imp-lbl">Tickets Returning to Revision</div>
+                <div class="imp-val">71 → 34 → 19</div>
+                <div class="imp-sub">Consistent drop in rework supported by 277+ QA records &amp; scope triage.</div>
+              </div>
+            </div>
             <div class="flow-grid">
               <div class="flow-step"><div class="step-num">01 · PRD</div>Approved TIF client specifications</div>
               <div class="flow-step"><div class="step-num">02 · Jira</div>DoD, SP, PIC &amp; QA guide (357/434)</div>
               <div class="flow-step"><div class="step-num">03 · Sprint</div>40–45 SP/week capacity limit</div>
-              <div class="flow-step"><div class="step-num">04 · QA</div>Test proof &amp; bugs in Jira comments</div>
-              <div class="flow-step final"><div class="step-num">05 · Result</div>40 Rekon · 4 Live · 171/160 SP</div>
+              <div class="flow-step"><div class="step-num">04 · QA</div>277+ QA records &amp; scope triage</div>
+              <div class="flow-step final"><div class="step-num">05 · Rekon</div>40 Rekon · 4 Live · 171/160 SP</div>
             </div>
           </div>
+
           <div class="modal-box">
-            <div class="modal-box-title">Before vs After</div>
-            <div class="ba-grid">
-              <div class="ba-card"><div style="font-weight:700; margin-bottom:6px;">Before</div>Tickets held only Developer notes without QA guides. Early October sprint hit overload (101 SP, 0 SP Rekon).</div>
-              <div class="ba-card after"><div style="font-weight:700; color:var(--text); margin-bottom:6px;">After</div>357/434 tickets standardized, weekly load held at 40–45 SP, and October hit 171/160 SP target.</div>
+            <div class="modal-box-title">Sanitized Jira QA Proof &amp; Scope Triage Thread (NDA-Safe)</div>
+            <div class="jira-thread">
+              <div class="jira-msg">
+                <div class="jira-msg-head"><span>Comment by QA · Staging Verification (PRJ-104)</span><span class="jira-msg-badge">Scope &amp; Evidence Check</span></div>
+                Tested date filter &amp; Excel export on sample module. Found 1 missing column when date filter is left blank; reproduction steps &amp; evidence logged directly in Jira thread.
+              </div>
+              <div class="jira-msg">
+                <div class="jira-msg-head"><span>Replied by PM · Scope &amp; Dependency Triage</span><span class="jira-msg-badge">Prevent Invalid Bug</span></div>
+                Confirmed inside this page's approved PRD scope (not an external module dependency). Moved ticket to <strong>Revision</strong> with same-day staging fix target to keep QA queues flowing.
+              </div>
+              <div class="jira-msg sig">
+                <div class="jira-msg-head"><span>Replied by QA · Retest Passed → Client Rekon Ready</span><span class="jira-msg-badge">PASS · REKON READY</span></div>
+                Retest verified: filtered output matches spec, export opens intact with zero HTTP 500 errors. All DoD items met and recorded in weekly Rekon SP recap.
+              </div>
             </div>
           </div>
-          <div class="modal-box">
-            <div class="modal-box-title">Workflow Improvements &amp; Scope</div>
-            <ul class="clean-list">
-              <li><strong>Faster QA Testing:</strong> Applied sampling-based testing with the Lead so QA validated 1–2 representative features instead of checking every page one by one.</li>
-              <li><strong>Separate Reporting Channels:</strong> Kept internal daily technical updates distinct from Friday client PDF reports and payroll Story Point recaps for 2 Developers.</li>
-              <li><strong>Module Scope:</strong> Covered <strong>10 business modules + 1 foundation area</strong> (Auth, RBAC &amp; core system) totaling <strong>44 Stories (765 Story Points)</strong> — internal module names redacted for client confidentiality.</li>
-            </ul>
-          </div>`
-      },
-      qa: {
-        eyebrow: "PROJECT 02 · MANUAL QA",
-        title: "DiGASSS: Web & Mobile Validation (Recovery, QE & Rekon)",
-        meta: "Software QA Intern · PT Qansa Solusi Indonesia · Apr – Jun 2026",
-        html: `
+
           <div class="modal-box">
             <div class="modal-box-title">Skills &amp; Tools Used</div>
             <div class="chip-wrap">
-              <span class="skill-chip">Functional Testing</span><span class="skill-chip">Regression Testing</span><span class="skill-chip">UAT Preparation</span><span class="skill-chip">Test Case Design</span><span class="skill-chip">Positive &amp; Negative</span><span class="skill-chip">Web &amp; Mobile</span><span class="skill-chip">RBAC Testing</span><span class="skill-chip">Figma</span><span class="skill-chip">Google Sheets</span><span class="skill-chip">Bug Reporting</span><span class="skill-chip">Retesting</span>
+              <span class="skill-chip">Jira</span><span class="skill-chip">SDLC</span><span class="skill-chip">PRD Breakdown</span><span class="skill-chip">Agile Sprint Monitoring</span><span class="skill-chip">Capacity Planning</span><span class="skill-chip">Definition of Done (DoD)</span><span class="skill-chip">QA Workflow Alignment</span><span class="skill-chip">Release Readiness</span><span class="skill-chip">Contract Target (SPK)</span><span class="skill-chip">Telegram &amp; PDF Weekly Reporting</span><span class="skill-chip">Microsoft Excel &amp; Google Sheets</span><span class="skill-chip">Playwright (E2E Automation)</span>
             </div>
           </div>
+          <div class="nda-note"><strong>NDA Compliance:</strong> Rather than exposing raw internal Jira or client staging screenshots, workflow evidence is presented through sanitized structural replicas free of internal URLs, real ticket IDs, staff names, and contract figures.</div>`
+      },
+
+      qa: {
+        eyebrow: "CASE STUDY 02 · MANUAL SOFTWARE QA & UAT (STAR)",
+        title: "DiGASSS: Web & Mobile Validation Across 6 Modules & 24 RBAC Roles",
+        meta: "Software QA Intern · PT Qansa Solusi Indonesia · April 2026 – July 2026",
+        html: `
+          <div class="modal-kpis cols-4">
+            <div class="kpi-card"><div class="kpi-val">669 / 1,480</div><div class="kpi-lbl">Team Test Cases (616 Passed · 6 Modules)</div></div>
+            <div class="kpi-card sig"><div class="kpi-val">23 / 37</div><div class="kpi-lbl">Formal Team Bugs (20 High-Severity)</div></div>
+            <div class="kpi-card sig"><div class="kpi-val">~30% → ~10%</div><div class="kpi-lbl">Defect Leakage (Post-Release Bugs)</div></div>
+            <div class="kpi-card"><div class="kpi-val">24 Roles</div><div class="kpi-lbl">RBAC &amp; Data Integrity Validation</div></div>
+          </div>
+
           <div class="modal-box">
-            <div class="modal-box-title">Problem → Action → Result</div>
-            <div class="case-grid">
-              <div class="case-item"><strong class="case-lbl">Problem</strong>Risk of role-access, technical file, mobile–web sync, and UI defects reaching client release.</div>
-              <div class="case-item"><strong class="case-lbl">Action</strong>Executed 669 test cases (599 positive, 66 negative), Figma UI checks, regression testing, and UAT prep on Recovery, QE (Opex), and Rekon.</div>
-              <div class="case-item result"><strong class="case-lbl">Result</strong>Logged 23 Fail Reports (<strong>20 High</strong>, 3 Low) with <strong>14 verified fixed</strong> before release.</div>
+            <div class="modal-box-title">Case Study Breakdown — STAR Framework</div>
+            <div class="star-grid">
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">S</span><span class="star-title">Situation</span></div>
+                Previously, the project had no dedicated QA team and relied on developer self-testing. Multi-role workflows across <strong>6 core operational modules</strong> (<em>QE Capex/Opex, Recovery, Rekon Comtest/GOP/BACT, Helpdesk, Gamas Tickets, and DAMAN</em>) risked RBAC access gaps, BOQ duplication, broken billing PDFs, and mobile UI bugs reaching clients.
+              </div>
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">T</span><span class="star-title">Task</span></div>
+                Establish a pre-release quality gate by authoring positive, negative, &amp; regression test cases in Microsoft Excel &amp; Google Sheets, validating <strong>24 RBAC roles</strong> plus field data, auditing mobile UI against Figma across 3 core modules, and supporting UAT &amp; Friday QA reports with 2 Developers and QA peers.
+              </div>
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">A</span><span class="star-title">Action</span></div>
+                Executed <strong>669 of 1,480 team QA test cases</strong> (<strong>616 Passed</strong>); validated <strong>24 RBAC roles</strong>, BOQ deduplication, dashboard sync, Camera/GPS, &amp; <code>SOR/OTDR</code> files; audited mobile UI vs Figma (Recovery, QE, Rekon); logged <strong>23 of 37 formal team defects</strong> with steps to reproduce &amp; visual evidence; retested fixes; and delivered weekly Friday QA reports.
+              </div>
+              <div class="star-card result">
+                <div class="star-head"><span class="star-badge">R</span><span class="star-title">Result &amp; Business Impact</span></div>
+                Caught <strong>20 High-severity defects</strong> (RBAC BOQ validation gaps, Signed BACT PDF upload/download failures, mobile–web timeline desync, clipped buttons &amp; double-submit risks) until <strong>14 defects were Fixed</strong> pre-release, helping cut <strong>defect leakage (post-release bugs) from ~30% to ~10%</strong>.
+              </div>
             </div>
           </div>
+
           <div class="modal-box">
-            <div class="modal-box-title">Sample Test Scenarios (Redacted)</div>
+            <div class="modal-box-title">Core Testing Scope &amp; Validation Pillars</div>
+            <div class="exec-grid">
+              <div class="exec-item">
+                <div class="exec-title">01 · Functional &amp; Regression (6 Modules)</div>
+                <strong>669 of 1,480 team test cases (616 Passed)</strong> across <em>QE Capex/Opex, Recovery, Rekon Comtest/GOP/BACT, Helpdesk, Gamas Tickets, &amp; DAMAN</em> using Microsoft Excel &amp; Google Sheets.
+              </div>
+              <div class="exec-item">
+                <div class="exec-title">02 · 24 RBAC Roles &amp; Data Integrity</div>
+                Verified authorization across <strong>24 user roles</strong>, form logic, <strong>BOQ deduplication</strong>, mobile–web dashboard sync, Camera/GPS validation, and <code>SOR/OTDR</code> telecom files.
+              </div>
+              <div class="exec-item">
+                <div class="exec-title">03 · UI/UX Audit (Figma · 3 Modules)</div>
+                Compared mobile screens against Figma reference designs across <em>Recovery, QE, and Rekon</em> to prevent clipped buttons, copy mismatches, &amp; double-submit risks.
+              </div>
+              <div class="exec-item">
+                <div class="exec-title">04 · Defect Lifecycle, UAT &amp; Reporting</div>
+                Tracked <strong>23 of 37 formal team defects</strong> with visual proof &amp; retesting (<strong>14 Fixed</strong> pre-release), UAT scenarios with 2 Devs &amp; QA peers, plus weekly Friday QA progress reports.
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box-title">High-Risk Sample Test Scenarios (Sanitized)</div>
             <div class="table-wrap"><table class="data-table">
-              <thead><tr><th>Type</th><th>Module</th><th>Scenario</th><th>Outcome</th></tr></thead>
+              <thead><tr><th>Test Type</th><th>Module</th><th>Scenario</th><th>Business Risk Mitigated</th><th>Outcome</th></tr></thead>
               <tbody>
-                <tr><td><strong>Positive</strong></td><td>QE (Opex)</td><td>Add multiple BOQ items and edit quantities.</td><td>Pass</td></tr>
-                <tr><td><strong>Negative / RBAC</strong></td><td>Rekon</td><td>Click Validate BOQ using an unauthorized role.</td><td>Bug · High</td></tr>
-                <tr><td><strong>Mobile UI</strong></td><td>Change Password</td><td>Check Save button visibility on standard mobile screen.</td><td>Bug · High</td></tr>
+                <tr><td><strong>Data Integrity</strong></td><td>QE (Opex)</td><td>Add multi-item BOQ &amp; verify quantity deduplication checks.</td><td>Ensures operational budget math stays accurate.</td><td class="status-fixed">Pass</td></tr>
+                <tr><td><strong>Negative / RBAC</strong></td><td>Rekon</td><td>Access Validate BOQ action with an unauthorized role (24-role matrix).</td><td>Prevents unauthorized financial approvals.</td><td><strong>Bug · High</strong></td></tr>
+                <tr><td><strong>Billing File</strong></td><td>Rekon QE</td><td>Upload &amp; download Signed BACT PDF at sign-off stage.</td><td>Avoids client invoicing &amp; billing delays.</td><td><strong>Bug · High</strong></td></tr>
+                <tr><td><strong>Mobile UI (Figma)</strong></td><td>Recovery / QE</td><td>Verify Save button rendering &amp; tap state on mobile screen.</td><td>Prevents clipped buttons &amp; accidental double-submits.</td><td><strong>Bug · High</strong></td></tr>
               </tbody>
             </table></div>
           </div>
+
           <div class="modal-box">
-            <div class="modal-box-title">Public Interface (Redacted)</div>
+            <div class="modal-box-title">Public Interface (Sanitized — Click to Zoom)</div>
             <div class="gallery-item" style="max-width:560px;">
-              <img src="assets/digasss_login.png" alt="DiGASSS Login Page" onclick="zoomImg(this.src)" />
-              <div class="gallery-cap">Public login screen with placeholder email blurred (click to zoom).</div>
+              <img src="assets/digasss_login.png" alt="DiGASSS Public Login Page" onclick="zoomImg(this.src)" />
+              <div class="gallery-cap">Public login interface with account placeholder blurred (no internal staging data exposed).</div>
             </div>
-          </div>`
-      },
-      auto: {
-        eyebrow: "PROJECT 03 · AUTOMATION",
-        title: "DiGASSS: Playwright E2E & OTP Login Optimization",
-        meta: "Software QA Intern · PT Qansa Solusi Indonesia · Jul 2026 (1 Month)",
-        html: `
+          </div>
+
           <div class="modal-box">
             <div class="modal-box-title">Skills &amp; Tools Used</div>
             <div class="chip-wrap">
-              <span class="skill-chip">Playwright</span><span class="skill-chip">JavaScript</span><span class="skill-chip">Node.js</span><span class="skill-chip">E2E Testing</span><span class="skill-chip">auth.setup.js</span><span class="skill-chip">storageState</span>
+              <span class="skill-chip">Manual Testing</span><span class="skill-chip">SDLC / STLC</span><span class="skill-chip">Functional &amp; Regression Testing</span><span class="skill-chip">Data Integrity Validation</span><span class="skill-chip">24-Role RBAC</span><span class="skill-chip">UI/UX Audit (Figma)</span><span class="skill-chip">User Acceptance Testing (UAT)</span><span class="skill-chip">Defect Tracking &amp; Retesting</span><span class="skill-chip">Release Readiness</span><span class="skill-chip">Microsoft Excel &amp; Google Sheets</span>
             </div>
-          </div>
-          <div class="modal-box">
-            <div class="modal-box-title">Automation Scope</div>
-            <ul class="clean-list">
-              <li>Built <strong>3 happy path E2E scripts</strong> (<strong>76 assertions</strong>) covering Ticket Request creation through Gamas Ticket Analysis.</li>
-              <li>Isolated login inside auth.setup.js (storageState) so CAPTCHA and OTP ran <strong>once per test session</strong>.</li>
-            </ul>
-          </div>
-          <div class="modal-box">
-            <div class="modal-box-title">Before vs After &amp; Concept Snippet</div>
-            <div class="ba-grid" style="margin-bottom:12px;">
-              <div class="ba-card"><div style="font-weight:700; margin-bottom:4px;">Before</div>Login, CAPTCHA, and OTP repeated manually on every test run.</div>
-              <div class="ba-card after"><div style="font-weight:700; color:var(--text); margin-bottom:4px;">After</div>Single login &amp; OTP saved via storageState for subsequent tests.</div>
-            </div>
-            <pre class="code-block">// Concept illustration (no URL, credentials, or OTP)
-await page.context().storageState({ path: 'session.json' });
-use: { storageState: 'session.json' };</pre>
           </div>`
       },
-      lkpbest: {
-        eyebrow: "PROJECT 04 · FINAL PROJECT",
-        title: "Web Information System — LKP BEST Binjai",
-        meta: "D3 Informatics Engineering USU · Developer & Manual Tester · 2022 – 2023",
+
+      auto: {
+        eyebrow: "CASE STUDY 03 · PLAYWRIGHT E2E AUTOMATION (STAR)",
+        title: "DiGASSS: Reusable OTP Login & Playwright E2E Setup",
+        meta: "Software QA Intern · PT Qansa Solusi Indonesia · July 2026 (1-Month Initiative)",
         html: `
+          <div class="modal-kpis">
+            <div class="kpi-card"><div class="kpi-val">3 E2E Scripts</div><div class="kpi-lbl">Core Operational Happy Paths</div></div>
+            <div class="kpi-card"><div class="kpi-val">76 Assertions</div><div class="kpi-lbl">Chained Automated Checks</div></div>
+            <div class="kpi-card sig"><div class="kpi-val">1× OTP / Session</div><div class="kpi-lbl">Reusable Session (storageState)</div></div>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box-title">Case Study Breakdown — STAR Framework</div>
+            <div class="star-grid">
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">S</span><span class="star-title">Situation</span></div>
+                Because DiGASSS login is protected by both <strong>CAPTCHA and OTP authentication</strong>, running web automation tests initially required repeating manual login steps on every single test run — slowing repetitive regression checks.
+              </div>
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">T</span><span class="star-title">Task</span></div>
+                Build a foundational web E2E suite using <strong>Playwright (JavaScript &amp; Node.js)</strong> during a 1-month initiative while finding a clean session-reuse pattern that respected OTP security controls.
+              </div>
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">A</span><span class="star-title">Action</span></div>
+                Isolated login inside <code>auth.setup.js</code> using <code>context.storageState()</code> to persist authenticated browser state; automated <strong>3 happy-path E2E scripts</strong> (<strong>76 assertions</strong>) from Ticket Request creation through Gamas Ticket Analysis; and documented automation feasibility boundaries (automated vs manual flows).
+              </div>
+              <div class="star-card result">
+                <div class="star-head"><span class="star-badge">R</span><span class="star-title">Result &amp; Impact</span></div>
+                Reduced manual CAPTCHA and OTP verification to <strong>once per test session</strong>, enabling uninterrupted execution across 76 assertions and producing internal Playwright reference guides (<code>Locator → Action → Assertion</code> &amp; <code>storageState</code>).
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box-title">Test Execution Optimization &amp; Sanitized Pattern</div>
+            <div class="ba-grid" style="margin-bottom:12px;">
+              <div class="ba-card"><div style="font-weight:700; color:var(--text); margin-bottom:4px;">Initial Flow (Repeated Manual)</div>Login, CAPTCHA, and OTP repeated manually on every script execution.</div>
+              <div class="ba-card after"><div style="font-weight:700; margin-bottom:4px;">Automated Solution (Reusable storageState)</div>Single login &amp; OTP saved via <code>storageState</code>, then reused across 3 chained E2E scripts before release.</div>
+            </div>
+            <pre class="code-block">// Reusable session concept (no staging URL, credentials, or OTP)
+await page.context().storageState({ path: 'session.json' });
+// Reused across subsequent test specs:
+use: { storageState: 'session.json' };</pre>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box-title">Skills &amp; Tools Used</div>
+            <div class="chip-wrap">
+              <span class="skill-chip">Playwright (E2E Automation)</span><span class="skill-chip">JavaScript</span><span class="skill-chip">Node.js</span><span class="skill-chip">E2E Testing</span><span class="skill-chip">Page Object Model</span><span class="skill-chip">auth.setup.js</span><span class="skill-chip">storageState</span><span class="skill-chip">Automation Feasibility</span>
+            </div>
+          </div>`
+      },
+
+      lkpbest: {
+        eyebrow: "CASE STUDY 04 · USU FINAL PROJECT (STAR)",
+        title: "Web-Based Course Information System — LKP BEST Binjai",
+        meta: "D3 Informatics Engineering USU (GPA 3.7/4.0) · Developer & Manual Tester · 2022 – 2023",
+        html: `
+          <div class="modal-kpis">
+            <div class="kpi-card"><div class="kpi-val">End-to-End</div><div class="kpi-lbl">Independent Build &amp; Manual QA</div></div>
+            <div class="kpi-card sig"><div class="kpi-val">Login Bug Fixed</div><div class="kpi-lbl">Resolved Silent Redirect Failure</div></div>
+            <div class="kpi-card"><div class="kpi-val">GPA 3.7/4.0</div><div class="kpi-lbl">D3 Informatics Engineering USU</div></div>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box-title">Case Study Breakdown — STAR Framework</div>
+            <div class="star-grid">
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">S</span><span class="star-title">Situation</span></div>
+                LKP BEST Binjai needed a dedicated web information system so prospective students could browse English course programs, instructor profiles, and access user accounts reliably.
+              </div>
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">T</span><span class="star-title">Task</span></div>
+                Develop the course information website as my Associate Degree (D3) final project at USU and validate core user journeys through manual testing prior to defense.
+              </div>
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">A</span><span class="star-title">Action</span></div>
+                Built the public course portal and login workflow, executed manual functional testing across form inputs, and logged structured bug evidence (expected vs actual) when valid logins failed silently.
+              </div>
+              <div class="star-card result">
+                <div class="star-head"><span class="star-badge">R</span><span class="star-title">Result</span></div>
+                Identified, debugged, and resolved the silent login redirect defect so all core user flows worked reliably and the final project passed smoothly.
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box-title">Sample Manual Login Bug Report (Click Image to Zoom)</div>
+            <div class="table-wrap" style="margin-bottom:12px;"><table class="data-table"><tbody>
+              <tr><th style="width:140px;">Scenario</th><td>Log in with registered valid username and password.</td></tr>
+              <tr><th>Expected</th><td>User authenticates and redirects to the main portal page.</td></tr>
+              <tr><th>Actual</th><td>Returns to blank login form with no error feedback.</td></tr>
+            </tbody></table></div>
+            <div class="gallery-grid">
+              <div class="gallery-item"><img src="assets/lkpbest_bug_filled.png" alt="Filled Login Form" onclick="zoomImg(this.src)" /><div class="gallery-cap">1. Valid test credentials entered in form</div></div>
+              <div class="gallery-item"><img src="assets/lkpbest_bug_blank.png" alt="Blank Login Form" onclick="zoomImg(this.src)" /><div class="gallery-cap">2. Redirects back to blank login form without error</div></div>
+            </div>
+          </div>
+
           <div class="modal-box">
             <div class="modal-box-title">Skills &amp; Tools Used</div>
             <div class="chip-wrap">
               <span class="skill-chip">Web Development</span><span class="skill-chip">Manual Testing</span><span class="skill-chip">Bug Reporting</span><span class="skill-chip">Debugging</span>
             </div>
-          </div>
-          <div class="modal-box">
-            <div class="modal-box-title">Problem → Action → Result</div>
-            <div class="case-grid">
-              <div class="case-item"><strong class="case-lbl">Problem</strong>The course site needed to be built and verified free of core flow defects.</div>
-              <div class="case-item"><strong class="case-lbl">Action</strong>Developed the final-project website, ran manual testing, and documented the login form defect.</div>
-              <div class="case-item result"><strong class="case-lbl">Result</strong>Login redirect bug (silent return to login form) caught and fixed prior to project completion.</div>
-            </div>
-          </div>
-          <div class="modal-box">
-            <div class="modal-box-title">Sample Manual Bug Report (Login Form)</div>
-            <div class="table-wrap" style="margin-bottom:12px;"><table class="data-table"><tbody>
-              <tr><th style="width:150px;">Scenario</th><td>Log in with valid username and password.</td></tr>
-              <tr><th>Expected</th><td>User logs in and redirects to the main page.</td></tr>
-              <tr><th>Actual</th><td>Returns to login form without any error message.</td></tr>
-            </tbody></table></div>
-            <div class="gallery-grid">
-              <div class="gallery-item"><img src="assets/lkpbest_bug_filled.png" alt="Filled Login Form" onclick="zoomImg(this.src)" /><div class="gallery-cap">1. Valid credentials entered</div></div>
-              <div class="gallery-item"><img src="assets/lkpbest_bug_blank.png" alt="Stuck on Login Form" onclick="zoomImg(this.src)" /><div class="gallery-cap">2. Returns to login form without error</div></div>
-            </div>
           </div>`
       },
+
       pdam: {
-        eyebrow: "PROJECT 05 · ADMINISTRATION",
-        title: "Meter Test Data & Filing — PDAM Tirtanadi Medan Kota",
-        meta: "Admin Intern · Meter Workshop Unit · Jun – Jul 2022",
+        eyebrow: "CASE STUDY 05 · OPERATIONS ADMINISTRATION (STAR)",
+        title: "Meter Test Data Validation & Filing — PDAM Tirtanadi Medan Kota",
+        meta: "Admin Intern · Meter Workshop Unit · June 2022 – July 2022",
         html: `
+          <div class="modal-kpis">
+            <div class="kpi-card"><div class="kpi-val">Excel Recap</div><div class="kpi-lbl">Validated Meter Test Logs</div></div>
+            <div class="kpi-card sig"><div class="kpi-val">Systematic Filing</div><div class="kpi-lbl">Incoming &amp; Outgoing Archive</div></div>
+            <div class="kpi-card"><div class="kpi-val">Meter Unit</div><div class="kpi-lbl">PDAM Tirtanadi Medan Kota</div></div>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box-title">Case Study Breakdown — STAR Framework</div>
+            <div class="star-grid">
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">S</span><span class="star-title">Situation</span></div>
+                The Meter Workshop Unit at PDAM Tirtanadi managed daily physical meter-testing sheets and division correspondence that risked transcription discrepancies and slow manual retrieval without organized records.
+              </div>
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">T</span><span class="star-title">Task</span></div>
+                Validate and digitize meter test sheets into structured Excel recaps while organizing incoming and outgoing correspondence during a 1-month operational internship.
+              </div>
+              <div class="star-card">
+                <div class="star-head"><span class="star-badge">A</span><span class="star-title">Action</span></div>
+                Cross-checked physical test logs during Microsoft Excel entry, maintained chronological registers for incoming/outgoing letters, and applied systematic filing across division folders.
+              </div>
+              <div class="star-card result">
+                <div class="star-head"><span class="star-badge">R</span><span class="star-title">Result</span></div>
+                Improved accuracy of unit reporting sheets and enabled significantly faster document lookup for daily administrative operations.
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-box">
+            <div class="modal-box-title">Internship Documentation (Click to Zoom)</div>
+            <div class="gallery-grid three">
+              <div class="gallery-item"><img src="assets/pdam_1.jpeg" alt="PDAM Meter Workshop Unit" onclick="zoomImg(this.src)" /><div class="gallery-cap">Meter Workshop Unit</div></div>
+              <div class="gallery-item"><img src="assets/pdam_3.png" alt="Meter Test Sheet" onclick="zoomImg(this.src)" /><div class="gallery-cap">Meter Test Sheet</div></div>
+              <div class="gallery-item"><img src="assets/pdam_4.png" alt="Record Recap Log" onclick="zoomImg(this.src)" /><div class="gallery-cap">Record Recap Log</div></div>
+            </div>
+          </div>
+
           <div class="modal-box">
             <div class="modal-box-title">Skills &amp; Tools Used</div>
             <div class="chip-wrap">
               <span class="skill-chip">Microsoft Excel</span><span class="skill-chip">Data Validation</span><span class="skill-chip">Correspondence Admin</span><span class="skill-chip">Systematic Filing</span>
-            </div>
-          </div>
-          <div class="modal-box">
-            <div class="modal-box-title">Problem → Action → Result</div>
-            <div class="case-grid">
-              <div class="case-item"><strong class="case-lbl">Problem</strong>Daily meter test records and correspondence risked errors and slow retrieval without structured filing.</div>
-              <div class="case-item"><strong class="case-lbl">Action</strong>Validated meter records in Microsoft Excel, logged incoming/outgoing letters, and applied systematic filing.</div>
-              <div class="case-item result"><strong class="case-lbl">Result</strong>Improved reporting accuracy and made unit documents faster to retrieve.</div>
-            </div>
-          </div>
-          <div class="modal-box">
-            <div class="modal-box-title">Internship Photos (Click to zoom)</div>
-            <div class="gallery-grid three">
-              <div class="gallery-item"><img src="assets/pdam_1.jpeg" alt="PDAM 1" onclick="zoomImg(this.src)" /><div class="gallery-cap">Meter Workshop Unit</div></div>
-              <div class="gallery-item"><img src="assets/pdam_3.png" alt="PDAM 3" onclick="zoomImg(this.src)" /><div class="gallery-cap">Meter Test Sheet</div></div>
-              <div class="gallery-item"><img src="assets/pdam_4.png" alt="PDAM 4" onclick="zoomImg(this.src)" /><div class="gallery-cap">Record Recap</div></div>
             </div>
           </div>`
       }

@@ -4,32 +4,47 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Angelin Natalia Napitupulu — IT PM &amp; Software QA Portfolio</title>
+  <meta name="description" content="Portofolio IT Project Management &amp; Software QA Angelin Natalia Napitupulu — studi kasus enterprise DiGASSS (PT Telkom Infrastruktur Indonesia / TIF Regional I), standardisasi Jira, Agile Sprint, Manual QA, dan Playwright E2E." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Angelin Natalia Napitupulu — IT PM &amp; Software QA Portfolio" />
+  <meta property="og:description" content="Studi kasus STAR &amp; bukti kerja IT Project Management, Software QA (Web &amp; Mobile), dan Playwright E2E pada proyek enterprise DiGASSS." />
+  <meta property="og:url" content="https://angelinnatalie-ops.github.io/portfolio/" />
+  <meta property="og:image" content="https://angelinnatalie-ops.github.io/portfolio/assets/profile_1.jpeg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <script>(function(){if(localStorage.getItem("an_portfolio_theme")==="dark")document.documentElement.setAttribute("data-theme","dark");})();</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body>
+<body data-page="home">
 
   <header class="site-header">
     <div class="container nav-inner">
-      <a class="brand" href="index.html"><span data-i18n="brand_txt">PORTOFOLIO</span></a>
-      <nav class="nav-links">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">AN</span>
+        <span data-i18n="brand_txt">PORTOFOLIO</span>
+      </a>
+      <nav class="nav-links" aria-label="Navigasi Utama">
         <a href="index.html" class="active" data-i18n="nav_home">Beranda</a>
         <a href="experience.html" data-i18n="nav_exp">Pengalaman</a>
         <a href="projects.html" data-i18n="nav_proj">Proyek</a>
         <a href="contact.html" data-i18n="nav_contact">Kontak</a>
       </nav>
       <div class="nav-controls">
-        <div class="seg-btn">
+        <div class="seg-btn" role="group" aria-label="Bahasa">
           <button id="lang-id" class="active" onclick="setLang('id')">ID</button>
           <button id="lang-en" onclick="setLang('en')">EN</button>
         </div>
-        <button id="theme-toggle" class="icon-btn" onclick="toggleTheme()">🌙 Dark</button>
-        <button class="mobile-menu-btn" onclick="toggleMobileNav()" aria-label="Menu">☰</button>
+        <button id="theme-toggle" class="icon-btn" onclick="toggleTheme()" aria-label="Ganti tema">
+          <span class="theme-ico" aria-hidden="true">🌙</span>
+          <span class="theme-lbl" data-i18n="theme_dark">Dark</span>
+        </button>
+        <button class="mobile-menu-btn" onclick="toggleMobileNav()" aria-label="Buka menu navigasi">☰</button>
       </div>
     </div>
-    <nav id="mobile-nav" class="mobile-nav">
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Navigasi Mobile">
       <a href="index.html" class="active" data-i18n="nav_home">Beranda</a>
       <a href="experience.html" data-i18n="nav_exp">Pengalaman</a>
       <a href="projects.html" data-i18n="nav_proj">Proyek</a>
@@ -38,16 +53,17 @@
   </header>
 
   <main>
-    <!-- Hero with Calm Dot Grid (Original Porto Signature) -->
+    <!-- Hero Section -->
     <section class="hero">
       <div class="container hero-grid">
         <div>
+          <div class="hero-status" data-i18n="hero_status">Terbuka untuk Full-Time · IT PM &amp; Software QA</div>
           <div class="hero-role" data-i18n="hero_role">IT Project Management · Software QA · Project Operations</div>
           <h1 class="hero-name">Angelin Natalia Napitupulu</h1>
-          <p class="hero-desc" data-i18n="hero_desc"></p>
+          <p class="hero-desc" data-i18n-html="hero_desc"></p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="projects.html" data-i18n="hero_cta_proj">Lihat Proyek →</a>
-            <a class="btn btn-secondary" href="contact.html" data-i18n="hero_cta_contact">Hubungi Saya</a>
+            <a class="btn btn-primary" href="projects.html" data-i18n="hero_cta_proj">Lihat Studi Kasus →</a>
+            <a class="btn btn-secondary" href="experience.html" data-i18n="hero_cta_exp">Pengalaman Kerja</a>
             <button class="btn btn-ghost" onclick="copyEmail()" data-i18n="hero_cta_copy">Salin Email</button>
           </div>
         </div>
@@ -59,59 +75,106 @@
             </div>
             <div>
               <div class="panel-name">Angelin Natalia</div>
-              <div class="panel-sub" data-i18n="profile_loc">Binjai, Sumatera Utara</div>
-              <div class="panel-org" data-i18n="profile_org">Proyek DiGASSS · TIF Regional I</div>
+              <div class="panel-sub" data-i18n="profile_loc">Binjai / Medan, Sumatera Utara</div>
+              <div class="panel-org" data-i18n="profile_org">DiGASSS · TIF / InfraNexia Regional I</div>
             </div>
           </div>
 
           <div class="metrics-grid">
             <div class="metric-tile">
-              <div class="metric-val">44</div>
-              <div class="metric-lbl" data-i18n="m1_lbl">Story Selesai</div>
-              <div class="metric-sub" data-i18n="m1_sub">40 Rekon · 4 Live</div>
+              <div class="metric-val">765 SP</div>
+              <div class="metric-lbl" data-i18n="m1_lbl">Delivery Terkawal</div>
+              <div class="metric-sub" data-i18n="m1_sub">40 Rekon · 4 Live · 10 Modul</div>
             </div>
-            <div class="metric-tile">
-              <div class="metric-val">171 SP</div>
-              <div class="metric-lbl" data-i18n="m2_lbl">Capaian Okt 2026</div>
-              <div class="metric-sub" data-i18n="m2_sub">Target 160 SP TIF</div>
+            <div class="metric-tile signal">
+              <div class="metric-val">71 → 19</div>
+              <div class="metric-lbl" data-i18n="m2_lbl">Penurunan Tiket Revisi</div>
+              <div class="metric-sub" data-i18n="m2_sub">Sep–Nov · 357/434 Tiket Jira</div>
             </div>
             <div class="metric-tile">
               <div class="metric-val">669</div>
-              <div class="metric-lbl" data-i18n="m3_lbl">Test Case Manual</div>
-              <div class="metric-sub" data-i18n="m3_sub">599 Positif · 66 Negatif</div>
+              <div class="metric-lbl" data-i18n="m3_lbl">Test Case Fungsional</div>
+              <div class="metric-sub" data-i18n="m3_sub">dari 1.480 Tim · 616 Pass</div>
             </div>
-            <div class="metric-tile">
-              <div class="metric-val">20 High</div>
-              <div class="metric-lbl" data-i18n="m4_lbl">Bug Pre-Release</div>
-              <div class="metric-sub" data-i18n="m4_sub">dari 23 Fail Report</div>
+            <div class="metric-tile signal">
+              <div class="metric-val">~30% → ~10%</div>
+              <div class="metric-lbl" data-i18n="m4_lbl">Est. Defect Leakage Prod</div>
+              <div class="metric-sub" data-i18n="m4_sub">20 High Bug Tertangkap Pre-Release</div>
             </div>
           </div>
         </aside>
       </div>
     </section>
 
-    <!-- Featured Projects (Clean White Alternating Band) -->
-    <section class="section sec-alt">
+    <!-- Dual-Track Value Strip (PM & QA Quick Routing) -->
+    <section class="section-tight sec-alt">
       <div class="container">
-        <div class="eyebrow" data-i18n="home_proj_eyebrow">Sorotan Proyek</div>
-        <h2 class="section-title" data-i18n="home_proj_title">Karya Utama &amp; Bukti Kerja</h2>
+        <div class="eyebrow" data-i18n="focus_eyebrow">Fokus Peran</div>
+        <h2 class="section-title" data-i18n="focus_title">Dua Pilar Eksekusi di Proyek Enterprise</h2>
+        <p class="lead" style="margin-bottom:22px;" data-i18n="focus_sub"></p>
+
+        <div class="pillar-grid">
+          <a class="pillar-card" href="projects.html?cat=pm">
+            <div>
+              <div class="pillar-head">
+                <span class="pill" data-i18n="pil1_tag">Jalur 01 · IT Project Management</span>
+                <span class="pill pill-signal" data-i18n="pil1_kpi">171 / 160 SP Okt</span>
+              </div>
+              <h3 class="pillar-title" data-i18n="pil1_title">Tata Kelola Backlog Jira, Agile Sprint &amp; Pelaporan Klien</h3>
+              <p class="pillar-desc" data-i18n="pil1_desc"></p>
+            </div>
+            <span class="pillar-arrow" data-i18n="pil1_cta">Lihat studi kasus IT PM →</span>
+          </a>
+
+          <a class="pillar-card" href="projects.html?cat=qa">
+            <div>
+              <div class="pillar-head">
+                <span class="pill pill-teal" data-i18n="pil2_tag">Jalur 02 · Software QA &amp; Automation</span>
+                <span class="pill pill-signal" data-i18n="pil2_kpi">20 High Bug Pre-Release</span>
+              </div>
+              <h3 class="pillar-title" data-i18n="pil2_title">Validasi Web &amp; Mobile, Audit RBAC/Figma &amp; Playwright E2E</h3>
+              <p class="pillar-desc" data-i18n="pil2_desc"></p>
+            </div>
+            <span class="pillar-arrow" data-i18n="pil2_cta">Lihat studi kasus QA &amp; Automation →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="section">
+      <div class="container">
+        <div class="eyebrow" data-i18n="home_proj_eyebrow">Sorotan Studi Kasus</div>
+        <h2 class="section-title" data-i18n="home_proj_title">Karya Utama &amp; Bukti Kerja STAR</h2>
         <p class="lead" style="margin-bottom:28px;" data-i18n="home_proj_sub"></p>
 
         <div class="grid-3">
+          <!-- 01 IT PM (Real Trend Visual: 71 -> 34 -> 19) -->
           <a class="proj-card" href="projects.html?open=pm">
             <div class="proj-thumb">
               <div class="mini-visual">
-                <div style="display:flex; justify-content:space-between; font-size:11.5px; color:var(--muted); font-weight:600;">
-                  <span>PRD → Jira → Rekon</span><span style="color:var(--accent-2);">357/434</span>
+                <div class="vis-top">
+                  <span data-i18n="v_pm_top">Tren Tiket Revisi</span>
+                  <span class="vis-badge-sig">171 / 160 SP</span>
                 </div>
-                <div class="mini-bars">
-                  <div class="mini-bar" style="height:30%;"></div>
-                  <div class="mini-bar" style="height:52%;"></div>
-                  <div class="mini-bar" style="height:68%;"></div>
-                  <div class="mini-bar accent" style="height:95%;"></div>
-                  <div class="mini-bar teal" style="height:82%;"></div>
+                <div class="trend-bars" aria-label="Tren penurunan tiket revisi dari 71 ke 34 ke 19">
+                  <div class="trend-col">
+                    <span class="trend-num">71</span>
+                    <div class="trend-bar" style="height:82%;"></div>
+                    <span class="trend-lbl" data-i18n="v_sep">Sep</span>
+                  </div>
+                  <div class="trend-col mid">
+                    <span class="trend-num">34</span>
+                    <div class="trend-bar" style="height:46%;"></div>
+                    <span class="trend-lbl" data-i18n="v_oct">Okt</span>
+                  </div>
+                  <div class="trend-col good">
+                    <span class="trend-num">19</span>
+                    <div class="trend-bar" style="height:26%;"></div>
+                    <span class="trend-lbl" data-i18n="v_nov">Nov</span>
+                  </div>
                 </div>
-                <div style="font-size:11.2px; color:var(--text-soft);">10 Modul · 765 SP · 171/160 SP</div>
+                <div class="vis-foot" data-i18n="v_pm_foot">357/434 Tiket · 277+ Bukti QA · 10 Modul · 765 SP</div>
               </div>
             </div>
             <div class="proj-body">
@@ -120,48 +183,50 @@
                   <span class="pill" data-i18n="p1_tag">01 · IT PM</span>
                   <span class="proj-role-meta" data-i18n="p1_role">IT PM Intern · TIF Reg I</span>
                 </div>
-                <h3 class="proj-title" data-i18n="p1_title">DiGASSS: Standardisasi Jira &amp; Sprint</h3>
+                <h3 class="proj-title" data-i18n="p1_title">DiGASSS: Standardisasi Jira &amp; Kontrol Sprint</h3>
                 <div class="proj-pr" data-i18n-html="p1_pr"></div>
                 <div class="proj-chips" data-i18n-html="p1_tools"></div>
               </div>
               <div class="proj-meta">
-                <span data-i18n="p1_period">Agu 2026 – Sekarang</span>
-                <span class="proj-link" data-i18n="open_detail">Lihat Detail →</span>
+                <span data-i18n="p1_period">Agustus 2026 – Desember 2026</span>
+                <span class="proj-link" data-i18n="open_detail">Bedah STAR →</span>
               </div>
             </div>
           </a>
 
+          <!-- 02 Manual QA -->
           <a class="proj-card" href="projects.html?open=qa">
             <div class="proj-thumb">
-              <img src="assets/digasss_login.png" alt="Antarmuka Login DiGASSS" />
+              <img src="assets/digasss_login.png" alt="Antarmuka Login Publik DiGASSS" loading="lazy" />
             </div>
             <div class="proj-body">
               <div>
                 <div class="proj-top-row">
                   <span class="pill pill-teal" data-i18n="p2_tag">02 · Manual QA</span>
-                  <span class="proj-role-meta" data-i18n="p2_role">QA Intern · 3 Bulan</span>
+                  <span class="proj-role-meta" data-i18n="p2_role">QA Intern · Manual &amp; UAT</span>
                 </div>
-                <h3 class="proj-title" data-i18n="p2_title">DiGASSS: Validasi Web &amp; Mobile</h3>
+                <h3 class="proj-title" data-i18n="p2_title">DiGASSS: Validasi Web, Mobile &amp; UAT</h3>
                 <div class="proj-pr" data-i18n-html="p2_pr"></div>
                 <div class="proj-chips" data-i18n-html="p2_tools"></div>
               </div>
               <div class="proj-meta">
-                <span data-i18n="p2_period">Apr – Jun 2026</span>
-                <span class="proj-link" data-i18n="open_detail">Lihat Detail →</span>
+                <span data-i18n="p2_period">April 2026 – Juli 2026</span>
+                <span class="proj-link" data-i18n="open_detail">Bedah STAR →</span>
               </div>
             </div>
           </a>
 
+          <!-- 03 Playwright -->
           <a class="proj-card" href="projects.html?open=auto">
             <div class="proj-thumb">
-              <div class="mini-visual" style="background:var(--code-bg); color:var(--code-fg); font-family:'JetBrains Mono',monospace;">
+              <div class="mini-visual code-vis">
                 <div style="font-size:11px; opacity:0.75;">auth.setup.js · storageState</div>
-                <div style="font-size:12px; line-height:1.6;">
+                <div style="font-size:12px; line-height:1.62;">
                   <div>await context.storageState(</div>
                   <div style="padding-left:14px;">{ path: 'session.json' }</div>
                   <div>);</div>
                 </div>
-                <div style="font-size:10.8px; opacity:0.8;">3 scripts · 76 assertions · 1x OTP</div>
+                <div style="font-size:10.8px; opacity:0.86; color:#7AC7B3;" data-i18n="v_auto_foot">3 skrip E2E · 76 assertion · 1× OTP per sesi</div>
               </div>
             </div>
             <div class="proj-body">
@@ -175,8 +240,8 @@
                 <div class="proj-chips" data-i18n-html="p3_tools"></div>
               </div>
               <div class="proj-meta">
-                <span data-i18n="p3_period">Jul 2026</span>
-                <span class="proj-link" data-i18n="open_detail">Lihat Detail →</span>
+                <span data-i18n="p3_period">Juli 2026</span>
+                <span class="proj-link" data-i18n="open_detail">Bedah STAR →</span>
               </div>
             </div>
           </a>
@@ -192,6 +257,22 @@
         </div>
       </div>
     </section>
+
+    <!-- Closing CTA Band -->
+    <section class="section-tight sec-alt">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <h3 data-i18n="cta_title">Siap berdiskusi untuk peran IT PM atau Software QA?</h3>
+            <p data-i18n="cta_sub"></p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary btn-sm" href="contact.html" data-i18n="hero_cta_contact">Hubungi Saya</a>
+            <a class="btn btn-secondary btn-sm" href="https://www.linkedin.com/in/angelinataliee" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -201,7 +282,7 @@
     </div>
   </footer>
 
-  <div id="toast" class="toast"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <script src="data.js"></script>
   <script src="app.js"></script>
 </body>
