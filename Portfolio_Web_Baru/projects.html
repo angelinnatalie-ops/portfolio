@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Angelin Natalia Napitupulu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span data-i18n="brand_txt">PORTOFOLIO</span></a>
+      <nav class="nav-links">
+        <a href="index.html" data-i18n="nav_home">Beranda</a>
+        <a href="experience.html" data-i18n="nav_exp">Pengalaman</a>
+        <a href="projects.html" class="active" data-i18n="nav_proj">Proyek</a>
+        <a href="contact.html" data-i18n="nav_contact">Kontak</a>
+      </nav>
+      <div class="nav-controls">
+        <div class="seg-btn">
+          <button id="lang-id" class="active" onclick="setLang('id')">ID</button>
+          <button id="lang-en" onclick="setLang('en')">EN</button>
+        </div>
+        <button id="theme-toggle" class="icon-btn" onclick="toggleTheme()">🌙 Dark</button>
+        <button class="mobile-menu-btn" onclick="toggleMobileNav()" aria-label="Menu">☰</button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav">
+      <a href="index.html" data-i18n="nav_home">Beranda</a>
+      <a href="experience.html" data-i18n="nav_exp">Pengalaman</a>
+      <a href="projects.html" class="active" data-i18n="nav_proj">Proyek</a>
+      <a href="contact.html" data-i18n="nav_contact">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <div class="eyebrow" data-i18n="proj_eyebrow">Bukti Kerja</div>
+        <h1 class="page-title" data-i18n="proj_title">Proyek &amp; Dokumentasi</h1>
+        <p class="lead" data-i18n="proj_lead"></p>
+      </div>
+    </section>
+
+    <!-- Featured Card + 2x2 Grid (Original Porto Rhythm) -->
+    <section class="section">
+      <div class="container">
+        <div class="filter-row">
+          <button class="filter-btn active" onclick="filterProjects('all', this)" data-i18n="f_all">Semua (5)</button>
+          <button class="filter-btn" onclick="filterProjects('pm', this)" data-i18n="f_pm">IT PM (1)</button>
+          <button class="filter-btn" onclick="filterProjects('qa', this)" data-i18n="f_qa">QA &amp; Automation (2)</button>
+          <button class="filter-btn" onclick="filterProjects('other', this)" data-i18n="f_other">Lainnya (2)</button>
+        </div>
+
+        <div class="proj-grid-v2">
+          <!-- 01 IT PM (FEATURED SPAN 2) -->
+          <article class="proj-card featured" data-proj-cat="pm" onclick="openModal('pm')">
+            <div class="proj-thumb">
+              <div class="mini-visual">
+                <div style="display:flex; justify-content:space-between; font-size:12px; color:var(--muted); font-weight:600;">
+                  <span>PRD → Jira → Rekon</span><span style="color:var(--accent-2);">357 / 434 Tiket</span>
+                </div>
+                <div class="mini-bars" style="height:88px;">
+                  <div class="mini-bar" style="height:28%;"></div>
+                  <div class="mini-bar" style="height:48%;"></div>
+                  <div class="mini-bar" style="height:68%;"></div>
+                  <div class="mini-bar accent" style="height:95%;"></div>
+                  <div class="mini-bar teal" style="height:82%;"></div>
+                </div>
+                <div style="font-size:12px; color:var(--text-soft);">10 Modul Bisnis · 44 Story · 765 Story Point · 171 / 160 SP Okt</div>
+              </div>
+            </div>
+            <div class="proj-body">
+              <div>
+                <div class="proj-top-row">
+                  <span class="pill" data-i18n="p1_tag">01 · IT PM</span>
+                  <span class="proj-role-meta" data-i18n="p1_role">IT PM Intern · TIF Reg I</span>
+                </div>
+                <h2 class="proj-title" data-i18n="p1_title">DiGASSS: Standardisasi Jira &amp; Sprint</h2>
+                <div class="proj-pr" data-i18n-html="p1_pr"></div>
+                <div class="proj-chips" data-i18n-html="p1_tools"></div>
+              </div>
+              <div class="proj-meta">
+                <span data-i18n="p1_period">Agu 2026 – Sekarang</span>
+                <span class="proj-link" data-i18n="open_detail">Lihat Detail →</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 QA -->
+          <article class="proj-card" data-proj-cat="qa" onclick="openModal('qa')">
+            <div class="proj-thumb">
+              <img src="assets/digasss_login.png" alt="Antarmuka Login DiGASSS" />
+            </div>
+            <div class="proj-body">
+              <div>
+                <div class="proj-top-row">
+                  <span class="pill pill-teal" data-i18n="p2_tag">02 · Manual QA</span>
+                  <span class="proj-role-meta" data-i18n="p2_role">QA Intern · 3 Bulan</span>
+                </div>
+                <h2 class="proj-title" data-i18n="p2_title">DiGASSS: Validasi Web &amp; Mobile</h2>
+                <div class="proj-pr" data-i18n-html="p2_pr"></div>
+                <div class="proj-chips" data-i18n-html="p2_tools"></div>
+              </div>
+              <div class="proj-meta">
+                <span data-i18n="p2_period">Apr – Jun 2026</span>
+                <span class="proj-link" data-i18n="open_detail">Lihat Detail →</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 Playwright -->
+          <article class="proj-card" data-proj-cat="qa" onclick="openModal('auto')">
+            <div class="proj-thumb">
+              <div class="mini-visual" style="background:var(--code-bg); color:var(--code-fg); font-family:'JetBrains Mono',monospace;">
+                <div style="font-size:11.5px; opacity:0.75;">auth.setup.js · storageState</div>
+                <div style="font-size:12.5px; line-height:1.65;">
+                  <div>await context.storageState(</div>
+                  <div style="padding-left:14px;">{ path: 'session.json' }</div>
+                  <div>);</div>
+                </div>
+                <div style="font-size:11px; opacity:0.8;">3 scripts · 76 assertions · 1x OTP</div>
+              </div>
+            </div>
+            <div class="proj-body">
+              <div>
+                <div class="proj-top-row">
+                  <span class="pill pill-teal" data-i18n="p3_tag">03 · Playwright</span>
+                  <span class="proj-role-meta" data-i18n="p3_role">QA Intern · 1 Bulan</span>
+                </div>
+                <h2 class="proj-title" data-i18n="p3_title">DiGASSS: Optimasi Login OTP E2E</h2>
+                <div class="proj-pr" data-i18n-html="p3_pr"></div>
+                <div class="proj-chips" data-i18n-html="p3_tools"></div>
+              </div>
+              <div class="proj-meta">
+                <span data-i18n="p3_period">Jul 2026</span>
+                <span class="proj-link" data-i18n="open_detail">Lihat Detail →</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 LKP BEST -->
+          <article class="proj-card" data-proj-cat="other" onclick="openModal('lkpbest')">
+            <div class="proj-thumb">
+              <img src="assets/lkpbest_1.png" alt="Website LKP BEST Binjai" />
+            </div>
+            <div class="proj-body">
+              <div>
+                <div class="proj-top-row">
+                  <span class="pill pill-neutral" data-i18n="p4_tag">04 · Tugas Akhir</span>
+                  <span class="proj-role-meta" data-i18n="p4_role">Developer &amp; Tester · USU</span>
+                </div>
+                <h2 class="proj-title" data-i18n="p4_title">Sistem Informasi LKP BEST Binjai</h2>
+                <div class="proj-pr" data-i18n-html="p4_pr"></div>
+                <div class="proj-chips" data-i18n-html="p4_tools"></div>
+              </div>
+              <div class="proj-meta">
+                <span data-i18n="p4_period">2022 – 2023</span>
+                <span class="proj-link" data-i18n="open_detail">Lihat Detail →</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05 PDAM -->
+          <article class="proj-card" data-proj-cat="other" onclick="openModal('pdam')">
+            <div class="proj-thumb">
+              <div class="mini-visual">
+                <div style="display:flex; justify-content:space-between; font-size:12px; color:var(--muted); font-weight:600;">
+                  <span>Unit Bengkel Meter</span><span style="color:var(--accent-2);">Excel · Filing</span>
+                </div>
+                <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:6px 0;">
+                  <div style="background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:10px 12px; font-size:12px; color:var(--muted);">
+                    <strong style="display:block; color:var(--text);">Validasi</strong>Data uji meter
+                  </div>
+                  <div style="background:var(--surface); border:1px solid var(--border); border-radius:8px; padding:10px 12px; font-size:12px; color:var(--muted);">
+                    <strong style="display:block; color:var(--text);">Arsip</strong>Surat &amp; dokumen
+                  </div>
+                </div>
+                <div style="font-size:11.5px; color:var(--text-soft);">PDAM Tirtanadi Medan Kota · 2022</div>
+              </div>
+            </div>
+            <div class="proj-body">
+              <div>
+                <div class="proj-top-row">
+                  <span class="pill pill-neutral" data-i18n="p5_tag">05 · Administrasi</span>
+                  <span class="proj-role-meta" data-i18n="p5_role">Admin Intern · Bengkel Meter</span>
+                </div>
+                <h2 class="proj-title" data-i18n="p5_title">Data Uji Meter PDAM Tirtanadi</h2>
+                <div class="proj-pr" data-i18n-html="p5_pr"></div>
+                <div class="proj-chips" data-i18n-html="p5_tools"></div>
+              </div>
+              <div class="proj-meta">
+                <span data-i18n="p5_period">Jun – Jul 2022</span>
+                <span class="proj-link" data-i18n="open_detail">Lihat Detail →</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Artifacts Vault (Sanitized Jira Replica + Tables) -->
+    <section class="section-tight sec-alt">
+      <div class="container">
+        <div class="eyebrow" data-i18n="art_eyebrow">Artifacts Vault</div>
+        <h2 class="section-title" data-i18n="art_title">Contoh Format Dokumentasi</h2>
+        <p class="lead" style="margin-bottom:20px;" data-i18n="art_sub"></p>
+
+        <div class="card">
+          <div class="filter-row" style="margin-bottom:16px;">
+            <button class="tab-btn active" onclick="switchTab('jira', this)" data-i18n="tab_jira">Template Tiket Jira</button>
+            <button class="tab-btn" onclick="switchTab('bug', this)" data-i18n="tab_bug">Contoh Bug Report</button>
+            <button class="tab-btn" onclick="switchTab('weekly', this)" data-i18n="tab_weekly">Format Weekly Report</button>
+          </div>
+          <div id="art-jira" class="art-panel" data-i18n-html="art_jira_html"></div>
+          <div id="art-bug" class="art-panel hidden" data-i18n-html="art_bug_html"></div>
+          <div id="art-weekly" class="art-panel hidden" data-i18n-html="art_weekly_html"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Working Standards -->
+    <section class="section-tight">
+      <div class="container">
+        <div class="eyebrow" data-i18n="bts_eyebrow">Standar Kerja</div>
+        <h2 class="section-title" data-i18n="bts_title">Fokus Utama Eksekusi</h2>
+        <p class="lead" style="margin-bottom:22px;" data-i18n="bts_sub"></p>
+
+        <div class="grid-3">
+          <div class="card">
+            <span class="pill pill-teal" data-i18n="bts1_tag">Spec Audit</span>
+            <h3 style="font-size:16px; font-weight:700; margin-top:12px;" data-i18n="bts1_t"></h3>
+            <p style="font-size:13.8px; color:var(--muted); margin-top:6px; line-height:1.62;" data-i18n="bts1_d"></p>
+          </div>
+          <div class="card">
+            <span class="pill pill-teal" data-i18n="bts2_tag">Delivery Flow</span>
+            <h3 style="font-size:16px; font-weight:700; margin-top:12px;" data-i18n="bts2_t"></h3>
+            <p style="font-size:13.8px; color:var(--muted); margin-top:6px; line-height:1.62;" data-i18n="bts2_d"></p>
+          </div>
+          <div class="card">
+            <span class="pill pill-teal" data-i18n="bts3_tag">Quality Mindset</span>
+            <h3 style="font-size:16px; font-weight:700; margin-top:12px;" data-i18n="bts3_t"></h3>
+            <p style="font-size:13.8px; color:var(--muted); margin-top:6px; line-height:1.62;" data-i18n="bts3_d"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Project Modal -->
+  <div id="proj-modal" class="modal-backdrop" onclick="if(event.target===this) closeModal()">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <div id="m-eyebrow" class="eyebrow"></div>
+          <h2 id="m-title" style="font-size:21px; font-weight:800;"></h2>
+          <div id="m-meta" style="font-size:12.5px; color:var(--text-soft); margin-top:4px;"></div>
+        </div>
+        <button class="modal-close" onclick="closeModal()" aria-label="Close">×</button>
+      </div>
+      <div id="m-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <img id="lightbox-img" src="" alt="Preview" />
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footer_note">© 2026 Angelin Natalia Napitupulu · Binjai / Medan, Sumatera Utara</span>
+      <span data-i18n="footer_updated">Terakhir diperbarui: Des 2026</span>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Angelin Natalia Napitupulu — IT PM &amp; Software QA Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span data-i18n="brand_txt">PORTOFOLIO</span></a>
+      <nav class="nav-links">
+        <a href="index.html" class="active" data-i18n="nav_home">Beranda</a>
+        <a href="experience.html" data-i18n="nav_exp">Pengalaman</a>
+        <a href="projects.html" data-i18n="nav_proj">Proyek</a>
+        <a href="contact.html" data-i18n="nav_contact">Kontak</a>
+      </nav>
+      <div class="nav-controls">
+        <div class="seg-btn">
+          <button id="lang-id" class="active" onclick="setLang('id')">ID</button>
+          <button id="lang-en" onclick="setLang('en')">EN</button>
+        </div>
+        <button id="theme-toggle" class="icon-btn" onclick="toggleTheme()">🌙 Dark</button>
+        <button class="mobile-menu-btn" onclick="toggleMobileNav()" aria-label="Menu">☰</button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav">
+      <a href="index.html" class="active" data-i18n="nav_home">Beranda</a>
+      <a href="experience.html" data-i18n="nav_exp">Pengalaman</a>
+      <a href="projects.html" data-i18n="nav_proj">Proyek</a>
+      <a href="contact.html" data-i18n="nav_contact">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero with Calm Dot Grid (Original Porto Signature) -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-role" data-i18n="hero_role">IT Project Management · Software QA · Project Operations</div>
+          <h1 class="hero-name">Angelin Natalia Napitupulu</h1>
+          <p class="hero-desc" data-i18n="hero_desc"></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="projects.html" data-i18n="hero_cta_proj">Lihat Proyek →</a>
+            <a class="btn btn-secondary" href="contact.html" data-i18n="hero_cta_contact">Hubungi Saya</a>
+            <button class="btn btn-ghost" onclick="copyEmail()" data-i18n="hero_cta_copy">Salin Email</button>
+          </div>
+        </div>
+
+        <aside class="hero-panel">
+          <div class="profile-row">
+            <div class="photo-ring">
+              <img class="avatar" src="assets/profile_1.jpeg" alt="Foto Angelin Natalia Napitupulu" />
+            </div>
+            <div>
+              <div class="panel-name">Angelin Natalia</div>
+              <div class="panel-sub" data-i18n="profile_loc">Binjai, Sumatera Utara</div>
+              <div class="panel-org" data-i18n="profile_org">Proyek DiGASSS · TIF Regional I</div>
+            </div>
+          </div>
+
+          <div class="metrics-grid">
+            <div class="metric-tile">
+              <div class="metric-val">44</div>
+              <div class="metric-lbl" data-i18n="m1_lbl">Story Selesai</div>
+              <div class="metric-sub" data-i18n="m1_sub">40 Rekon · 4 Live</div>
+            </div>
+            <div class="metric-tile">
+              <div class="metric-val">171 SP</div>
+              <div class="metric-lbl" data-i18n="m2_lbl">Capaian Okt 2026</div>
+              <div class="metric-sub" data-i18n="m2_sub">Target 160 SP TIF</div>
+            </div>
+            <div class="metric-tile">
+              <div class="metric-val">669</div>
+              <div class="metric-lbl" data-i18n="m3_lbl">Test Case Manual</div>
+              <div class="metric-sub" data-i18n="m3_sub">599 Positif · 66 Negatif</div>
+            </div>
+            <div class="metric-tile">
+              <div class="metric-val">20 High</div>
+              <div class="metric-lbl" data-i18n="m4_lbl">Bug Pre-Release</div>
+              <div class="metric-sub" data-i18n="m4_sub">dari 23 Fail Report</div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Featured Projects (Clean White Alternating Band) -->
+    <section class="section sec-alt">
+      <div class="container">
+        <div class="eyebrow" data-i18n="home_proj_eyebrow">Sorotan Proyek</div>
+        <h2 class="section-title" data-i18n="home_proj_title">Karya Utama &amp; Bukti Kerja</h2>
+        <p class="lead" style="margin-bottom:28px;" data-i18n="home_proj_sub"></p>
+
+        <div class="grid-3">
+          <a class="proj-card" href="projects.html?open=pm">
+            <div class="proj-thumb">
+              <div class="mini-visual">
+                <div style="display:flex; justify-content:space-between; font-size:11.5px; color:var(--muted); font-weight:600;">
+                  <span>PRD → Jira → Rekon</span><span style="color:var(--accent-2);">357/434</span>
+                </div>
+                <div class="mini-bars">
+                  <div class="mini-bar" style="height:30%;"></div>
+                  <div class="mini-bar" style="height:52%;"></div>
+                  <div class="mini-bar" style="height:68%;"></div>
+                  <div class="mini-bar accent" style="height:95%;"></div>
+                  <div class="mini-bar teal" style="height:82%;"></div>
+                </div>
+                <div style="font-size:11.2px; color:var(--text-soft);">10 Modul · 765 SP · 171/160 SP</div>
+              </div>
+            </div>
+            <div class="proj-body">
+              <div>
+                <div class="proj-top-row">
+                  <span class="pill" data-i18n="p1_tag">01 · IT PM</span>
+                  <span class="proj-role-meta" data-i18n="p1_role">IT PM Intern · TIF Reg I</span>
+                </div>
+                <h3 class="proj-title" data-i18n="p1_title">DiGASSS: Standardisasi Jira &amp; Sprint</h3>
+                <div class="proj-pr" data-i18n-html="p1_pr"></div>
+                <div class="proj-chips" data-i18n-html="p1_tools"></div>
+              </div>
+              <div class="proj-meta">
+                <span data-i18n="p1_period">Agu 2026 – Sekarang</span>
+                <span class="proj-link" data-i18n="open_detail">Lihat Detail →</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="proj-card" href="projects.html?open=qa">
+            <div class="proj-thumb">
+              <img src="assets/digasss_login.png" alt="Antarmuka Login DiGASSS" />
+            </div>
+            <div class="proj-body">
+              <div>
+                <div class="proj-top-row">
+                  <span class="pill pill-teal" data-i18n="p2_tag">02 · Manual QA</span>
+                  <span class="proj-role-meta" data-i18n="p2_role">QA Intern · 3 Bulan</span>
+                </div>
+                <h3 class="proj-title" data-i18n="p2_title">DiGASSS: Validasi Web &amp; Mobile</h3>
+                <div class="proj-pr" data-i18n-html="p2_pr"></div>
+                <div class="proj-chips" data-i18n-html="p2_tools"></div>
+              </div>
+              <div class="proj-meta">
+                <span data-i18n="p2_period">Apr – Jun 2026</span>
+                <span class="proj-link" data-i18n="open_detail">Lihat Detail →</span>
+              </div>
+            </div>
+          </a>
+
+          <a class="proj-card" href="projects.html?open=auto">
+            <div class="proj-thumb">
+              <div class="mini-visual" style="background:var(--code-bg); color:var(--code-fg); font-family:'JetBrains Mono',monospace;">
+                <div style="font-size:11px; opacity:0.75;">auth.setup.js · storageState</div>
+                <div style="font-size:12px; line-height:1.6;">
+                  <div>await context.storageState(</div>
+                  <div style="padding-left:14px;">{ path: 'session.json' }</div>
+                  <div>);</div>
+                </div>
+                <div style="font-size:10.8px; opacity:0.8;">3 scripts · 76 assertions · 1x OTP</div>
+              </div>
+            </div>
+            <div class="proj-body">
+              <div>
+                <div class="proj-top-row">
+                  <span class="pill pill-teal" data-i18n="p3_tag">03 · Playwright</span>
+                  <span class="proj-role-meta" data-i18n="p3_role">QA Intern · 1 Bulan</span>
+                </div>
+                <h3 class="proj-title" data-i18n="p3_title">DiGASSS: Optimasi Login OTP E2E</h3>
+                <div class="proj-pr" data-i18n-html="p3_pr"></div>
+                <div class="proj-chips" data-i18n-html="p3_tools"></div>
+              </div>
+              <div class="proj-meta">
+                <span data-i18n="p3_period">Jul 2026</span>
+                <span class="proj-link" data-i18n="open_detail">Lihat Detail →</span>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <div class="card-soft other-strip">
+          <div class="other-items">
+            <strong style="font-size:13px;" data-i18n="other_lbl">Proyek Lainnya:</strong>
+            <a class="pill pill-neutral" href="projects.html?open=lkpbest">LKP BEST Binjai</a>
+            <a class="pill pill-neutral" href="projects.html?open=pdam">PDAM Tirtanadi</a>
+          </div>
+          <a class="proj-link" href="projects.html" data-i18n="other_all">Lihat Semua Proyek (5) →</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footer_note">© 2026 Angelin Natalia Napitupulu · Binjai / Medan, Sumatera Utara</span>
+      <span data-i18n="footer_updated">Terakhir diperbarui: Des 2026</span>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

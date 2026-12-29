@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Angelin Natalia Napitupulu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html"><span data-i18n="brand_txt">PORTOFOLIO</span></a>
+      <nav class="nav-links">
+        <a href="index.html" data-i18n="nav_home">Beranda</a>
+        <a href="experience.html" data-i18n="nav_exp">Pengalaman</a>
+        <a href="projects.html" data-i18n="nav_proj">Proyek</a>
+        <a href="contact.html" class="active" data-i18n="nav_contact">Kontak</a>
+      </nav>
+      <div class="nav-controls">
+        <div class="seg-btn">
+          <button id="lang-id" class="active" onclick="setLang('id')">ID</button>
+          <button id="lang-en" onclick="setLang('en')">EN</button>
+        </div>
+        <button id="theme-toggle" class="icon-btn" onclick="toggleTheme()">🌙 Dark</button>
+        <button class="mobile-menu-btn" onclick="toggleMobileNav()" aria-label="Menu">☰</button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav">
+      <a href="index.html" data-i18n="nav_home">Beranda</a>
+      <a href="experience.html" data-i18n="nav_exp">Pengalaman</a>
+      <a href="projects.html" data-i18n="nav_proj">Proyek</a>
+      <a href="contact.html" class="active" data-i18n="nav_contact">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container">
+        <div class="eyebrow" data-i18n="ct_eyebrow">Kontak</div>
+        <h1 class="page-title" data-i18n="ct_title">Mari Berdiskusi</h1>
+        <p class="lead" data-i18n="ct_lead"></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="display:flex; flex-direction:column; gap:20px;">
+        <div class="grid-3">
+          <div class="card contact-card">
+            <div>
+              <div class="eyebrow" data-i18n="ct_email_lbl">Email</div>
+              <div class="contact-val">napitupuluangelin@gmail.com</div>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:8px;">
+              <button class="btn btn-primary btn-sm" onclick="copyEmail()" data-i18n="hero_cta_copy">Salin Email</button>
+              <a class="btn btn-secondary btn-sm" href="mailto:napitupuluangelin@gmail.com" data-i18n="ct_email_btn">Kirim Email ↗</a>
+            </div>
+          </div>
+
+          <div class="card contact-card">
+            <div>
+              <div class="eyebrow" data-i18n="ct_wa_lbl">WhatsApp</div>
+              <div class="contact-val">+62 813-6072-6474</div>
+            </div>
+            <div>
+              <a class="btn btn-primary btn-sm" href="https://wa.me/6281360726474" target="_blank" rel="noopener noreferrer" data-i18n="ct_wa_btn">Buka WhatsApp ↗</a>
+            </div>
+          </div>
+
+          <div class="card contact-card">
+            <div>
+              <div class="eyebrow" data-i18n="ct_li_lbl">LinkedIn</div>
+              <div class="contact-val">linkedin.com/in/angelinataliee</div>
+            </div>
+            <div>
+              <a class="btn btn-primary btn-sm" href="https://www.linkedin.com/in/angelinataliee" target="_blank" rel="noopener noreferrer" data-i18n="ct_li_btn">Buka LinkedIn ↗</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-soft">
+          <div style="font-size:11.8px; font-weight:700; text-transform:uppercase; letter-spacing:0.06em; color:var(--accent-2); margin-bottom:4px;" data-i18n="ct_loc_title">Lokasi &amp; Preferensi Kerja</div>
+          <p style="font-size:14.2px; color:var(--text);" data-i18n="ct_loc_val">Binjai / Medan, Sumatera Utara · Fleksibel untuk onsite, hybrid, maupun remote.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footer_note">© 2026 Angelin Natalia Napitupulu · Binjai / Medan, Sumatera Utara</span>
+      <span data-i18n="footer_updated">Terakhir diperbarui: Des 2026</span>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
